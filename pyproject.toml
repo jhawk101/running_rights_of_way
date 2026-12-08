@@ -1,0 +1,70 @@
+[project]
+name = "running_rights_of_way"
+version = "0.0.1"
+description = "How much of each public right of way I've covered on Polar runs, walks and hikes."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "altair>=6.3.0",
+    "folium>=1.0.0",
+    "geopandas>=1.2.0",
+    "httpx>=0.29.0",
+    "loguru>=0.8.0",
+    "marimo>=0.26.0",
+    "numpy>=2.4.6",
+    "pandas>=3.1.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyproj>=3.7.2",
+    "shapely>=2.2.0",
+    "typer>=0.29.2",
+]
+
+[project.scripts]
+running_rights_of_way = "running_rights_of_way.__main__:app"
+
+[tool.setuptools]
+packages = ["running_rights_of_way"]
+
+[dependency-groups]
+dev = [
+    "deptry>=0.25.1",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "E", # pycodestyle errors
+    "W", # pycodestyle warnings
+    "F", # pyflakes
+    "I", # isort
+    "C", # flake8-comprehensions
+    "B", # flake8-bugbear
+]
+ignore = [
+    "C901", # too complex
+]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*.py" = ["B018"]  # marimo renders a cell's trailing bare expression
+
+[tool.ruff.lint.isort]
+order-by-type = true
+relative-imports-order = "closest-to-furthest"
+extra-standard-library = ["typing"]
+section-order = [
+    "future",
+    "standard-library",
+    "third-party",
+    "first-party",
+    "local-folder",
+]
+known-first-party = []

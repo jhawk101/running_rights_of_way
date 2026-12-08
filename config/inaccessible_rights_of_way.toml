@@ -1,0 +1,6 @@
+# Rights of way that can't be used. They show grey on the map and don't count towards completion.
+# name and way_type must match the rowmaps data (way_type: Footpath, Bridleway,
+# Byway Open to All Traffic, Restricted Byway).
+inaccessible = [
+  { name = "BA|Shipley|40", way_type = "Footpath", reason = "Overgrown, built over on Kendall Ave end." },
+]
