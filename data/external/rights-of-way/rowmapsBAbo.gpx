@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0" creator="rowmaps - http://www.rowmaps.com" xmlns="http://www.topografix.com/GPX/1/0">
+  <name>This GPX file has data about the public rights of way in Bradford. It only has those public rights of way that are Byways Open to All Traffic.</name>
+  <desc>The data in this GPX file has been obtained under licence from the council of Bradford. The Council's Definitive Map is the authoritative source of their rights of way. The details of the public rights of way network contained in the Council's data are for information only, and are an interpretation of the Definitive Map, not the Definitive Map itself, and should not be relied on for determining the position or alignment of any public right of way. For legal purposes, the Council's data does not replace their Definitive Map. And changes may have been made to the Definitive Map that are not included in their data. The authority's data contains Ordnance Survey data © Crown copyright and database right 2025. Attempting to view this data with more detail than 1:10000 may produce an inaccurate rendering of the route of a public right of way. This file is released with the Open Government Licence. The preceding attribution statements must be contained in any sub-licences of the Information that you grant, together with a requirement that any further sub-licences do the same. The date of this data is 20th July 2025.</desc>
+  <time>2026-12-07T13:58:00+00:00</time>
+  <extensions>
+    <color>#cc0000ff</color>
+  </extensions>
+  <bounds minlat="0.0" minlon="0.0" maxlat="0.0" maxlon="0.0"/>
+</gpx>

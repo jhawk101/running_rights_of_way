@@ -12,6 +12,8 @@ How much of each public right of way in Bradford I've covered on Polar runs, wal
 
 Contains Ordnance Survey data © Crown copyright and database right 2025. Released under the Open Government Licence.
 
+The rights of way files are committed in `data/external/rights-of-way/`. The rowmaps GPX files carry their full licence and attribution statement, which must stay with them.
+
 ## Setup
 
 1. Copy `.env.example` to `.env` and fill in your Polar client ID and secret.
