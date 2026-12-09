@@ -16,7 +16,7 @@ def auth():
     authorisation = build_app(AppSettings()).authorisation
     print("Open this URL, approve access, then copy the URL you're redirected to:")
     print(f"\n{authorisation.authorise_url()}\n")
-    redirect = urlparse(typer.prompt("Paste the redirect URL", hide_input=True))
+    redirect = urlparse(typer.prompt("Paste the redirect URL"))
     authorisation.complete(parse_qs(redirect.query)["code"][0])
     logger.success("Polar token saved")
 
