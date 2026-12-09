@@ -42,7 +42,7 @@ sync:
 ## Open the rights of way notebook
 .PHONY: notebook
 notebook:
-	@uv run marimo edit notebooks/20261207-strava-rights-of-way-jh.py
+	@uv run marimo edit notebooks/20261207-running-rights-of-way-jh.py
 
 #################################################################################
 # Self Documenting Commands                                                     #

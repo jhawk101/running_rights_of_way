@@ -1,0 +1,3733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0" creator="rowmaps - http://www.rowmaps.com" xmlns="http://www.topografix.com/GPX/1/0">
+  <name>This GPX file has data about the public rights of way in Bradford. It only has those public rights of way that are Bridleways.</name>
+  <desc>The data in this GPX file has been obtained under licence from the council of Bradford. The Council's Definitive Map is the authoritative source of their rights of way. The details of the public rights of way network contained in the Council's data are for information only, and are an interpretation of the Definitive Map, not the Definitive Map itself, and should not be relied on for determining the position or alignment of any public right of way. For legal purposes, the Council's data does not replace their Definitive Map. And changes may have been made to the Definitive Map that are not included in their data. The authority's data contains Ordnance Survey data © Crown copyright and database right 2025. Attempting to view this data with more detail than 1:10000 may produce an inaccurate rendering of the route of a public right of way. This file is released with the Open Government Licence. The preceding attribution statements must be contained in any sub-licences of the Information that you grant, together with a requirement that any further sub-licences do the same. The date of this data is 20th July 2025.</desc>
+  <time>2026-12-07T13:57:58+00:00</time>
+  <extensions>
+    <color>#ccff00ff</color>
+  </extensions>
+  <trk>
+    <name>BA|Baildon|40</name>
+    <trkseg>
+      <trkpt lat="53.84471" lon="-1.80055"/>
+      <trkpt lat="53.84508" lon="-1.80126"/>
+      <trkpt lat="53.84538" lon="-1.80188"/>
+      <trkpt lat="53.84561" lon="-1.80260"/>
+      <trkpt lat="53.84574" lon="-1.80287"/>
+      <trkpt lat="53.84593" lon="-1.80322"/>
+      <trkpt lat="53.84604" lon="-1.80342"/>
+      <trkpt lat="53.84609" lon="-1.80362"/>
+      <trkpt lat="53.84614" lon="-1.80408"/>
+      <trkpt lat="53.84623" lon="-1.80445"/>
+      <trkpt lat="53.84633" lon="-1.80483"/>
+      <trkpt lat="53.84651" lon="-1.80529"/>
+      <trkpt lat="53.84628" lon="-1.80593"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|41</name>
+    <trkseg>
+      <trkpt lat="53.84603" lon="-1.79852"/>
+      <trkpt lat="53.84588" lon="-1.79914"/>
+      <trkpt lat="53.84525" lon="-1.79892"/>
+      <trkpt lat="53.84513" lon="-1.79886"/>
+      <trkpt lat="53.84504" lon="-1.79900"/>
+      <trkpt lat="53.84498" lon="-1.79943"/>
+      <trkpt lat="53.84493" lon="-1.79996"/>
+      <trkpt lat="53.84487" lon="-1.80027"/>
+      <trkpt lat="53.84471" lon="-1.80055"/>
+      <trkpt lat="53.84454" lon="-1.80073"/>
+      <trkpt lat="53.84434" lon="-1.80087"/>
+      <trkpt lat="53.84415" lon="-1.80098"/>
+      <trkpt lat="53.84395" lon="-1.80094"/>
+      <trkpt lat="53.84370" lon="-1.80085"/>
+      <trkpt lat="53.84332" lon="-1.80050"/>
+      <trkpt lat="53.84324" lon="-1.80047"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|42</name>
+    <trkseg>
+      <trkpt lat="53.84522" lon="-1.79484"/>
+      <trkpt lat="53.84502" lon="-1.79440"/>
+      <trkpt lat="53.84480" lon="-1.79391"/>
+      <trkpt lat="53.84366" lon="-1.79200"/>
+      <trkpt lat="53.84347" lon="-1.79198"/>
+      <trkpt lat="53.84333" lon="-1.79187"/>
+      <trkpt lat="53.84314" lon="-1.79146"/>
+      <trkpt lat="53.84299" lon="-1.79100"/>
+      <trkpt lat="53.84278" lon="-1.79080"/>
+      <trkpt lat="53.84212" lon="-1.79026"/>
+      <trkpt lat="53.84181" lon="-1.79009"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|43</name>
+    <trkseg>
+      <trkpt lat="53.84509" lon="-1.78433"/>
+      <trkpt lat="53.84507" lon="-1.78388"/>
+      <trkpt lat="53.84505" lon="-1.78260"/>
+      <trkpt lat="53.84501" lon="-1.78186"/>
+      <trkpt lat="53.84493" lon="-1.78127"/>
+      <trkpt lat="53.84483" lon="-1.78077"/>
+      <trkpt lat="53.84464" lon="-1.78022"/>
+      <trkpt lat="53.84445" lon="-1.77983"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|46</name>
+    <trkseg>
+      <trkpt lat="53.84150" lon="-1.77240"/>
+      <trkpt lat="53.84148" lon="-1.77238"/>
+      <trkpt lat="53.84140" lon="-1.77238"/>
+      <trkpt lat="53.84121" lon="-1.77262"/>
+      <trkpt lat="53.84112" lon="-1.77276"/>
+      <trkpt lat="53.84101" lon="-1.77291"/>
+      <trkpt lat="53.84092" lon="-1.77298"/>
+      <trkpt lat="53.84076" lon="-1.77294"/>
+      <trkpt lat="53.84055" lon="-1.77290"/>
+      <trkpt lat="53.84041" lon="-1.77284"/>
+      <trkpt lat="53.84027" lon="-1.77275"/>
+      <trkpt lat="53.84012" lon="-1.77272"/>
+      <trkpt lat="53.83971" lon="-1.77272"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|47</name>
+    <trkseg>
+      <trkpt lat="53.84430" lon="-1.77064"/>
+      <trkpt lat="53.84441" lon="-1.76988"/>
+      <trkpt lat="53.84439" lon="-1.76975"/>
+      <trkpt lat="53.84310" lon="-1.76885"/>
+      <trkpt lat="53.84274" lon="-1.76858"/>
+      <trkpt lat="53.84270" lon="-1.76859"/>
+      <trkpt lat="53.84254" lon="-1.76882"/>
+      <trkpt lat="53.84240" lon="-1.76896"/>
+      <trkpt lat="53.84233" lon="-1.76899"/>
+      <trkpt lat="53.84221" lon="-1.76899"/>
+      <trkpt lat="53.84205" lon="-1.76908"/>
+      <trkpt lat="53.84193" lon="-1.76919"/>
+      <trkpt lat="53.84175" lon="-1.76948"/>
+      <trkpt lat="53.84172" lon="-1.76959"/>
+      <trkpt lat="53.84139" lon="-1.77001"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|58#1</name>
+    <trkseg>
+      <trkpt lat="53.85475" lon="-1.80388"/>
+      <trkpt lat="53.85490" lon="-1.80364"/>
+      <trkpt lat="53.85510" lon="-1.80312"/>
+      <trkpt lat="53.85542" lon="-1.80155"/>
+      <trkpt lat="53.85561" lon="-1.80040"/>
+      <trkpt lat="53.85581" lon="-1.79919"/>
+      <trkpt lat="53.85597" lon="-1.79816"/>
+      <trkpt lat="53.85607" lon="-1.79768"/>
+      <trkpt lat="53.85614" lon="-1.79720"/>
+      <trkpt lat="53.85625" lon="-1.79689"/>
+      <trkpt lat="53.85635" lon="-1.79629"/>
+      <trkpt lat="53.85652" lon="-1.79551"/>
+      <trkpt lat="53.85676" lon="-1.79446"/>
+      <trkpt lat="53.85681" lon="-1.79411"/>
+      <trkpt lat="53.85687" lon="-1.79385"/>
+      <trkpt lat="53.85694" lon="-1.79362"/>
+      <trkpt lat="53.85697" lon="-1.79326"/>
+      <trkpt lat="53.85703" lon="-1.79255"/>
+      <trkpt lat="53.85703" lon="-1.79223"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|58#2</name>
+    <trkseg>
+      <trkpt lat="53.85703" lon="-1.79223"/>
+      <trkpt lat="53.85695" lon="-1.79209"/>
+      <trkpt lat="53.85687" lon="-1.79201"/>
+      <trkpt lat="53.85669" lon="-1.79198"/>
+      <trkpt lat="53.85648" lon="-1.79198"/>
+      <trkpt lat="53.85599" lon="-1.79208"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|58#3</name>
+    <trkseg>
+      <trkpt lat="53.86198" lon="-1.78403"/>
+      <trkpt lat="53.86138" lon="-1.78290"/>
+      <trkpt lat="53.86131" lon="-1.78284"/>
+      <trkpt lat="53.86127" lon="-1.78283"/>
+      <trkpt lat="53.86059" lon="-1.78321"/>
+      <trkpt lat="53.86015" lon="-1.78334"/>
+      <trkpt lat="53.85996" lon="-1.78344"/>
+      <trkpt lat="53.85971" lon="-1.78354"/>
+      <trkpt lat="53.85926" lon="-1.78383"/>
+      <trkpt lat="53.85895" lon="-1.78416"/>
+      <trkpt lat="53.85876" lon="-1.78453"/>
+      <trkpt lat="53.85763" lon="-1.78753"/>
+      <trkpt lat="53.85730" lon="-1.78803"/>
+      <trkpt lat="53.85722" lon="-1.78826"/>
+      <trkpt lat="53.85719" lon="-1.78909"/>
+      <trkpt lat="53.85723" lon="-1.78971"/>
+      <trkpt lat="53.85727" lon="-1.79004"/>
+      <trkpt lat="53.85725" lon="-1.79070"/>
+      <trkpt lat="53.85721" lon="-1.79095"/>
+      <trkpt lat="53.85714" lon="-1.79130"/>
+      <trkpt lat="53.85703" lon="-1.79223"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|59</name>
+    <trkseg>
+      <trkpt lat="53.85324" lon="-1.78819"/>
+      <trkpt lat="53.85317" lon="-1.78820"/>
+      <trkpt lat="53.85309" lon="-1.78803"/>
+      <trkpt lat="53.85288" lon="-1.78783"/>
+      <trkpt lat="53.85251" lon="-1.78779"/>
+      <trkpt lat="53.85216" lon="-1.78765"/>
+      <trkpt lat="53.85213" lon="-1.78745"/>
+      <trkpt lat="53.85208" lon="-1.78685"/>
+      <trkpt lat="53.85209" lon="-1.78645"/>
+      <trkpt lat="53.85206" lon="-1.78628"/>
+      <trkpt lat="53.85202" lon="-1.78614"/>
+      <trkpt lat="53.85201" lon="-1.78558"/>
+      <trkpt lat="53.85201" lon="-1.78487"/>
+      <trkpt lat="53.85205" lon="-1.78408"/>
+      <trkpt lat="53.85204" lon="-1.78356"/>
+      <trkpt lat="53.85188" lon="-1.78226"/>
+      <trkpt lat="53.85163" lon="-1.78136"/>
+      <trkpt lat="53.85143" lon="-1.78105"/>
+      <trkpt lat="53.85132" lon="-1.78072"/>
+      <trkpt lat="53.85119" lon="-1.78026"/>
+      <trkpt lat="53.85114" lon="-1.77962"/>
+      <trkpt lat="53.85121" lon="-1.77909"/>
+      <trkpt lat="53.85141" lon="-1.77859"/>
+      <trkpt lat="53.85152" lon="-1.77836"/>
+      <trkpt lat="53.85166" lon="-1.77817"/>
+      <trkpt lat="53.85183" lon="-1.77796"/>
+      <trkpt lat="53.85197" lon="-1.77774"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|63</name>
+    <trkseg>
+      <trkpt lat="53.84681" lon="-1.78437"/>
+      <trkpt lat="53.84649" lon="-1.78433"/>
+      <trkpt lat="53.84509" lon="-1.78433"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|1</name>
+    <trkseg>
+      <trkpt lat="53.86148" lon="-1.80173"/>
+      <trkpt lat="53.86155" lon="-1.80177"/>
+      <trkpt lat="53.86189" lon="-1.80177"/>
+      <trkpt lat="53.86199" lon="-1.80174"/>
+      <trkpt lat="53.86214" lon="-1.80168"/>
+      <trkpt lat="53.86304" lon="-1.80104"/>
+      <trkpt lat="53.86363" lon="-1.80053"/>
+      <trkpt lat="53.86395" lon="-1.80024"/>
+      <trkpt lat="53.86414" lon="-1.80010"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|1</name>
+    <trkseg>
+      <trkpt lat="53.86424" lon="-1.80017"/>
+      <trkpt lat="53.86418" lon="-1.80014"/>
+      <trkpt lat="53.86414" lon="-1.80010"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|17</name>
+    <trkseg>
+      <trkpt lat="53.85566" lon="-1.75775"/>
+      <trkpt lat="53.85592" lon="-1.75707"/>
+      <trkpt lat="53.85608" lon="-1.75657"/>
+      <trkpt lat="53.85617" lon="-1.75609"/>
+      <trkpt lat="53.85619" lon="-1.75580"/>
+      <trkpt lat="53.85613" lon="-1.75563"/>
+      <trkpt lat="53.85608" lon="-1.75545"/>
+      <trkpt lat="53.85608" lon="-1.75526"/>
+      <trkpt lat="53.85616" lon="-1.75520"/>
+      <trkpt lat="53.85623" lon="-1.75513"/>
+      <trkpt lat="53.85649" lon="-1.75486"/>
+      <trkpt lat="53.85682" lon="-1.75445"/>
+      <trkpt lat="53.85722" lon="-1.75401"/>
+      <trkpt lat="53.85731" lon="-1.75389"/>
+      <trkpt lat="53.85742" lon="-1.75345"/>
+      <trkpt lat="53.85749" lon="-1.75317"/>
+      <trkpt lat="53.85755" lon="-1.75286"/>
+      <trkpt lat="53.85763" lon="-1.75253"/>
+      <trkpt lat="53.85778" lon="-1.75222"/>
+      <trkpt lat="53.85792" lon="-1.75199"/>
+      <trkpt lat="53.85820" lon="-1.75168"/>
+      <trkpt lat="53.85856" lon="-1.75177"/>
+      <trkpt lat="53.85881" lon="-1.75171"/>
+      <trkpt lat="53.85906" lon="-1.75168"/>
+      <trkpt lat="53.85911" lon="-1.75150"/>
+      <trkpt lat="53.85914" lon="-1.75134"/>
+      <trkpt lat="53.85908" lon="-1.75102"/>
+      <trkpt lat="53.85922" lon="-1.75071"/>
+      <trkpt lat="53.85938" lon="-1.75043"/>
+      <trkpt lat="53.85950" lon="-1.75011"/>
+      <trkpt lat="53.85999" lon="-1.74991"/>
+      <trkpt lat="53.86091" lon="-1.74947"/>
+      <trkpt lat="53.86122" lon="-1.74930"/>
+      <trkpt lat="53.86163" lon="-1.74896"/>
+      <trkpt lat="53.86195" lon="-1.74862"/>
+      <trkpt lat="53.86246" lon="-1.74805"/>
+      <trkpt lat="53.86278" lon="-1.74759"/>
+      <trkpt lat="53.86303" lon="-1.74720"/>
+      <trkpt lat="53.86315" lon="-1.74690"/>
+      <trkpt lat="53.86337" lon="-1.74637"/>
+      <trkpt lat="53.86338" lon="-1.74616"/>
+      <trkpt lat="53.86332" lon="-1.74469"/>
+      <trkpt lat="53.86332" lon="-1.74447"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|19</name>
+    <trkseg>
+      <trkpt lat="53.85324" lon="-1.78819"/>
+      <trkpt lat="53.85338" lon="-1.78830"/>
+      <trkpt lat="53.85348" lon="-1.78843"/>
+      <trkpt lat="53.85360" lon="-1.78850"/>
+      <trkpt lat="53.85390" lon="-1.78858"/>
+      <trkpt lat="53.85425" lon="-1.78872"/>
+      <trkpt lat="53.85438" lon="-1.78880"/>
+      <trkpt lat="53.85450" lon="-1.78902"/>
+      <trkpt lat="53.85473" lon="-1.78936"/>
+      <trkpt lat="53.85505" lon="-1.78991"/>
+      <trkpt lat="53.85599" lon="-1.79208"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|252</name>
+    <trkseg>
+      <trkpt lat="53.82832" lon="-1.82417"/>
+      <trkpt lat="53.82827" lon="-1.82446"/>
+      <trkpt lat="53.82827" lon="-1.82505"/>
+      <trkpt lat="53.82824" lon="-1.82555"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|259</name>
+    <trkseg>
+      <trkpt lat="53.81580" lon="-1.92815"/>
+      <trkpt lat="53.81632" lon="-1.92796"/>
+      <trkpt lat="53.81681" lon="-1.92772"/>
+      <trkpt lat="53.81733" lon="-1.92743"/>
+      <trkpt lat="53.81758" lon="-1.92726"/>
+      <trkpt lat="53.81793" lon="-1.92710"/>
+      <trkpt lat="53.81805" lon="-1.92707"/>
+      <trkpt lat="53.81861" lon="-1.92706"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|26</name>
+    <trkseg>
+      <trkpt lat="53.85047" lon="-1.82649"/>
+      <trkpt lat="53.85058" lon="-1.82640"/>
+      <trkpt lat="53.85077" lon="-1.82628"/>
+      <trkpt lat="53.85106" lon="-1.82620"/>
+      <trkpt lat="53.85142" lon="-1.82617"/>
+      <trkpt lat="53.85171" lon="-1.82618"/>
+      <trkpt lat="53.85286" lon="-1.82617"/>
+      <trkpt lat="53.85332" lon="-1.82619"/>
+      <trkpt lat="53.85365" lon="-1.82619"/>
+      <trkpt lat="53.85388" lon="-1.82611"/>
+      <trkpt lat="53.85418" lon="-1.82604"/>
+      <trkpt lat="53.85448" lon="-1.82592"/>
+      <trkpt lat="53.85474" lon="-1.82591"/>
+      <trkpt lat="53.85495" lon="-1.82596"/>
+      <trkpt lat="53.85521" lon="-1.82605"/>
+      <trkpt lat="53.85556" lon="-1.82623"/>
+      <trkpt lat="53.85577" lon="-1.82636"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|266</name>
+    <trkseg>
+      <trkpt lat="53.81654" lon="-1.90549"/>
+      <trkpt lat="53.81633" lon="-1.90547"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|77</name>
+    <trkseg>
+      <trkpt lat="53.85703" lon="-1.79223"/>
+      <trkpt lat="53.85753" lon="-1.79327"/>
+      <trkpt lat="53.85773" lon="-1.79364"/>
+      <trkpt lat="53.85807" lon="-1.79415"/>
+      <trkpt lat="53.85821" lon="-1.79424"/>
+      <trkpt lat="53.85927" lon="-1.79415"/>
+      <trkpt lat="53.85985" lon="-1.79422"/>
+      <trkpt lat="53.86014" lon="-1.79428"/>
+      <trkpt lat="53.86028" lon="-1.79437"/>
+      <trkpt lat="53.86051" lon="-1.79468"/>
+      <trkpt lat="53.86062" lon="-1.79495"/>
+      <trkpt lat="53.86077" lon="-1.79523"/>
+      <trkpt lat="53.86086" lon="-1.79532"/>
+      <trkpt lat="53.86098" lon="-1.79539"/>
+      <trkpt lat="53.86144" lon="-1.79537"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Baildon|85</name>
+    <trkseg>
+      <trkpt lat="53.84940" lon="-1.74886"/>
+      <trkpt lat="53.84927" lon="-1.74853"/>
+      <trkpt lat="53.84925" lon="-1.74845"/>
+      <trkpt lat="53.84925" lon="-1.74834"/>
+      <trkpt lat="53.84932" lon="-1.74812"/>
+      <trkpt lat="53.84940" lon="-1.74787"/>
+      <trkpt lat="53.84941" lon="-1.74781"/>
+      <trkpt lat="53.84941" lon="-1.74764"/>
+      <trkpt lat="53.84951" lon="-1.74714"/>
+      <trkpt lat="53.84960" lon="-1.74677"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|100</name>
+    <trkseg>
+      <trkpt lat="53.87927" lon="-1.78138"/>
+      <trkpt lat="53.87903" lon="-1.78150"/>
+      <trkpt lat="53.87882" lon="-1.78154"/>
+      <trkpt lat="53.87836" lon="-1.78155"/>
+      <trkpt lat="53.87801" lon="-1.78170"/>
+      <trkpt lat="53.87782" lon="-1.78171"/>
+      <trkpt lat="53.87759" lon="-1.78188"/>
+      <trkpt lat="53.87735" lon="-1.78209"/>
+      <trkpt lat="53.87708" lon="-1.78226"/>
+      <trkpt lat="53.87686" lon="-1.78235"/>
+      <trkpt lat="53.87665" lon="-1.78247"/>
+      <trkpt lat="53.87650" lon="-1.78260"/>
+      <trkpt lat="53.87638" lon="-1.78300"/>
+      <trkpt lat="53.87634" lon="-1.78356"/>
+      <trkpt lat="53.87635" lon="-1.78394"/>
+      <trkpt lat="53.87627" lon="-1.78415"/>
+      <trkpt lat="53.87606" lon="-1.78426"/>
+      <trkpt lat="53.87564" lon="-1.78429"/>
+      <trkpt lat="53.87538" lon="-1.78425"/>
+      <trkpt lat="53.87474" lon="-1.78458"/>
+      <trkpt lat="53.87460" lon="-1.78485"/>
+      <trkpt lat="53.87455" lon="-1.78529"/>
+      <trkpt lat="53.87448" lon="-1.78556"/>
+      <trkpt lat="53.87438" lon="-1.78553"/>
+      <trkpt lat="53.87421" lon="-1.78533"/>
+      <trkpt lat="53.87380" lon="-1.78487"/>
+      <trkpt lat="53.87365" lon="-1.78486"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|108#1</name>
+    <trkseg>
+      <trkpt lat="53.84955" lon="-1.89332"/>
+      <trkpt lat="53.84952" lon="-1.89337"/>
+      <trkpt lat="53.84939" lon="-1.89328"/>
+      <trkpt lat="53.84878" lon="-1.89424"/>
+      <trkpt lat="53.84850" lon="-1.89460"/>
+      <trkpt lat="53.84814" lon="-1.89513"/>
+      <trkpt lat="53.84724" lon="-1.89624"/>
+      <trkpt lat="53.84670" lon="-1.89688"/>
+      <trkpt lat="53.84642" lon="-1.89743"/>
+      <trkpt lat="53.84622" lon="-1.89777"/>
+      <trkpt lat="53.84549" lon="-1.89885"/>
+      <trkpt lat="53.84491" lon="-1.89973"/>
+      <trkpt lat="53.84396" lon="-1.90162"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|108#2</name>
+    <trkseg>
+      <trkpt lat="53.85176" lon="-1.89197"/>
+      <trkpt lat="53.85178" lon="-1.88930"/>
+      <trkpt lat="53.85176" lon="-1.88907"/>
+      <trkpt lat="53.85181" lon="-1.88801"/>
+      <trkpt lat="53.85270" lon="-1.88268"/>
+      <trkpt lat="53.85290" lon="-1.88140"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|126</name>
+    <trkseg>
+      <trkpt lat="53.83533" lon="-1.90240"/>
+      <trkpt lat="53.83538" lon="-1.89939"/>
+      <trkpt lat="53.83545" lon="-1.89915"/>
+      <trkpt lat="53.83547" lon="-1.89886"/>
+      <trkpt lat="53.83547" lon="-1.89845"/>
+      <trkpt lat="53.83551" lon="-1.89780"/>
+      <trkpt lat="53.83574" lon="-1.89653"/>
+      <trkpt lat="53.83586" lon="-1.89608"/>
+      <trkpt lat="53.83595" lon="-1.89559"/>
+      <trkpt lat="53.83619" lon="-1.89409"/>
+      <trkpt lat="53.83631" lon="-1.89360"/>
+      <trkpt lat="53.83657" lon="-1.89220"/>
+      <trkpt lat="53.83660" lon="-1.89163"/>
+      <trkpt lat="53.83669" lon="-1.89072"/>
+      <trkpt lat="53.83683" lon="-1.89004"/>
+      <trkpt lat="53.83717" lon="-1.88840"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|128</name>
+    <trkseg>
+      <trkpt lat="53.83631" lon="-1.89360"/>
+      <trkpt lat="53.83595" lon="-1.89359"/>
+      <trkpt lat="53.83545" lon="-1.89340"/>
+      <trkpt lat="53.83453" lon="-1.89312"/>
+      <trkpt lat="53.83392" lon="-1.89295"/>
+      <trkpt lat="53.83346" lon="-1.89281"/>
+      <trkpt lat="53.83333" lon="-1.89270"/>
+      <trkpt lat="53.83326" lon="-1.89261"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|134</name>
+    <trkseg>
+      <trkpt lat="53.82969" lon="-1.90758"/>
+      <trkpt lat="53.83007" lon="-1.90769"/>
+      <trkpt lat="53.83028" lon="-1.90786"/>
+      <trkpt lat="53.83041" lon="-1.90799"/>
+      <trkpt lat="53.83057" lon="-1.90808"/>
+      <trkpt lat="53.83114" lon="-1.90834"/>
+      <trkpt lat="53.83147" lon="-1.90837"/>
+      <trkpt lat="53.83153" lon="-1.90830"/>
+      <trkpt lat="53.83157" lon="-1.90864"/>
+      <trkpt lat="53.83170" lon="-1.90936"/>
+      <trkpt lat="53.83173" lon="-1.90992"/>
+      <trkpt lat="53.83212" lon="-1.91027"/>
+      <trkpt lat="53.83230" lon="-1.91048"/>
+      <trkpt lat="53.83232" lon="-1.91062"/>
+      <trkpt lat="53.83221" lon="-1.91117"/>
+      <trkpt lat="53.83208" lon="-1.91205"/>
+      <trkpt lat="53.83197" lon="-1.91294"/>
+      <trkpt lat="53.83189" lon="-1.91338"/>
+      <trkpt lat="53.83191" lon="-1.91356"/>
+      <trkpt lat="53.83198" lon="-1.91362"/>
+      <trkpt lat="53.83225" lon="-1.91361"/>
+      <trkpt lat="53.83253" lon="-1.91378"/>
+      <trkpt lat="53.83261" lon="-1.91391"/>
+      <trkpt lat="53.83264" lon="-1.91403"/>
+      <trkpt lat="53.83268" lon="-1.91484"/>
+      <trkpt lat="53.83273" lon="-1.91502"/>
+      <trkpt lat="53.83281" lon="-1.91515"/>
+      <trkpt lat="53.83291" lon="-1.91524"/>
+      <trkpt lat="53.83316" lon="-1.91540"/>
+      <trkpt lat="53.83322" lon="-1.91549"/>
+      <trkpt lat="53.83337" lon="-1.91640"/>
+      <trkpt lat="53.83345" lon="-1.91684"/>
+      <trkpt lat="53.83369" lon="-1.91787"/>
+      <trkpt lat="53.83380" lon="-1.91840"/>
+      <trkpt lat="53.83404" lon="-1.91981"/>
+      <trkpt lat="53.83437" lon="-1.92191"/>
+      <trkpt lat="53.83446" lon="-1.92258"/>
+      <trkpt lat="53.83460" lon="-1.92396"/>
+      <trkpt lat="53.83458" lon="-1.92551"/>
+      <trkpt lat="53.83457" lon="-1.92557"/>
+      <trkpt lat="53.83456" lon="-1.92655"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|136</name>
+    <trkseg>
+      <trkpt lat="53.83121" lon="-1.91570"/>
+      <trkpt lat="53.83114" lon="-1.91612"/>
+      <trkpt lat="53.83090" lon="-1.91802"/>
+      <trkpt lat="53.83065" lon="-1.91969"/>
+      <trkpt lat="53.83061" lon="-1.92012"/>
+      <trkpt lat="53.83057" lon="-1.92091"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|136</name>
+    <trkseg>
+      <trkpt lat="53.83268" lon="-1.91484"/>
+      <trkpt lat="53.83253" lon="-1.91494"/>
+      <trkpt lat="53.83249" lon="-1.91497"/>
+      <trkpt lat="53.83243" lon="-1.91509"/>
+      <trkpt lat="53.83242" lon="-1.91526"/>
+      <trkpt lat="53.83242" lon="-1.91546"/>
+      <trkpt lat="53.83241" lon="-1.91592"/>
+      <trkpt lat="53.83236" lon="-1.91633"/>
+      <trkpt lat="53.83221" lon="-1.91662"/>
+      <trkpt lat="53.83210" lon="-1.91681"/>
+      <trkpt lat="53.83200" lon="-1.91694"/>
+      <trkpt lat="53.83188" lon="-1.91700"/>
+      <trkpt lat="53.83176" lon="-1.91693"/>
+      <trkpt lat="53.83164" lon="-1.91670"/>
+      <trkpt lat="53.83158" lon="-1.91635"/>
+      <trkpt lat="53.83144" lon="-1.91597"/>
+      <trkpt lat="53.83133" lon="-1.91580"/>
+      <trkpt lat="53.83121" lon="-1.91570"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|140</name>
+    <trkseg>
+      <trkpt lat="53.82643" lon="-1.90428"/>
+      <trkpt lat="53.82738" lon="-1.90467"/>
+      <trkpt lat="53.82755" lon="-1.90488"/>
+      <trkpt lat="53.82776" lon="-1.90556"/>
+      <trkpt lat="53.82784" lon="-1.90578"/>
+      <trkpt lat="53.82793" lon="-1.90589"/>
+      <trkpt lat="53.82867" lon="-1.90627"/>
+      <trkpt lat="53.82889" lon="-1.90652"/>
+      <trkpt lat="53.82915" lon="-1.90676"/>
+      <trkpt lat="53.82945" lon="-1.90719"/>
+      <trkpt lat="53.82969" lon="-1.90758"/>
+      <trkpt lat="53.82955" lon="-1.90810"/>
+      <trkpt lat="53.82938" lon="-1.90890"/>
+      <trkpt lat="53.82920" lon="-1.90964"/>
+      <trkpt lat="53.82901" lon="-1.91058"/>
+      <trkpt lat="53.82901" lon="-1.91118"/>
+      <trkpt lat="53.82896" lon="-1.91226"/>
+      <trkpt lat="53.82887" lon="-1.91328"/>
+      <trkpt lat="53.82879" lon="-1.91385"/>
+      <trkpt lat="53.82869" lon="-1.91426"/>
+      <trkpt lat="53.82865" lon="-1.91501"/>
+      <trkpt lat="53.82866" lon="-1.91601"/>
+      <trkpt lat="53.82868" lon="-1.91691"/>
+      <trkpt lat="53.82869" lon="-1.91750"/>
+      <trkpt lat="53.82849" lon="-1.91778"/>
+      <trkpt lat="53.82834" lon="-1.92066"/>
+      <trkpt lat="53.82830" lon="-1.92188"/>
+      <trkpt lat="53.82831" lon="-1.92268"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|141</name>
+    <trkseg>
+      <trkpt lat="53.82867" lon="-1.90627"/>
+      <trkpt lat="53.82903" lon="-1.90610"/>
+      <trkpt lat="53.82917" lon="-1.90592"/>
+      <trkpt lat="53.82928" lon="-1.90574"/>
+      <trkpt lat="53.82933" lon="-1.90544"/>
+      <trkpt lat="53.82940" lon="-1.90517"/>
+      <trkpt lat="53.82954" lon="-1.90525"/>
+      <trkpt lat="53.82971" lon="-1.90535"/>
+      <trkpt lat="53.82990" lon="-1.90538"/>
+      <trkpt lat="53.83011" lon="-1.90523"/>
+      <trkpt lat="53.83027" lon="-1.90509"/>
+      <trkpt lat="53.83036" lon="-1.90491"/>
+      <trkpt lat="53.83041" lon="-1.90463"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|142</name>
+    <trkseg>
+      <trkpt lat="53.83153" lon="-1.90830"/>
+      <trkpt lat="53.83155" lon="-1.90812"/>
+      <trkpt lat="53.83154" lon="-1.90783"/>
+      <trkpt lat="53.83174" lon="-1.90731"/>
+      <trkpt lat="53.83128" lon="-1.90672"/>
+      <trkpt lat="53.83116" lon="-1.90619"/>
+      <trkpt lat="53.83102" lon="-1.90596"/>
+      <trkpt lat="53.83095" lon="-1.90581"/>
+      <trkpt lat="53.83089" lon="-1.90554"/>
+      <trkpt lat="53.83072" lon="-1.90519"/>
+      <trkpt lat="53.83044" lon="-1.90476"/>
+      <trkpt lat="53.83041" lon="-1.90463"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|146</name>
+    <trkseg>
+      <trkpt lat="53.82404" lon="-1.91477"/>
+      <trkpt lat="53.82387" lon="-1.91550"/>
+      <trkpt lat="53.82297" lon="-1.91985"/>
+      <trkpt lat="53.82284" lon="-1.92042"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|151#1</name>
+    <trkseg>
+      <trkpt lat="53.82391" lon="-1.85331"/>
+      <trkpt lat="53.82395" lon="-1.85311"/>
+      <trkpt lat="53.82400" lon="-1.85261"/>
+      <trkpt lat="53.82404" lon="-1.85255"/>
+      <trkpt lat="53.82415" lon="-1.85252"/>
+      <trkpt lat="53.82416" lon="-1.85247"/>
+      <trkpt lat="53.82423" lon="-1.85176"/>
+      <trkpt lat="53.82427" lon="-1.85084"/>
+      <trkpt lat="53.82460" lon="-1.85036"/>
+      <trkpt lat="53.82480" lon="-1.84997"/>
+      <trkpt lat="53.82504" lon="-1.84956"/>
+      <trkpt lat="53.82519" lon="-1.84913"/>
+      <trkpt lat="53.82528" lon="-1.84877"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|151#2</name>
+    <trkseg>
+      <trkpt lat="53.82537" lon="-1.84842"/>
+      <trkpt lat="53.82543" lon="-1.84803"/>
+      <trkpt lat="53.82549" lon="-1.84762"/>
+      <trkpt lat="53.82550" lon="-1.84721"/>
+      <trkpt lat="53.82543" lon="-1.84683"/>
+      <trkpt lat="53.82549" lon="-1.84640"/>
+      <trkpt lat="53.82552" lon="-1.84607"/>
+      <trkpt lat="53.82550" lon="-1.84591"/>
+      <trkpt lat="53.82545" lon="-1.84585"/>
+      <trkpt lat="53.82533" lon="-1.84577"/>
+      <trkpt lat="53.82519" lon="-1.84556"/>
+      <trkpt lat="53.82477" lon="-1.84491"/>
+      <trkpt lat="53.82473" lon="-1.84488"/>
+      <trkpt lat="53.82467" lon="-1.84492"/>
+      <trkpt lat="53.82445" lon="-1.84453"/>
+      <trkpt lat="53.82433" lon="-1.84428"/>
+      <trkpt lat="53.82428" lon="-1.84413"/>
+      <trkpt lat="53.82412" lon="-1.84324"/>
+      <trkpt lat="53.82409" lon="-1.84225"/>
+      <trkpt lat="53.82412" lon="-1.84152"/>
+      <trkpt lat="53.82413" lon="-1.84067"/>
+      <trkpt lat="53.82419" lon="-1.84017"/>
+      <trkpt lat="53.82420" lon="-1.83994"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|165</name>
+    <trkseg>
+      <trkpt lat="53.82992" lon="-1.85742"/>
+      <trkpt lat="53.82963" lon="-1.85836"/>
+      <trkpt lat="53.82902" lon="-1.86050"/>
+      <trkpt lat="53.82872" lon="-1.86151"/>
+      <trkpt lat="53.82836" lon="-1.86239"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|165</name>
+    <trkseg>
+      <trkpt lat="53.82667" lon="-1.86286"/>
+      <trkpt lat="53.82667" lon="-1.86277"/>
+      <trkpt lat="53.82678" lon="-1.86241"/>
+      <trkpt lat="53.82692" lon="-1.86236"/>
+      <trkpt lat="53.82704" lon="-1.86243"/>
+      <trkpt lat="53.82718" lon="-1.86274"/>
+      <trkpt lat="53.82745" lon="-1.86300"/>
+      <trkpt lat="53.82774" lon="-1.86317"/>
+      <trkpt lat="53.82803" lon="-1.86323"/>
+      <trkpt lat="53.82814" lon="-1.86320"/>
+      <trkpt lat="53.82824" lon="-1.86269"/>
+      <trkpt lat="53.82836" lon="-1.86239"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|204#1</name>
+    <trkseg>
+      <trkpt lat="53.82268" lon="-1.89411"/>
+      <trkpt lat="53.82360" lon="-1.89219"/>
+      <trkpt lat="53.82385" lon="-1.89164"/>
+      <trkpt lat="53.82406" lon="-1.89114"/>
+      <trkpt lat="53.82407" lon="-1.89108"/>
+      <trkpt lat="53.82439" lon="-1.88934"/>
+      <trkpt lat="53.82456" lon="-1.88828"/>
+      <trkpt lat="53.82469" lon="-1.88729"/>
+      <trkpt lat="53.82471" lon="-1.88711"/>
+      <trkpt lat="53.82474" lon="-1.88703"/>
+      <trkpt lat="53.82477" lon="-1.88652"/>
+      <trkpt lat="53.82469" lon="-1.88605"/>
+      <trkpt lat="53.82467" lon="-1.88582"/>
+      <trkpt lat="53.82469" lon="-1.88551"/>
+      <trkpt lat="53.82480" lon="-1.88499"/>
+      <trkpt lat="53.82484" lon="-1.88437"/>
+      <trkpt lat="53.82485" lon="-1.88425"/>
+      <trkpt lat="53.82492" lon="-1.88412"/>
+      <trkpt lat="53.82499" lon="-1.88403"/>
+      <trkpt lat="53.82507" lon="-1.88400"/>
+      <trkpt lat="53.82522" lon="-1.88380"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|204#2</name>
+    <trkseg>
+      <trkpt lat="53.82522" lon="-1.88380"/>
+      <trkpt lat="53.82530" lon="-1.88361"/>
+      <trkpt lat="53.82533" lon="-1.88342"/>
+      <trkpt lat="53.82530" lon="-1.88329"/>
+      <trkpt lat="53.82526" lon="-1.88311"/>
+      <trkpt lat="53.82519" lon="-1.88294"/>
+      <trkpt lat="53.82505" lon="-1.88267"/>
+      <trkpt lat="53.82490" lon="-1.88249"/>
+      <trkpt lat="53.82454" lon="-1.88219"/>
+      <trkpt lat="53.82448" lon="-1.88202"/>
+      <trkpt lat="53.82463" lon="-1.87967"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|212</name>
+    <trkseg>
+      <trkpt lat="53.81687" lon="-1.90531"/>
+      <trkpt lat="53.81712" lon="-1.90489"/>
+      <trkpt lat="53.81741" lon="-1.90426"/>
+      <trkpt lat="53.81764" lon="-1.90364"/>
+      <trkpt lat="53.81777" lon="-1.90311"/>
+      <trkpt lat="53.81788" lon="-1.90232"/>
+      <trkpt lat="53.81794" lon="-1.90137"/>
+      <trkpt lat="53.81801" lon="-1.90054"/>
+      <trkpt lat="53.81814" lon="-1.90011"/>
+      <trkpt lat="53.81823" lon="-1.89971"/>
+      <trkpt lat="53.81827" lon="-1.89898"/>
+      <trkpt lat="53.81838" lon="-1.89868"/>
+      <trkpt lat="53.81896" lon="-1.89746"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|216</name>
+    <trkseg>
+      <trkpt lat="53.82252" lon="-1.89403"/>
+      <trkpt lat="53.82229" lon="-1.89419"/>
+      <trkpt lat="53.82160" lon="-1.89475"/>
+      <trkpt lat="53.82113" lon="-1.89511"/>
+      <trkpt lat="53.82072" lon="-1.89545"/>
+      <trkpt lat="53.81994" lon="-1.89606"/>
+      <trkpt lat="53.81955" lon="-1.89637"/>
+      <trkpt lat="53.81932" lon="-1.89687"/>
+      <trkpt lat="53.81913" lon="-1.89732"/>
+      <trkpt lat="53.81905" lon="-1.89742"/>
+      <trkpt lat="53.81896" lon="-1.89746"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|219</name>
+    <trkseg>
+      <trkpt lat="53.81465" lon="-1.88866"/>
+      <trkpt lat="53.81505" lon="-1.88836"/>
+      <trkpt lat="53.81523" lon="-1.88807"/>
+      <trkpt lat="53.81538" lon="-1.88772"/>
+      <trkpt lat="53.81551" lon="-1.88735"/>
+      <trkpt lat="53.81570" lon="-1.88709"/>
+      <trkpt lat="53.81577" lon="-1.88679"/>
+      <trkpt lat="53.81561" lon="-1.88627"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|222</name>
+    <trkseg>
+      <trkpt lat="53.81654" lon="-1.90549"/>
+      <trkpt lat="53.81664" lon="-1.90582"/>
+      <trkpt lat="53.81677" lon="-1.90611"/>
+      <trkpt lat="53.81696" lon="-1.90653"/>
+      <trkpt lat="53.81744" lon="-1.90702"/>
+      <trkpt lat="53.81779" lon="-1.90733"/>
+      <trkpt lat="53.81839" lon="-1.90794"/>
+      <trkpt lat="53.81855" lon="-1.90820"/>
+      <trkpt lat="53.81870" lon="-1.90860"/>
+      <trkpt lat="53.81888" lon="-1.90896"/>
+      <trkpt lat="53.81931" lon="-1.90960"/>
+      <trkpt lat="53.81986" lon="-1.90989"/>
+      <trkpt lat="53.82023" lon="-1.91003"/>
+      <trkpt lat="53.82043" lon="-1.91017"/>
+      <trkpt lat="53.82061" lon="-1.91035"/>
+      <trkpt lat="53.82077" lon="-1.91063"/>
+      <trkpt lat="53.82094" lon="-1.91100"/>
+      <trkpt lat="53.82110" lon="-1.91124"/>
+      <trkpt lat="53.82117" lon="-1.91132"/>
+      <trkpt lat="53.82152" lon="-1.91145"/>
+      <trkpt lat="53.82331" lon="-1.91268"/>
+      <trkpt lat="53.82338" lon="-1.91269"/>
+      <trkpt lat="53.82339" lon="-1.91269"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|223</name>
+    <trkseg>
+      <trkpt lat="53.81888" lon="-1.90896"/>
+      <trkpt lat="53.81903" lon="-1.90856"/>
+      <trkpt lat="53.81907" lon="-1.90817"/>
+      <trkpt lat="53.81898" lon="-1.90808"/>
+      <trkpt lat="53.81896" lon="-1.90789"/>
+      <trkpt lat="53.81905" lon="-1.90707"/>
+      <trkpt lat="53.81919" lon="-1.90619"/>
+      <trkpt lat="53.81932" lon="-1.90524"/>
+      <trkpt lat="53.81932" lon="-1.90412"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|226</name>
+    <trkseg>
+      <trkpt lat="53.81600" lon="-1.92116"/>
+      <trkpt lat="53.81612" lon="-1.92159"/>
+      <trkpt lat="53.81629" lon="-1.92202"/>
+      <trkpt lat="53.81643" lon="-1.92257"/>
+      <trkpt lat="53.81671" lon="-1.92349"/>
+      <trkpt lat="53.81688" lon="-1.92392"/>
+      <trkpt lat="53.81747" lon="-1.92495"/>
+      <trkpt lat="53.81766" lon="-1.92525"/>
+      <trkpt lat="53.81806" lon="-1.92583"/>
+      <trkpt lat="53.81861" lon="-1.92706"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|227</name>
+    <trkseg>
+      <trkpt lat="53.81397" lon="-1.91520"/>
+      <trkpt lat="53.81408" lon="-1.91591"/>
+      <trkpt lat="53.81444" lon="-1.91751"/>
+      <trkpt lat="53.81458" lon="-1.91794"/>
+      <trkpt lat="53.81479" lon="-1.91835"/>
+      <trkpt lat="53.81503" lon="-1.91873"/>
+      <trkpt lat="53.81522" lon="-1.91908"/>
+      <trkpt lat="53.81571" lon="-1.92042"/>
+      <trkpt lat="53.81600" lon="-1.92116"/>
+      <trkpt lat="53.81593" lon="-1.92318"/>
+      <trkpt lat="53.81592" lon="-1.92405"/>
+      <trkpt lat="53.81590" lon="-1.92555"/>
+      <trkpt lat="53.81577" lon="-1.92812"/>
+      <trkpt lat="53.81580" lon="-1.92815"/>
+      <trkpt lat="53.81580" lon="-1.92827"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|229</name>
+    <trkseg>
+      <trkpt lat="53.81273" lon="-1.91355"/>
+      <trkpt lat="53.81319" lon="-1.91404"/>
+      <trkpt lat="53.81356" lon="-1.91447"/>
+      <trkpt lat="53.81379" lon="-1.91486"/>
+      <trkpt lat="53.81397" lon="-1.91520"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|23#1</name>
+    <trkseg>
+      <trkpt lat="53.83958" lon="-1.82612"/>
+      <trkpt lat="53.83963" lon="-1.82621"/>
+      <trkpt lat="53.83968" lon="-1.82621"/>
+      <trkpt lat="53.83976" lon="-1.82614"/>
+      <trkpt lat="53.83987" lon="-1.82602"/>
+      <trkpt lat="53.83989" lon="-1.82595"/>
+      <trkpt lat="53.83999" lon="-1.82524"/>
+      <trkpt lat="53.84002" lon="-1.82520"/>
+      <trkpt lat="53.84005" lon="-1.82523"/>
+      <trkpt lat="53.84041" lon="-1.82635"/>
+      <trkpt lat="53.84045" lon="-1.82641"/>
+      <trkpt lat="53.84070" lon="-1.82655"/>
+      <trkpt lat="53.84112" lon="-1.82665"/>
+      <trkpt lat="53.84131" lon="-1.82667"/>
+      <trkpt lat="53.84137" lon="-1.82671"/>
+      <trkpt lat="53.84195" lon="-1.82809"/>
+      <trkpt lat="53.84222" lon="-1.82861"/>
+      <trkpt lat="53.84317" lon="-1.83020"/>
+      <trkpt lat="53.84355" lon="-1.83073"/>
+      <trkpt lat="53.84364" lon="-1.83088"/>
+      <trkpt lat="53.84503" lon="-1.83273"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|23#2</name>
+    <trkseg>
+      <trkpt lat="53.84514" lon="-1.83292"/>
+      <trkpt lat="53.84523" lon="-1.83337"/>
+      <trkpt lat="53.84526" lon="-1.83364"/>
+      <trkpt lat="53.84525" lon="-1.83415"/>
+      <trkpt lat="53.84528" lon="-1.83430"/>
+      <trkpt lat="53.84537" lon="-1.83464"/>
+      <trkpt lat="53.84540" lon="-1.83481"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|237</name>
+    <trkseg>
+      <trkpt lat="53.82129" lon="-1.86104"/>
+      <trkpt lat="53.82132" lon="-1.86106"/>
+      <trkpt lat="53.82163" lon="-1.86116"/>
+      <trkpt lat="53.82185" lon="-1.86119"/>
+      <trkpt lat="53.82219" lon="-1.86106"/>
+      <trkpt lat="53.82234" lon="-1.86103"/>
+      <trkpt lat="53.82250" lon="-1.86111"/>
+      <trkpt lat="53.82270" lon="-1.86115"/>
+      <trkpt lat="53.82281" lon="-1.86112"/>
+      <trkpt lat="53.82287" lon="-1.86108"/>
+      <trkpt lat="53.82300" lon="-1.86083"/>
+      <trkpt lat="53.82311" lon="-1.86058"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|95</name>
+    <trkseg>
+      <trkpt lat="53.86668" lon="-1.77247"/>
+      <trkpt lat="53.86665" lon="-1.77289"/>
+      <trkpt lat="53.86665" lon="-1.77339"/>
+      <trkpt lat="53.86669" lon="-1.77365"/>
+      <trkpt lat="53.86670" lon="-1.77386"/>
+      <trkpt lat="53.86670" lon="-1.77468"/>
+      <trkpt lat="53.86666" lon="-1.77520"/>
+      <trkpt lat="53.86658" lon="-1.77609"/>
+      <trkpt lat="53.86659" lon="-1.77667"/>
+      <trkpt lat="53.86659" lon="-1.77675"/>
+      <trkpt lat="53.86661" lon="-1.77689"/>
+      <trkpt lat="53.86679" lon="-1.77726"/>
+      <trkpt lat="53.86685" lon="-1.77732"/>
+      <trkpt lat="53.86705" lon="-1.77742"/>
+      <trkpt lat="53.86777" lon="-1.77785"/>
+      <trkpt lat="53.86813" lon="-1.77817"/>
+      <trkpt lat="53.86845" lon="-1.77872"/>
+      <trkpt lat="53.86886" lon="-1.77915"/>
+      <trkpt lat="53.86975" lon="-1.77979"/>
+      <trkpt lat="53.87005" lon="-1.77997"/>
+      <trkpt lat="53.87016" lon="-1.78008"/>
+      <trkpt lat="53.87045" lon="-1.78048"/>
+      <trkpt lat="53.87067" lon="-1.78083"/>
+      <trkpt lat="53.87132" lon="-1.78234"/>
+      <trkpt lat="53.87158" lon="-1.78288"/>
+      <trkpt lat="53.87171" lon="-1.78312"/>
+      <trkpt lat="53.87179" lon="-1.78335"/>
+      <trkpt lat="53.87184" lon="-1.78343"/>
+      <trkpt lat="53.87188" lon="-1.78346"/>
+      <trkpt lat="53.87214" lon="-1.78343"/>
+      <trkpt lat="53.87223" lon="-1.78344"/>
+      <trkpt lat="53.87229" lon="-1.78349"/>
+      <trkpt lat="53.87234" lon="-1.78359"/>
+      <trkpt lat="53.87247" lon="-1.78396"/>
+      <trkpt lat="53.87255" lon="-1.78414"/>
+      <trkpt lat="53.87286" lon="-1.78465"/>
+      <trkpt lat="53.87289" lon="-1.78452"/>
+      <trkpt lat="53.87294" lon="-1.78447"/>
+      <trkpt lat="53.87331" lon="-1.78438"/>
+      <trkpt lat="53.87344" lon="-1.78439"/>
+      <trkpt lat="53.87351" lon="-1.78450"/>
+      <trkpt lat="53.87358" lon="-1.78464"/>
+      <trkpt lat="53.87365" lon="-1.78486"/>
+      <trkpt lat="53.87370" lon="-1.78525"/>
+      <trkpt lat="53.87373" lon="-1.78609"/>
+      <trkpt lat="53.87398" lon="-1.78856"/>
+      <trkpt lat="53.87399" lon="-1.78939"/>
+      <trkpt lat="53.87394" lon="-1.78990"/>
+      <trkpt lat="53.87389" lon="-1.79025"/>
+      <trkpt lat="53.87384" lon="-1.79102"/>
+      <trkpt lat="53.87384" lon="-1.79142"/>
+      <trkpt lat="53.87389" lon="-1.79171"/>
+      <trkpt lat="53.87397" lon="-1.79189"/>
+      <trkpt lat="53.87407" lon="-1.79204"/>
+      <trkpt lat="53.87416" lon="-1.79212"/>
+      <trkpt lat="53.87428" lon="-1.79218"/>
+      <trkpt lat="53.87487" lon="-1.79229"/>
+      <trkpt lat="53.87513" lon="-1.79243"/>
+      <trkpt lat="53.87529" lon="-1.79261"/>
+      <trkpt lat="53.87536" lon="-1.79273"/>
+      <trkpt lat="53.87562" lon="-1.79343"/>
+      <trkpt lat="53.87578" lon="-1.79378"/>
+      <trkpt lat="53.87585" lon="-1.79387"/>
+      <trkpt lat="53.87607" lon="-1.79413"/>
+      <trkpt lat="53.87655" lon="-1.79450"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|11#1</name>
+    <trkseg>
+      <trkpt lat="53.81127" lon="-1.91782"/>
+      <trkpt lat="53.80942" lon="-1.91608"/>
+      <trkpt lat="53.80879" lon="-1.91552"/>
+      <trkpt lat="53.80820" lon="-1.91515"/>
+      <trkpt lat="53.80818" lon="-1.91514"/>
+      <trkpt lat="53.80802" lon="-1.91420"/>
+      <trkpt lat="53.80794" lon="-1.91379"/>
+      <trkpt lat="53.80785" lon="-1.91354"/>
+      <trkpt lat="53.80775" lon="-1.91337"/>
+      <trkpt lat="53.80749" lon="-1.91289"/>
+      <trkpt lat="53.80736" lon="-1.91256"/>
+      <trkpt lat="53.80726" lon="-1.91212"/>
+      <trkpt lat="53.80719" lon="-1.91187"/>
+      <trkpt lat="53.80704" lon="-1.91148"/>
+      <trkpt lat="53.80688" lon="-1.91105"/>
+      <trkpt lat="53.80670" lon="-1.91057"/>
+      <trkpt lat="53.80667" lon="-1.91022"/>
+      <trkpt lat="53.80669" lon="-1.90996"/>
+      <trkpt lat="53.80661" lon="-1.90953"/>
+      <trkpt lat="53.80657" lon="-1.90929"/>
+      <trkpt lat="53.80657" lon="-1.90887"/>
+      <trkpt lat="53.80646" lon="-1.90846"/>
+      <trkpt lat="53.80638" lon="-1.90811"/>
+      <trkpt lat="53.80637" lon="-1.90778"/>
+      <trkpt lat="53.80638" lon="-1.90731"/>
+      <trkpt lat="53.80647" lon="-1.90650"/>
+      <trkpt lat="53.80652" lon="-1.90611"/>
+      <trkpt lat="53.80644" lon="-1.90572"/>
+      <trkpt lat="53.80650" lon="-1.90530"/>
+      <trkpt lat="53.80659" lon="-1.90493"/>
+      <trkpt lat="53.80669" lon="-1.90461"/>
+      <trkpt lat="53.80662" lon="-1.90403"/>
+      <trkpt lat="53.80658" lon="-1.90354"/>
+      <trkpt lat="53.80658" lon="-1.90300"/>
+      <trkpt lat="53.80663" lon="-1.90281"/>
+      <trkpt lat="53.80672" lon="-1.90266"/>
+      <trkpt lat="53.80697" lon="-1.90232"/>
+      <trkpt lat="53.80701" lon="-1.90215"/>
+      <trkpt lat="53.80703" lon="-1.90193"/>
+      <trkpt lat="53.80705" lon="-1.90112"/>
+      <trkpt lat="53.80705" lon="-1.90032"/>
+      <trkpt lat="53.80713" lon="-1.90004"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|11#2</name>
+    <trkseg>
+      <trkpt lat="53.81128" lon="-1.91783"/>
+      <trkpt lat="53.81172" lon="-1.91820"/>
+      <trkpt lat="53.81182" lon="-1.91822"/>
+      <trkpt lat="53.81193" lon="-1.91815"/>
+      <trkpt lat="53.81196" lon="-1.91815"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|46</name>
+    <trkseg>
+      <trkpt lat="53.80319" lon="-1.88979"/>
+      <trkpt lat="53.80346" lon="-1.88893"/>
+      <trkpt lat="53.80348" lon="-1.88885"/>
+      <trkpt lat="53.80349" lon="-1.88865"/>
+      <trkpt lat="53.80347" lon="-1.88755"/>
+      <trkpt lat="53.80343" lon="-1.88545"/>
+      <trkpt lat="53.80350" lon="-1.88463"/>
+      <trkpt lat="53.80361" lon="-1.88269"/>
+      <trkpt lat="53.80362" lon="-1.88213"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|49</name>
+    <trkseg>
+      <trkpt lat="53.80362" lon="-1.88213"/>
+      <trkpt lat="53.80351" lon="-1.88221"/>
+      <trkpt lat="53.80334" lon="-1.88224"/>
+      <trkpt lat="53.80323" lon="-1.88222"/>
+      <trkpt lat="53.80307" lon="-1.88219"/>
+      <trkpt lat="53.80289" lon="-1.88204"/>
+      <trkpt lat="53.80271" lon="-1.88191"/>
+      <trkpt lat="53.80237" lon="-1.88172"/>
+      <trkpt lat="53.80231" lon="-1.88170"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|66</name>
+    <trkseg>
+      <trkpt lat="53.78296" lon="-1.90994"/>
+      <trkpt lat="53.78294" lon="-1.90868"/>
+      <trkpt lat="53.78290" lon="-1.90547"/>
+      <trkpt lat="53.78288" lon="-1.90449"/>
+      <trkpt lat="53.78291" lon="-1.90404"/>
+      <trkpt lat="53.78299" lon="-1.90318"/>
+      <trkpt lat="53.78303" lon="-1.90274"/>
+      <trkpt lat="53.78301" lon="-1.90184"/>
+      <trkpt lat="53.78296" lon="-1.90047"/>
+      <trkpt lat="53.78275" lon="-1.89537"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|70</name>
+    <trkseg>
+      <trkpt lat="53.78290" lon="-1.90547"/>
+      <trkpt lat="53.78241" lon="-1.90551"/>
+      <trkpt lat="53.78218" lon="-1.90556"/>
+      <trkpt lat="53.78155" lon="-1.90615"/>
+      <trkpt lat="53.78145" lon="-1.90624"/>
+      <trkpt lat="53.78128" lon="-1.90627"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|74</name>
+    <trkseg>
+      <trkpt lat="53.78504" lon="-1.91508"/>
+      <trkpt lat="53.78500" lon="-1.91532"/>
+      <trkpt lat="53.78492" lon="-1.91548"/>
+      <trkpt lat="53.78480" lon="-1.91564"/>
+      <trkpt lat="53.78450" lon="-1.91586"/>
+      <trkpt lat="53.78434" lon="-1.91606"/>
+      <trkpt lat="53.78402" lon="-1.91654"/>
+      <trkpt lat="53.78384" lon="-1.91695"/>
+      <trkpt lat="53.78358" lon="-1.91726"/>
+      <trkpt lat="53.78351" lon="-1.91740"/>
+      <trkpt lat="53.78348" lon="-1.91783"/>
+      <trkpt lat="53.78343" lon="-1.91802"/>
+      <trkpt lat="53.78334" lon="-1.91816"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|81</name>
+    <trkseg>
+      <trkpt lat="53.80029" lon="-1.89949"/>
+      <trkpt lat="53.80041" lon="-1.89957"/>
+      <trkpt lat="53.80183" lon="-1.90050"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Denholme|85</name>
+    <trkseg>
+      <trkpt lat="53.78891" lon="-1.92793"/>
+      <trkpt lat="53.78857" lon="-1.92758"/>
+      <trkpt lat="53.78815" lon="-1.92732"/>
+      <trkpt lat="53.78772" lon="-1.92702"/>
+      <trkpt lat="53.78731" lon="-1.92648"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|1#1</name>
+    <trkseg>
+      <trkpt lat="53.93808" lon="-1.83122"/>
+      <trkpt lat="53.93787" lon="-1.83079"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|1#2</name>
+    <trkseg>
+      <trkpt lat="53.93808" lon="-1.83122"/>
+      <trkpt lat="53.93816" lon="-1.83160"/>
+      <trkpt lat="53.93825" lon="-1.83265"/>
+      <trkpt lat="53.93823" lon="-1.83300"/>
+      <trkpt lat="53.93894" lon="-1.83321"/>
+      <trkpt lat="53.93905" lon="-1.83327"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|1#3</name>
+    <trkseg>
+      <trkpt lat="53.93905" lon="-1.83327"/>
+      <trkpt lat="53.93891" lon="-1.83295"/>
+      <trkpt lat="53.93869" lon="-1.83231"/>
+      <trkpt lat="53.93857" lon="-1.83210"/>
+      <trkpt lat="53.93840" lon="-1.83170"/>
+      <trkpt lat="53.93830" lon="-1.83152"/>
+      <trkpt lat="53.93819" lon="-1.83135"/>
+      <trkpt lat="53.93808" lon="-1.83122"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|1#4</name>
+    <trkseg>
+      <trkpt lat="53.93905" lon="-1.83327"/>
+      <trkpt lat="53.93970" lon="-1.83362"/>
+      <trkpt lat="53.93976" lon="-1.83367"/>
+      <trkpt lat="53.93979" lon="-1.83374"/>
+      <trkpt lat="53.93979" lon="-1.83393"/>
+      <trkpt lat="53.93954" lon="-1.83511"/>
+      <trkpt lat="53.93949" lon="-1.83543"/>
+      <trkpt lat="53.93946" lon="-1.83583"/>
+      <trkpt lat="53.93947" lon="-1.83659"/>
+      <trkpt lat="53.93950" lon="-1.83700"/>
+      <trkpt lat="53.93964" lon="-1.83778"/>
+      <trkpt lat="53.93966" lon="-1.83799"/>
+      <trkpt lat="53.93966" lon="-1.83831"/>
+      <trkpt lat="53.93965" lon="-1.83885"/>
+      <trkpt lat="53.93958" lon="-1.83973"/>
+      <trkpt lat="53.93952" lon="-1.84090"/>
+      <trkpt lat="53.93947" lon="-1.84136"/>
+      <trkpt lat="53.93943" lon="-1.84154"/>
+      <trkpt lat="53.93934" lon="-1.84179"/>
+      <trkpt lat="53.93933" lon="-1.84192"/>
+      <trkpt lat="53.93950" lon="-1.84318"/>
+      <trkpt lat="53.93968" lon="-1.84415"/>
+      <trkpt lat="53.93987" lon="-1.84496"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|32</name>
+    <trkseg>
+      <trkpt lat="53.82187" lon="-1.82809"/>
+      <trkpt lat="53.82171" lon="-1.82818"/>
+      <trkpt lat="53.82114" lon="-1.82843"/>
+      <trkpt lat="53.82067" lon="-1.82858"/>
+      <trkpt lat="53.82021" lon="-1.82879"/>
+      <trkpt lat="53.81990" lon="-1.82897"/>
+      <trkpt lat="53.81895" lon="-1.82977"/>
+      <trkpt lat="53.81872" lon="-1.82998"/>
+      <trkpt lat="53.81868" lon="-1.83038"/>
+      <trkpt lat="53.81867" lon="-1.83073"/>
+      <trkpt lat="53.81868" lon="-1.83096"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|33</name>
+    <trkseg>
+      <trkpt lat="53.82614" lon="-1.82317"/>
+      <trkpt lat="53.82585" lon="-1.82265"/>
+      <trkpt lat="53.82575" lon="-1.82245"/>
+      <trkpt lat="53.82568" lon="-1.82242"/>
+      <trkpt lat="53.82544" lon="-1.82280"/>
+      <trkpt lat="53.82506" lon="-1.82326"/>
+      <trkpt lat="53.82477" lon="-1.82367"/>
+      <trkpt lat="53.82438" lon="-1.82411"/>
+      <trkpt lat="53.82427" lon="-1.82427"/>
+      <trkpt lat="53.82409" lon="-1.82463"/>
+      <trkpt lat="53.82374" lon="-1.82514"/>
+      <trkpt lat="53.82304" lon="-1.82611"/>
+      <trkpt lat="53.82257" lon="-1.82678"/>
+      <trkpt lat="53.82185" lon="-1.82769"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|43</name>
+    <trkseg>
+      <trkpt lat="53.83057" lon="-1.83724"/>
+      <trkpt lat="53.83061" lon="-1.83765"/>
+      <trkpt lat="53.83061" lon="-1.83788"/>
+      <trkpt lat="53.83051" lon="-1.83824"/>
+      <trkpt lat="53.83041" lon="-1.83863"/>
+      <trkpt lat="53.83035" lon="-1.83923"/>
+      <trkpt lat="53.83031" lon="-1.83986"/>
+      <trkpt lat="53.83028" lon="-1.84069"/>
+      <trkpt lat="53.83034" lon="-1.84180"/>
+      <trkpt lat="53.83039" lon="-1.84226"/>
+      <trkpt lat="53.83048" lon="-1.84255"/>
+      <trkpt lat="53.83060" lon="-1.84275"/>
+      <trkpt lat="53.83072" lon="-1.84291"/>
+      <trkpt lat="53.83080" lon="-1.84303"/>
+      <trkpt lat="53.83083" lon="-1.84328"/>
+      <trkpt lat="53.83087" lon="-1.84372"/>
+      <trkpt lat="53.83079" lon="-1.84376"/>
+      <trkpt lat="53.83049" lon="-1.84395"/>
+      <trkpt lat="53.83041" lon="-1.84406"/>
+      <trkpt lat="53.83038" lon="-1.84419"/>
+      <trkpt lat="53.83036" lon="-1.84441"/>
+      <trkpt lat="53.83027" lon="-1.84467"/>
+      <trkpt lat="53.83012" lon="-1.84501"/>
+      <trkpt lat="53.83006" lon="-1.84585"/>
+      <trkpt lat="53.82997" lon="-1.84641"/>
+      <trkpt lat="53.82977" lon="-1.84730"/>
+      <trkpt lat="53.82964" lon="-1.84774"/>
+      <trkpt lat="53.82934" lon="-1.84857"/>
+      <trkpt lat="53.82913" lon="-1.84908"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|49</name>
+    <trkseg>
+      <trkpt lat="53.82420" lon="-1.83994"/>
+      <trkpt lat="53.82431" lon="-1.83974"/>
+      <trkpt lat="53.82468" lon="-1.83914"/>
+      <trkpt lat="53.82494" lon="-1.83874"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|68</name>
+    <trkseg>
+      <trkpt lat="53.86415" lon="-1.81393"/>
+      <trkpt lat="53.86414" lon="-1.81394"/>
+      <trkpt lat="53.86414" lon="-1.81402"/>
+      <trkpt lat="53.86421" lon="-1.81441"/>
+      <trkpt lat="53.86423" lon="-1.81450"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|7</name>
+    <trkseg>
+      <trkpt lat="53.84628" lon="-1.80593"/>
+      <trkpt lat="53.84605" lon="-1.80654"/>
+      <trkpt lat="53.84598" lon="-1.80662"/>
+      <trkpt lat="53.84573" lon="-1.80694"/>
+      <trkpt lat="53.84563" lon="-1.80707"/>
+      <trkpt lat="53.84556" lon="-1.80722"/>
+      <trkpt lat="53.84553" lon="-1.80737"/>
+      <trkpt lat="53.84558" lon="-1.80754"/>
+      <trkpt lat="53.84568" lon="-1.80798"/>
+      <trkpt lat="53.84574" lon="-1.80810"/>
+      <trkpt lat="53.84605" lon="-1.80861"/>
+      <trkpt lat="53.84637" lon="-1.80913"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|73</name>
+    <trkseg>
+      <trkpt lat="53.86873" lon="-1.81174"/>
+      <trkpt lat="53.86863" lon="-1.81211"/>
+      <trkpt lat="53.86836" lon="-1.81232"/>
+      <trkpt lat="53.86792" lon="-1.81277"/>
+      <trkpt lat="53.86770" lon="-1.81309"/>
+      <trkpt lat="53.86765" lon="-1.81327"/>
+      <trkpt lat="53.86760" lon="-1.81350"/>
+      <trkpt lat="53.86758" lon="-1.81392"/>
+      <trkpt lat="53.86747" lon="-1.81456"/>
+      <trkpt lat="53.86742" lon="-1.81468"/>
+      <trkpt lat="53.86731" lon="-1.81483"/>
+      <trkpt lat="53.86709" lon="-1.81512"/>
+      <trkpt lat="53.86694" lon="-1.81532"/>
+      <trkpt lat="53.86673" lon="-1.81538"/>
+      <trkpt lat="53.86656" lon="-1.81549"/>
+      <trkpt lat="53.86631" lon="-1.81551"/>
+      <trkpt lat="53.86622" lon="-1.81554"/>
+      <trkpt lat="53.86606" lon="-1.81559"/>
+      <trkpt lat="53.86576" lon="-1.81595"/>
+      <trkpt lat="53.86530" lon="-1.81646"/>
+      <trkpt lat="53.86501" lon="-1.81677"/>
+      <trkpt lat="53.86479" lon="-1.81696"/>
+      <trkpt lat="53.86485" lon="-1.81791"/>
+      <trkpt lat="53.86483" lon="-1.81803"/>
+      <trkpt lat="53.86427" lon="-1.81803"/>
+      <trkpt lat="53.86418" lon="-1.81806"/>
+      <trkpt lat="53.86399" lon="-1.81820"/>
+      <trkpt lat="53.86352" lon="-1.81837"/>
+      <trkpt lat="53.86337" lon="-1.81846"/>
+      <trkpt lat="53.86321" lon="-1.81864"/>
+      <trkpt lat="53.86315" lon="-1.81876"/>
+      <trkpt lat="53.86307" lon="-1.81902"/>
+      <trkpt lat="53.86288" lon="-1.82015"/>
+      <trkpt lat="53.86258" lon="-1.82132"/>
+      <trkpt lat="53.86246" lon="-1.82184"/>
+      <trkpt lat="53.86212" lon="-1.82254"/>
+      <trkpt lat="53.86195" lon="-1.82308"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|74</name>
+    <trkseg>
+      <trkpt lat="53.86399" lon="-1.81324"/>
+      <trkpt lat="53.86399" lon="-1.81323"/>
+      <trkpt lat="53.86400" lon="-1.81321"/>
+      <trkpt lat="53.86400" lon="-1.81314"/>
+      <trkpt lat="53.86402" lon="-1.81304"/>
+      <trkpt lat="53.86404" lon="-1.81295"/>
+      <trkpt lat="53.86407" lon="-1.81284"/>
+      <trkpt lat="53.86414" lon="-1.81263"/>
+      <trkpt lat="53.86410" lon="-1.81252"/>
+      <trkpt lat="53.86403" lon="-1.81228"/>
+      <trkpt lat="53.86406" lon="-1.81207"/>
+      <trkpt lat="53.86412" lon="-1.81193"/>
+      <trkpt lat="53.86420" lon="-1.81174"/>
+      <trkpt lat="53.86443" lon="-1.81138"/>
+      <trkpt lat="53.86456" lon="-1.81123"/>
+      <trkpt lat="53.86461" lon="-1.81112"/>
+      <trkpt lat="53.86456" lon="-1.81098"/>
+      <trkpt lat="53.86446" lon="-1.81072"/>
+      <trkpt lat="53.86457" lon="-1.81024"/>
+      <trkpt lat="53.86459" lon="-1.80993"/>
+      <trkpt lat="53.86458" lon="-1.80964"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|74</name>
+    <trkseg>
+      <trkpt lat="53.86374" lon="-1.81431"/>
+      <trkpt lat="53.86373" lon="-1.81423"/>
+      <trkpt lat="53.86372" lon="-1.81420"/>
+      <trkpt lat="53.86371" lon="-1.81417"/>
+      <trkpt lat="53.86371" lon="-1.81416"/>
+      <trkpt lat="53.86371" lon="-1.81415"/>
+      <trkpt lat="53.86371" lon="-1.81414"/>
+      <trkpt lat="53.86371" lon="-1.81413"/>
+      <trkpt lat="53.86371" lon="-1.81411"/>
+      <trkpt lat="53.86367" lon="-1.81373"/>
+      <trkpt lat="53.86366" lon="-1.81362"/>
+      <trkpt lat="53.86366" lon="-1.81361"/>
+      <trkpt lat="53.86366" lon="-1.81360"/>
+      <trkpt lat="53.86366" lon="-1.81359"/>
+      <trkpt lat="53.86365" lon="-1.81357"/>
+      <trkpt lat="53.86365" lon="-1.81356"/>
+      <trkpt lat="53.86364" lon="-1.81353"/>
+      <trkpt lat="53.86364" lon="-1.81352"/>
+      <trkpt lat="53.86363" lon="-1.81351"/>
+      <trkpt lat="53.86363" lon="-1.81350"/>
+      <trkpt lat="53.86362" lon="-1.81349"/>
+      <trkpt lat="53.86362" lon="-1.81348"/>
+      <trkpt lat="53.86362" lon="-1.81347"/>
+      <trkpt lat="53.86362" lon="-1.81337"/>
+      <trkpt lat="53.86363" lon="-1.81336"/>
+      <trkpt lat="53.86363" lon="-1.81335"/>
+      <trkpt lat="53.86364" lon="-1.81335"/>
+      <trkpt lat="53.86368" lon="-1.81335"/>
+      <trkpt lat="53.86370" lon="-1.81336"/>
+      <trkpt lat="53.86371" lon="-1.81336"/>
+      <trkpt lat="53.86371" lon="-1.81337"/>
+      <trkpt lat="53.86372" lon="-1.81337"/>
+      <trkpt lat="53.86373" lon="-1.81337"/>
+      <trkpt lat="53.86374" lon="-1.81337"/>
+      <trkpt lat="53.86374" lon="-1.81336"/>
+      <trkpt lat="53.86375" lon="-1.81335"/>
+      <trkpt lat="53.86375" lon="-1.81334"/>
+      <trkpt lat="53.86375" lon="-1.81333"/>
+      <trkpt lat="53.86376" lon="-1.81333"/>
+      <trkpt lat="53.86377" lon="-1.81329"/>
+      <trkpt lat="53.86377" lon="-1.81328"/>
+      <trkpt lat="53.86378" lon="-1.81326"/>
+      <trkpt lat="53.86379" lon="-1.81325"/>
+      <trkpt lat="53.86379" lon="-1.81324"/>
+      <trkpt lat="53.86380" lon="-1.81323"/>
+      <trkpt lat="53.86381" lon="-1.81322"/>
+      <trkpt lat="53.86382" lon="-1.81321"/>
+      <trkpt lat="53.86383" lon="-1.81321"/>
+      <trkpt lat="53.86384" lon="-1.81321"/>
+      <trkpt lat="53.86386" lon="-1.81321"/>
+      <trkpt lat="53.86387" lon="-1.81321"/>
+      <trkpt lat="53.86389" lon="-1.81321"/>
+      <trkpt lat="53.86391" lon="-1.81322"/>
+      <trkpt lat="53.86392" lon="-1.81323"/>
+      <trkpt lat="53.86394" lon="-1.81323"/>
+      <trkpt lat="53.86396" lon="-1.81323"/>
+      <trkpt lat="53.86397" lon="-1.81322"/>
+      <trkpt lat="53.86399" lon="-1.81322"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|75</name>
+    <trkseg>
+      <trkpt lat="53.86423" lon="-1.81450"/>
+      <trkpt lat="53.86420" lon="-1.81456"/>
+      <trkpt lat="53.86418" lon="-1.81457"/>
+      <trkpt lat="53.86416" lon="-1.81458"/>
+      <trkpt lat="53.86413" lon="-1.81459"/>
+      <trkpt lat="53.86409" lon="-1.81457"/>
+      <trkpt lat="53.86396" lon="-1.81448"/>
+      <trkpt lat="53.86382" lon="-1.81439"/>
+      <trkpt lat="53.86379" lon="-1.81436"/>
+      <trkpt lat="53.86374" lon="-1.81431"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bingley|79</name>
+    <trkseg>
+      <trkpt lat="53.86424" lon="-1.80017"/>
+      <trkpt lat="53.86428" lon="-1.80020"/>
+      <trkpt lat="53.86441" lon="-1.80010"/>
+      <trkpt lat="53.86451" lon="-1.79998"/>
+      <trkpt lat="53.86464" lon="-1.80004"/>
+      <trkpt lat="53.86488" lon="-1.80020"/>
+      <trkpt lat="53.86502" lon="-1.80025"/>
+      <trkpt lat="53.86518" lon="-1.80023"/>
+      <trkpt lat="53.86532" lon="-1.80021"/>
+      <trkpt lat="53.86541" lon="-1.80017"/>
+      <trkpt lat="53.86564" lon="-1.80005"/>
+      <trkpt lat="53.86634" lon="-1.79987"/>
+      <trkpt lat="53.86666" lon="-1.79980"/>
+      <trkpt lat="53.86670" lon="-1.79986"/>
+      <trkpt lat="53.86751" lon="-1.80124"/>
+      <trkpt lat="53.86764" lon="-1.80152"/>
+      <trkpt lat="53.86774" lon="-1.80183"/>
+      <trkpt lat="53.86801" lon="-1.80240"/>
+      <trkpt lat="53.86832" lon="-1.80306"/>
+      <trkpt lat="53.86842" lon="-1.80313"/>
+      <trkpt lat="53.86854" lon="-1.80323"/>
+      <trkpt lat="53.86900" lon="-1.80363"/>
+      <trkpt lat="53.86971" lon="-1.80406"/>
+      <trkpt lat="53.86972" lon="-1.80411"/>
+      <trkpt lat="53.86974" lon="-1.80412"/>
+      <trkpt lat="53.87059" lon="-1.80468"/>
+      <trkpt lat="53.87098" lon="-1.80501"/>
+      <trkpt lat="53.87103" lon="-1.80503"/>
+      <trkpt lat="53.87108" lon="-1.80502"/>
+      <trkpt lat="53.87193" lon="-1.80483"/>
+      <trkpt lat="53.87306" lon="-1.80426"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|127</name>
+    <trkseg>
+      <trkpt lat="53.82668" lon="-2.00401"/>
+      <trkpt lat="53.82670" lon="-2.00410"/>
+      <trkpt lat="53.82680" lon="-2.00522"/>
+      <trkpt lat="53.82686" lon="-2.00560"/>
+      <trkpt lat="53.82693" lon="-2.00577"/>
+      <trkpt lat="53.82718" lon="-2.00619"/>
+      <trkpt lat="53.82729" lon="-2.00624"/>
+      <trkpt lat="53.82769" lon="-2.00619"/>
+      <trkpt lat="53.82791" lon="-2.00619"/>
+      <trkpt lat="53.82837" lon="-2.00632"/>
+      <trkpt lat="53.82891" lon="-2.00655"/>
+      <trkpt lat="53.82926" lon="-2.00660"/>
+      <trkpt lat="53.82938" lon="-2.00667"/>
+      <trkpt lat="53.82944" lon="-2.00674"/>
+      <trkpt lat="53.82970" lon="-2.00725"/>
+      <trkpt lat="53.82981" lon="-2.00752"/>
+      <trkpt lat="53.82995" lon="-2.00775"/>
+      <trkpt lat="53.83002" lon="-2.00777"/>
+      <trkpt lat="53.83009" lon="-2.00783"/>
+      <trkpt lat="53.83013" lon="-2.00785"/>
+      <trkpt lat="53.83017" lon="-2.00795"/>
+      <trkpt lat="53.83018" lon="-2.00809"/>
+      <trkpt lat="53.83012" lon="-2.00832"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|133</name>
+    <trkseg>
+      <trkpt lat="53.82314" lon="-2.00744"/>
+      <trkpt lat="53.82318" lon="-2.00735"/>
+      <trkpt lat="53.82335" lon="-2.00657"/>
+      <trkpt lat="53.82344" lon="-2.00604"/>
+      <trkpt lat="53.82352" lon="-2.00546"/>
+      <trkpt lat="53.82353" lon="-2.00501"/>
+      <trkpt lat="53.82350" lon="-2.00445"/>
+      <trkpt lat="53.82352" lon="-2.00381"/>
+      <trkpt lat="53.82355" lon="-2.00335"/>
+      <trkpt lat="53.82359" lon="-2.00319"/>
+      <trkpt lat="53.82383" lon="-2.00240"/>
+      <trkpt lat="53.82397" lon="-2.00209"/>
+      <trkpt lat="53.82408" lon="-2.00190"/>
+      <trkpt lat="53.82426" lon="-2.00148"/>
+      <trkpt lat="53.82455" lon="-2.00083"/>
+      <trkpt lat="53.82477" lon="-2.00021"/>
+      <trkpt lat="53.82498" lon="-1.99940"/>
+      <trkpt lat="53.82513" lon="-1.99895"/>
+      <trkpt lat="53.82522" lon="-1.99877"/>
+      <trkpt lat="53.82534" lon="-1.99849"/>
+      <trkpt lat="53.82566" lon="-1.99807"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|39</name>
+    <trkseg>
+      <trkpt lat="53.92242" lon="-1.74937"/>
+      <trkpt lat="53.92244" lon="-1.74905"/>
+      <trkpt lat="53.92248" lon="-1.74883"/>
+      <trkpt lat="53.92260" lon="-1.74864"/>
+      <trkpt lat="53.92273" lon="-1.74858"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|39</name>
+    <trkseg>
+      <trkpt lat="53.92242" lon="-1.74937"/>
+      <trkpt lat="53.92239" lon="-1.74943"/>
+      <trkpt lat="53.92237" lon="-1.74953"/>
+      <trkpt lat="53.92234" lon="-1.74960"/>
+      <trkpt lat="53.92224" lon="-1.74971"/>
+      <trkpt lat="53.92212" lon="-1.74977"/>
+      <trkpt lat="53.92212" lon="-1.74987"/>
+      <trkpt lat="53.92211" lon="-1.75015"/>
+      <trkpt lat="53.92208" lon="-1.75032"/>
+      <trkpt lat="53.92204" lon="-1.75048"/>
+      <trkpt lat="53.92200" lon="-1.75054"/>
+      <trkpt lat="53.92186" lon="-1.75087"/>
+      <trkpt lat="53.92167" lon="-1.75124"/>
+      <trkpt lat="53.92143" lon="-1.75144"/>
+      <trkpt lat="53.92120" lon="-1.75152"/>
+      <trkpt lat="53.92053" lon="-1.75186"/>
+      <trkpt lat="53.92008" lon="-1.75212"/>
+      <trkpt lat="53.91993" lon="-1.75224"/>
+      <trkpt lat="53.91906" lon="-1.75324"/>
+      <trkpt lat="53.91854" lon="-1.75377"/>
+      <trkpt lat="53.91813" lon="-1.75438"/>
+      <trkpt lat="53.91791" lon="-1.75459"/>
+      <trkpt lat="53.91728" lon="-1.75528"/>
+      <trkpt lat="53.91689" lon="-1.75569"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|45</name>
+    <trkseg>
+      <trkpt lat="53.91460" lon="-1.76163"/>
+      <trkpt lat="53.91433" lon="-1.76231"/>
+      <trkpt lat="53.91423" lon="-1.76284"/>
+      <trkpt lat="53.91418" lon="-1.76296"/>
+      <trkpt lat="53.91407" lon="-1.76311"/>
+      <trkpt lat="53.91401" lon="-1.76325"/>
+      <trkpt lat="53.91397" lon="-1.76343"/>
+      <trkpt lat="53.91397" lon="-1.76386"/>
+      <trkpt lat="53.91390" lon="-1.76420"/>
+      <trkpt lat="53.91385" lon="-1.76428"/>
+      <trkpt lat="53.91379" lon="-1.76436"/>
+      <trkpt lat="53.91384" lon="-1.76515"/>
+      <trkpt lat="53.91395" lon="-1.76674"/>
+      <trkpt lat="53.91406" lon="-1.76849"/>
+      <trkpt lat="53.91410" lon="-1.76937"/>
+      <trkpt lat="53.91416" lon="-1.76984"/>
+      <trkpt lat="53.91420" lon="-1.77040"/>
+      <trkpt lat="53.91429" lon="-1.77112"/>
+      <trkpt lat="53.91448" lon="-1.77237"/>
+      <trkpt lat="53.91451" lon="-1.77252"/>
+      <trkpt lat="53.91455" lon="-1.77280"/>
+      <trkpt lat="53.91457" lon="-1.77314"/>
+      <trkpt lat="53.91454" lon="-1.77369"/>
+      <trkpt lat="53.91449" lon="-1.77415"/>
+      <trkpt lat="53.91448" lon="-1.77469"/>
+      <trkpt lat="53.91448" lon="-1.77493"/>
+      <trkpt lat="53.91461" lon="-1.77540"/>
+      <trkpt lat="53.91463" lon="-1.77572"/>
+      <trkpt lat="53.91460" lon="-1.77589"/>
+      <trkpt lat="53.91455" lon="-1.77601"/>
+      <trkpt lat="53.91447" lon="-1.77601"/>
+      <trkpt lat="53.91432" lon="-1.77604"/>
+      <trkpt lat="53.91382" lon="-1.77635"/>
+      <trkpt lat="53.91355" lon="-1.77650"/>
+      <trkpt lat="53.91347" lon="-1.77663"/>
+      <trkpt lat="53.91353" lon="-1.77690"/>
+      <trkpt lat="53.91366" lon="-1.77749"/>
+      <trkpt lat="53.91368" lon="-1.77771"/>
+      <trkpt lat="53.91367" lon="-1.77780"/>
+      <trkpt lat="53.91358" lon="-1.77835"/>
+      <trkpt lat="53.91354" lon="-1.77911"/>
+      <trkpt lat="53.91346" lon="-1.78012"/>
+      <trkpt lat="53.91343" lon="-1.78027"/>
+      <trkpt lat="53.91335" lon="-1.78044"/>
+      <trkpt lat="53.91325" lon="-1.78066"/>
+      <trkpt lat="53.91317" lon="-1.78093"/>
+      <trkpt lat="53.91313" lon="-1.78109"/>
+      <trkpt lat="53.91309" lon="-1.78131"/>
+      <trkpt lat="53.91305" lon="-1.78177"/>
+      <trkpt lat="53.91303" lon="-1.78227"/>
+      <trkpt lat="53.91297" lon="-1.78260"/>
+      <trkpt lat="53.91298" lon="-1.78316"/>
+      <trkpt lat="53.91297" lon="-1.78358"/>
+      <trkpt lat="53.91293" lon="-1.78513"/>
+      <trkpt lat="53.91293" lon="-1.78531"/>
+      <trkpt lat="53.91295" lon="-1.78559"/>
+      <trkpt lat="53.91284" lon="-1.78566"/>
+      <trkpt lat="53.91253" lon="-1.78589"/>
+      <trkpt lat="53.91243" lon="-1.78606"/>
+      <trkpt lat="53.91241" lon="-1.78626"/>
+      <trkpt lat="53.91234" lon="-1.78684"/>
+      <trkpt lat="53.91227" lon="-1.78718"/>
+      <trkpt lat="53.91217" lon="-1.78752"/>
+      <trkpt lat="53.91208" lon="-1.78770"/>
+      <trkpt lat="53.91163" lon="-1.78853"/>
+      <trkpt lat="53.91157" lon="-1.78864"/>
+      <trkpt lat="53.91141" lon="-1.78880"/>
+      <trkpt lat="53.91132" lon="-1.78896"/>
+      <trkpt lat="53.91128" lon="-1.78915"/>
+      <trkpt lat="53.91130" lon="-1.78942"/>
+      <trkpt lat="53.91132" lon="-1.78963"/>
+      <trkpt lat="53.91127" lon="-1.78978"/>
+      <trkpt lat="53.91121" lon="-1.78975"/>
+      <trkpt lat="53.91107" lon="-1.78959"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|91</name>
+    <trkseg>
+      <trkpt lat="53.90969" lon="-1.73647"/>
+      <trkpt lat="53.90969" lon="-1.73612"/>
+      <trkpt lat="53.90967" lon="-1.73573"/>
+      <trkpt lat="53.90959" lon="-1.73454"/>
+      <trkpt lat="53.90957" lon="-1.73410"/>
+      <trkpt lat="53.90947" lon="-1.73192"/>
+      <trkpt lat="53.90945" lon="-1.73171"/>
+      <trkpt lat="53.90935" lon="-1.73112"/>
+      <trkpt lat="53.90933" lon="-1.73100"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Ilkley|92</name>
+    <trkseg>
+      <trkpt lat="53.91821" lon="-1.75425"/>
+      <trkpt lat="53.91826" lon="-1.75431"/>
+      <trkpt lat="53.91828" lon="-1.75436"/>
+      <trkpt lat="53.91832" lon="-1.75447"/>
+      <trkpt lat="53.91835" lon="-1.75457"/>
+      <trkpt lat="53.91838" lon="-1.75466"/>
+      <trkpt lat="53.91839" lon="-1.75473"/>
+      <trkpt lat="53.91842" lon="-1.75482"/>
+      <trkpt lat="53.91844" lon="-1.75489"/>
+      <trkpt lat="53.91847" lon="-1.75497"/>
+      <trkpt lat="53.91849" lon="-1.75502"/>
+      <trkpt lat="53.91854" lon="-1.75511"/>
+      <trkpt lat="53.91858" lon="-1.75517"/>
+      <trkpt lat="53.91860" lon="-1.75513"/>
+      <trkpt lat="53.91865" lon="-1.75520"/>
+      <trkpt lat="53.91881" lon="-1.75539"/>
+      <trkpt lat="53.91891" lon="-1.75550"/>
+      <trkpt lat="53.91898" lon="-1.75558"/>
+      <trkpt lat="53.91902" lon="-1.75562"/>
+      <trkpt lat="53.91904" lon="-1.75567"/>
+      <trkpt lat="53.91906" lon="-1.75572"/>
+      <trkpt lat="53.91906" lon="-1.75578"/>
+      <trkpt lat="53.91906" lon="-1.75584"/>
+      <trkpt lat="53.91904" lon="-1.75589"/>
+      <trkpt lat="53.91901" lon="-1.75595"/>
+      <trkpt lat="53.91896" lon="-1.75599"/>
+      <trkpt lat="53.91889" lon="-1.75600"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|107#1</name>
+    <trkseg>
+      <trkpt lat="53.84181" lon="-1.91084"/>
+      <trkpt lat="53.84277" lon="-1.91211"/>
+      <trkpt lat="53.84291" lon="-1.91223"/>
+      <trkpt lat="53.84355" lon="-1.91264"/>
+      <trkpt lat="53.84445" lon="-1.91314"/>
+      <trkpt lat="53.84458" lon="-1.91325"/>
+      <trkpt lat="53.84478" lon="-1.91360"/>
+      <trkpt lat="53.84490" lon="-1.91390"/>
+      <trkpt lat="53.84512" lon="-1.91417"/>
+      <trkpt lat="53.84513" lon="-1.91438"/>
+      <trkpt lat="53.84525" lon="-1.91493"/>
+      <trkpt lat="53.84525" lon="-1.91547"/>
+      <trkpt lat="53.84525" lon="-1.91585"/>
+      <trkpt lat="53.84537" lon="-1.91626"/>
+      <trkpt lat="53.84590" lon="-1.91705"/>
+      <trkpt lat="53.84590" lon="-1.91708"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|107#2</name>
+    <trkseg>
+      <trkpt lat="53.84600" lon="-1.91728"/>
+      <trkpt lat="53.84611" lon="-1.91755"/>
+      <trkpt lat="53.84624" lon="-1.91790"/>
+      <trkpt lat="53.84625" lon="-1.91810"/>
+      <trkpt lat="53.84617" lon="-1.91843"/>
+      <trkpt lat="53.84605" lon="-1.91929"/>
+      <trkpt lat="53.84595" lon="-1.91981"/>
+      <trkpt lat="53.84585" lon="-1.92006"/>
+      <trkpt lat="53.84574" lon="-1.92023"/>
+      <trkpt lat="53.84562" lon="-1.92035"/>
+      <trkpt lat="53.84518" lon="-1.92101"/>
+      <trkpt lat="53.84493" lon="-1.92163"/>
+      <trkpt lat="53.84490" lon="-1.92175"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|212</name>
+    <trkseg>
+      <trkpt lat="53.78891" lon="-1.92793"/>
+      <trkpt lat="53.78929" lon="-1.92828"/>
+      <trkpt lat="53.78968" lon="-1.92855"/>
+      <trkpt lat="53.78992" lon="-1.92865"/>
+      <trkpt lat="53.79099" lon="-1.92898"/>
+      <trkpt lat="53.79131" lon="-1.92910"/>
+      <trkpt lat="53.79160" lon="-1.92927"/>
+      <trkpt lat="53.79201" lon="-1.92927"/>
+      <trkpt lat="53.79223" lon="-1.92944"/>
+      <trkpt lat="53.79240" lon="-1.92958"/>
+      <trkpt lat="53.79275" lon="-1.92958"/>
+      <trkpt lat="53.79295" lon="-1.92970"/>
+      <trkpt lat="53.79313" lon="-1.92983"/>
+      <trkpt lat="53.79445" lon="-1.93018"/>
+      <trkpt lat="53.79652" lon="-1.93098"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|23</name>
+    <trkseg>
+      <trkpt lat="53.86424" lon="-1.97513"/>
+      <trkpt lat="53.86558" lon="-1.97604"/>
+      <trkpt lat="53.86603" lon="-1.97632"/>
+      <trkpt lat="53.86844" lon="-1.97751"/>
+      <trkpt lat="53.87037" lon="-1.97844"/>
+      <trkpt lat="53.87093" lon="-1.97870"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|24</name>
+    <trkseg>
+      <trkpt lat="53.86771" lon="-1.98775"/>
+      <trkpt lat="53.86720" lon="-1.98794"/>
+      <trkpt lat="53.86683" lon="-1.98822"/>
+      <trkpt lat="53.86661" lon="-1.98834"/>
+      <trkpt lat="53.86639" lon="-1.98849"/>
+      <trkpt lat="53.86614" lon="-1.98860"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|240</name>
+    <trkseg>
+      <trkpt lat="53.81995" lon="-1.93595"/>
+      <trkpt lat="53.81975" lon="-1.93621"/>
+      <trkpt lat="53.81957" lon="-1.93717"/>
+      <trkpt lat="53.81957" lon="-1.93731"/>
+      <trkpt lat="53.81960" lon="-1.93748"/>
+      <trkpt lat="53.81964" lon="-1.93769"/>
+      <trkpt lat="53.81970" lon="-1.93786"/>
+      <trkpt lat="53.82006" lon="-1.93822"/>
+      <trkpt lat="53.82019" lon="-1.93833"/>
+      <trkpt lat="53.82026" lon="-1.93842"/>
+      <trkpt lat="53.82030" lon="-1.93863"/>
+      <trkpt lat="53.82033" lon="-1.93884"/>
+      <trkpt lat="53.82032" lon="-1.93899"/>
+      <trkpt lat="53.82018" lon="-1.93953"/>
+      <trkpt lat="53.82011" lon="-1.93971"/>
+      <trkpt lat="53.81939" lon="-1.94064"/>
+      <trkpt lat="53.81900" lon="-1.94141"/>
+      <trkpt lat="53.81896" lon="-1.94147"/>
+      <trkpt lat="53.81879" lon="-1.94263"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|252</name>
+    <trkseg>
+      <trkpt lat="53.84465" lon="-1.95816"/>
+      <trkpt lat="53.84465" lon="-1.95741"/>
+      <trkpt lat="53.84463" lon="-1.95692"/>
+      <trkpt lat="53.84450" lon="-1.95650"/>
+      <trkpt lat="53.84432" lon="-1.95619"/>
+      <trkpt lat="53.84423" lon="-1.95596"/>
+      <trkpt lat="53.84417" lon="-1.95581"/>
+      <trkpt lat="53.84422" lon="-1.95566"/>
+      <trkpt lat="53.84429" lon="-1.95545"/>
+      <trkpt lat="53.84431" lon="-1.95515"/>
+      <trkpt lat="53.84434" lon="-1.95502"/>
+      <trkpt lat="53.84438" lon="-1.95493"/>
+      <trkpt lat="53.84455" lon="-1.95472"/>
+      <trkpt lat="53.84464" lon="-1.95428"/>
+      <trkpt lat="53.84464" lon="-1.95338"/>
+      <trkpt lat="53.84470" lon="-1.95311"/>
+      <trkpt lat="53.84480" lon="-1.95291"/>
+      <trkpt lat="53.84493" lon="-1.95273"/>
+      <trkpt lat="53.84508" lon="-1.95261"/>
+      <trkpt lat="53.84522" lon="-1.95253"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|276</name>
+    <trkseg>
+      <trkpt lat="53.80924" lon="-1.96298"/>
+      <trkpt lat="53.80923" lon="-1.96298"/>
+      <trkpt lat="53.80922" lon="-1.96297"/>
+      <trkpt lat="53.80921" lon="-1.96292"/>
+      <trkpt lat="53.80919" lon="-1.96283"/>
+      <trkpt lat="53.80918" lon="-1.96279"/>
+      <trkpt lat="53.80917" lon="-1.96268"/>
+      <trkpt lat="53.80917" lon="-1.96254"/>
+      <trkpt lat="53.80917" lon="-1.96243"/>
+      <trkpt lat="53.80917" lon="-1.96230"/>
+      <trkpt lat="53.80917" lon="-1.96214"/>
+      <trkpt lat="53.80917" lon="-1.96196"/>
+      <trkpt lat="53.80917" lon="-1.96179"/>
+      <trkpt lat="53.80916" lon="-1.96158"/>
+      <trkpt lat="53.80915" lon="-1.96138"/>
+      <trkpt lat="53.80914" lon="-1.96126"/>
+      <trkpt lat="53.80913" lon="-1.96117"/>
+      <trkpt lat="53.80913" lon="-1.96115"/>
+      <trkpt lat="53.80911" lon="-1.96109"/>
+      <trkpt lat="53.80909" lon="-1.96103"/>
+      <trkpt lat="53.80908" lon="-1.96094"/>
+      <trkpt lat="53.80907" lon="-1.96085"/>
+      <trkpt lat="53.80907" lon="-1.96075"/>
+      <trkpt lat="53.80907" lon="-1.96064"/>
+      <trkpt lat="53.80907" lon="-1.96054"/>
+      <trkpt lat="53.80907" lon="-1.96046"/>
+      <trkpt lat="53.80906" lon="-1.96036"/>
+      <trkpt lat="53.80904" lon="-1.96025"/>
+      <trkpt lat="53.80902" lon="-1.96012"/>
+      <trkpt lat="53.80900" lon="-1.96002"/>
+      <trkpt lat="53.80897" lon="-1.95989"/>
+      <trkpt lat="53.80894" lon="-1.95978"/>
+      <trkpt lat="53.80891" lon="-1.95969"/>
+      <trkpt lat="53.80889" lon="-1.95957"/>
+      <trkpt lat="53.80886" lon="-1.95946"/>
+      <trkpt lat="53.80883" lon="-1.95937"/>
+      <trkpt lat="53.80871" lon="-1.95903"/>
+      <trkpt lat="53.80866" lon="-1.95898"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|278</name>
+    <trkseg>
+      <trkpt lat="53.80729" lon="-1.98055"/>
+      <trkpt lat="53.80732" lon="-1.98051"/>
+      <trkpt lat="53.80738" lon="-1.98035"/>
+      <trkpt lat="53.80744" lon="-1.98009"/>
+      <trkpt lat="53.80749" lon="-1.97988"/>
+      <trkpt lat="53.80755" lon="-1.97958"/>
+      <trkpt lat="53.80759" lon="-1.97926"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|144</name>
+    <trkseg>
+      <trkpt lat="53.83390" lon="-2.00442"/>
+      <trkpt lat="53.83392" lon="-2.00451"/>
+      <trkpt lat="53.83394" lon="-2.00459"/>
+      <trkpt lat="53.83403" lon="-2.00475"/>
+      <trkpt lat="53.83424" lon="-2.00487"/>
+      <trkpt lat="53.83491" lon="-2.00525"/>
+      <trkpt lat="53.83504" lon="-2.00529"/>
+      <trkpt lat="53.83511" lon="-2.00535"/>
+      <trkpt lat="53.83516" lon="-2.00543"/>
+      <trkpt lat="53.83518" lon="-2.00559"/>
+      <trkpt lat="53.83507" lon="-2.00671"/>
+      <trkpt lat="53.83510" lon="-2.00701"/>
+      <trkpt lat="53.83519" lon="-2.00730"/>
+      <trkpt lat="53.83527" lon="-2.00763"/>
+      <trkpt lat="53.83529" lon="-2.00789"/>
+      <trkpt lat="53.83529" lon="-2.00859"/>
+      <trkpt lat="53.83539" lon="-2.00910"/>
+      <trkpt lat="53.83554" lon="-2.00969"/>
+      <trkpt lat="53.83568" lon="-2.01036"/>
+      <trkpt lat="53.83578" lon="-2.01070"/>
+      <trkpt lat="53.83583" lon="-2.01095"/>
+      <trkpt lat="53.83583" lon="-2.01114"/>
+      <trkpt lat="53.83580" lon="-2.01125"/>
+      <trkpt lat="53.83572" lon="-2.01144"/>
+      <trkpt lat="53.83569" lon="-2.01170"/>
+      <trkpt lat="53.83541" lon="-2.01278"/>
+      <trkpt lat="53.83530" lon="-2.01286"/>
+      <trkpt lat="53.83523" lon="-2.01286"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|145</name>
+    <trkseg>
+      <trkpt lat="53.83194" lon="-2.01104"/>
+      <trkpt lat="53.83294" lon="-2.01124"/>
+      <trkpt lat="53.83441" lon="-2.01123"/>
+      <trkpt lat="53.83451" lon="-2.01130"/>
+      <trkpt lat="53.83461" lon="-2.01141"/>
+      <trkpt lat="53.83471" lon="-2.01163"/>
+      <trkpt lat="53.83502" lon="-2.01206"/>
+      <trkpt lat="53.83515" lon="-2.01269"/>
+      <trkpt lat="53.83523" lon="-2.01286"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|151</name>
+    <trkseg>
+      <trkpt lat="53.82865" lon="-1.96153"/>
+      <trkpt lat="53.82872" lon="-1.96190"/>
+      <trkpt lat="53.82881" lon="-1.96272"/>
+      <trkpt lat="53.82899" lon="-1.96396"/>
+      <trkpt lat="53.82900" lon="-1.96414"/>
+      <trkpt lat="53.82899" lon="-1.96468"/>
+      <trkpt lat="53.82900" lon="-1.96479"/>
+      <trkpt lat="53.82915" lon="-1.96502"/>
+      <trkpt lat="53.82912" lon="-1.96650"/>
+      <trkpt lat="53.82909" lon="-1.96736"/>
+      <trkpt lat="53.82906" lon="-1.96767"/>
+      <trkpt lat="53.82906" lon="-1.96791"/>
+      <trkpt lat="53.82907" lon="-1.96799"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|159</name>
+    <trkseg>
+      <trkpt lat="53.83456" lon="-1.92655"/>
+      <trkpt lat="53.83453" lon="-1.92793"/>
+      <trkpt lat="53.83454" lon="-1.92799"/>
+      <trkpt lat="53.83454" lon="-1.92809"/>
+      <trkpt lat="53.83456" lon="-1.92817"/>
+      <trkpt lat="53.83457" lon="-1.92820"/>
+      <trkpt lat="53.83480" lon="-1.92869"/>
+      <trkpt lat="53.83485" lon="-1.92876"/>
+      <trkpt lat="53.83487" lon="-1.92878"/>
+      <trkpt lat="53.83491" lon="-1.92881"/>
+      <trkpt lat="53.83493" lon="-1.92882"/>
+      <trkpt lat="53.83500" lon="-1.92881"/>
+      <trkpt lat="53.83535" lon="-1.92859"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|160</name>
+    <trkseg>
+      <trkpt lat="53.82870" lon="-1.93005"/>
+      <trkpt lat="53.82926" lon="-1.92967"/>
+      <trkpt lat="53.82952" lon="-1.92955"/>
+      <trkpt lat="53.83032" lon="-1.92949"/>
+      <trkpt lat="53.83038" lon="-1.92944"/>
+      <trkpt lat="53.83052" lon="-1.92923"/>
+      <trkpt lat="53.83067" lon="-1.92917"/>
+      <trkpt lat="53.83084" lon="-1.92921"/>
+      <trkpt lat="53.83107" lon="-1.92944"/>
+      <trkpt lat="53.83142" lon="-1.92967"/>
+      <trkpt lat="53.83161" lon="-1.92973"/>
+      <trkpt lat="53.83197" lon="-1.92978"/>
+      <trkpt lat="53.83217" lon="-1.92990"/>
+      <trkpt lat="53.83222" lon="-1.92992"/>
+      <trkpt lat="53.83272" lon="-1.93038"/>
+      <trkpt lat="53.83283" lon="-1.93041"/>
+      <trkpt lat="53.83298" lon="-1.93027"/>
+      <trkpt lat="53.83327" lon="-1.92987"/>
+      <trkpt lat="53.83338" lon="-1.92981"/>
+      <trkpt lat="53.83345" lon="-1.92989"/>
+      <trkpt lat="53.83369" lon="-1.93032"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|169#1</name>
+    <trkseg>
+      <trkpt lat="53.81445" lon="-1.95116"/>
+      <trkpt lat="53.81468" lon="-1.95125"/>
+      <trkpt lat="53.81495" lon="-1.95116"/>
+      <trkpt lat="53.81527" lon="-1.95084"/>
+      <trkpt lat="53.81544" lon="-1.95074"/>
+      <trkpt lat="53.81575" lon="-1.95063"/>
+      <trkpt lat="53.81599" lon="-1.95036"/>
+      <trkpt lat="53.81625" lon="-1.94994"/>
+      <trkpt lat="53.81681" lon="-1.94870"/>
+      <trkpt lat="53.81698" lon="-1.94819"/>
+      <trkpt lat="53.81724" lon="-1.94775"/>
+      <trkpt lat="53.81729" lon="-1.94769"/>
+      <trkpt lat="53.81738" lon="-1.94764"/>
+      <trkpt lat="53.81753" lon="-1.94761"/>
+      <trkpt lat="53.81761" lon="-1.94753"/>
+      <trkpt lat="53.81792" lon="-1.94712"/>
+      <trkpt lat="53.81826" lon="-1.94655"/>
+      <trkpt lat="53.81836" lon="-1.94622"/>
+      <trkpt lat="53.81840" lon="-1.94592"/>
+      <trkpt lat="53.81838" lon="-1.94554"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|169#2</name>
+    <trkseg>
+      <trkpt lat="53.81838" lon="-1.94554"/>
+      <trkpt lat="53.81806" lon="-1.94503"/>
+      <trkpt lat="53.81795" lon="-1.94480"/>
+      <trkpt lat="53.81784" lon="-1.94442"/>
+      <trkpt lat="53.81771" lon="-1.94406"/>
+      <trkpt lat="53.81765" lon="-1.94392"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|169#3</name>
+    <trkseg>
+      <trkpt lat="53.82254" lon="-1.95048"/>
+      <trkpt lat="53.82185" lon="-1.94921"/>
+      <trkpt lat="53.82164" lon="-1.94886"/>
+      <trkpt lat="53.82153" lon="-1.94867"/>
+      <trkpt lat="53.82136" lon="-1.94841"/>
+      <trkpt lat="53.82109" lon="-1.94811"/>
+      <trkpt lat="53.82086" lon="-1.94783"/>
+      <trkpt lat="53.82068" lon="-1.94765"/>
+      <trkpt lat="53.82046" lon="-1.94746"/>
+      <trkpt lat="53.82028" lon="-1.94727"/>
+      <trkpt lat="53.82019" lon="-1.94715"/>
+      <trkpt lat="53.82016" lon="-1.94697"/>
+      <trkpt lat="53.82012" lon="-1.94646"/>
+      <trkpt lat="53.82005" lon="-1.94621"/>
+      <trkpt lat="53.81996" lon="-1.94602"/>
+      <trkpt lat="53.81965" lon="-1.94570"/>
+      <trkpt lat="53.81955" lon="-1.94557"/>
+      <trkpt lat="53.81917" lon="-1.94558"/>
+      <trkpt lat="53.81859" lon="-1.94551"/>
+      <trkpt lat="53.81838" lon="-1.94554"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|170</name>
+    <trkseg>
+      <trkpt lat="53.81957" lon="-1.93731"/>
+      <trkpt lat="53.81949" lon="-1.93730"/>
+      <trkpt lat="53.81942" lon="-1.93740"/>
+      <trkpt lat="53.81931" lon="-1.93751"/>
+      <trkpt lat="53.81889" lon="-1.93762"/>
+      <trkpt lat="53.81854" lon="-1.93762"/>
+      <trkpt lat="53.81809" lon="-1.93775"/>
+      <trkpt lat="53.81787" lon="-1.93772"/>
+      <trkpt lat="53.81775" lon="-1.93773"/>
+      <trkpt lat="53.81761" lon="-1.93785"/>
+      <trkpt lat="53.81749" lon="-1.93789"/>
+      <trkpt lat="53.81741" lon="-1.93801"/>
+      <trkpt lat="53.81737" lon="-1.93818"/>
+      <trkpt lat="53.81729" lon="-1.93877"/>
+      <trkpt lat="53.81725" lon="-1.93844"/>
+      <trkpt lat="53.81720" lon="-1.93836"/>
+      <trkpt lat="53.81712" lon="-1.93831"/>
+      <trkpt lat="53.81665" lon="-1.93837"/>
+      <trkpt lat="53.81643" lon="-1.93839"/>
+      <trkpt lat="53.81620" lon="-1.93846"/>
+      <trkpt lat="53.81590" lon="-1.93870"/>
+      <trkpt lat="53.81546" lon="-1.93901"/>
+      <trkpt lat="53.81529" lon="-1.93904"/>
+      <trkpt lat="53.81501" lon="-1.93896"/>
+      <trkpt lat="53.81473" lon="-1.93877"/>
+      <trkpt lat="53.81461" lon="-1.93851"/>
+      <trkpt lat="53.81454" lon="-1.93860"/>
+      <trkpt lat="53.81402" lon="-1.93902"/>
+      <trkpt lat="53.81372" lon="-1.93912"/>
+      <trkpt lat="53.81345" lon="-1.93924"/>
+      <trkpt lat="53.81330" lon="-1.93924"/>
+      <trkpt lat="53.81297" lon="-1.93938"/>
+      <trkpt lat="53.81263" lon="-1.93961"/>
+      <trkpt lat="53.81206" lon="-1.93999"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|171</name>
+    <trkseg>
+      <trkpt lat="53.81580" lon="-1.92827"/>
+      <trkpt lat="53.81581" lon="-1.92863"/>
+      <trkpt lat="53.81578" lon="-1.92888"/>
+      <trkpt lat="53.81549" lon="-1.93496"/>
+      <trkpt lat="53.81550" lon="-1.93608"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|179#1</name>
+    <trkseg>
+      <trkpt lat="53.82279" lon="-1.97425"/>
+      <trkpt lat="53.82284" lon="-1.97295"/>
+      <trkpt lat="53.82290" lon="-1.97213"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|179#2</name>
+    <trkseg>
+      <trkpt lat="53.82285" lon="-1.97228"/>
+      <trkpt lat="53.82290" lon="-1.97213"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|179#3</name>
+    <trkseg>
+      <trkpt lat="53.82290" lon="-1.97213"/>
+      <trkpt lat="53.82310" lon="-1.97151"/>
+      <trkpt lat="53.82322" lon="-1.97108"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|48</name>
+    <trkseg>
+      <trkpt lat="53.84527" lon="-1.97963"/>
+      <trkpt lat="53.84538" lon="-1.98002"/>
+      <trkpt lat="53.84543" lon="-1.98033"/>
+      <trkpt lat="53.84534" lon="-1.98283"/>
+      <trkpt lat="53.84532" lon="-1.98510"/>
+      <trkpt lat="53.84534" lon="-1.98640"/>
+      <trkpt lat="53.84542" lon="-1.98667"/>
+      <trkpt lat="53.84557" lon="-1.98694"/>
+      <trkpt lat="53.84580" lon="-1.98722"/>
+      <trkpt lat="53.84608" lon="-1.98722"/>
+      <trkpt lat="53.84670" lon="-1.98734"/>
+      <trkpt lat="53.84828" lon="-1.98759"/>
+      <trkpt lat="53.84897" lon="-1.98758"/>
+      <trkpt lat="53.84914" lon="-1.98753"/>
+      <trkpt lat="53.84919" lon="-1.98755"/>
+      <trkpt lat="53.84934" lon="-1.98752"/>
+      <trkpt lat="53.85007" lon="-1.98730"/>
+      <trkpt lat="53.85048" lon="-1.98729"/>
+      <trkpt lat="53.85128" lon="-1.98717"/>
+      <trkpt lat="53.85141" lon="-1.98717"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|50</name>
+    <trkseg>
+      <trkpt lat="53.84067" lon="-1.98561"/>
+      <trkpt lat="53.84071" lon="-1.98559"/>
+      <trkpt lat="53.84075" lon="-1.98554"/>
+      <trkpt lat="53.84230" lon="-1.98290"/>
+      <trkpt lat="53.84289" lon="-1.98186"/>
+      <trkpt lat="53.84296" lon="-1.98173"/>
+      <trkpt lat="53.84312" lon="-1.98156"/>
+      <trkpt lat="53.84343" lon="-1.98150"/>
+      <trkpt lat="53.84353" lon="-1.98142"/>
+      <trkpt lat="53.84357" lon="-1.98132"/>
+      <trkpt lat="53.84358" lon="-1.98115"/>
+      <trkpt lat="53.84361" lon="-1.98001"/>
+      <trkpt lat="53.84359" lon="-1.97773"/>
+      <trkpt lat="53.84358" lon="-1.97716"/>
+      <trkpt lat="53.84358" lon="-1.97627"/>
+      <trkpt lat="53.84355" lon="-1.97600"/>
+      <trkpt lat="53.84356" lon="-1.97574"/>
+      <trkpt lat="53.84363" lon="-1.97542"/>
+      <trkpt lat="53.84375" lon="-1.97509"/>
+      <trkpt lat="53.84380" lon="-1.97492"/>
+      <trkpt lat="53.84407" lon="-1.97476"/>
+      <trkpt lat="53.84504" lon="-1.97396"/>
+      <trkpt lat="53.84600" lon="-1.97325"/>
+      <trkpt lat="53.84800" lon="-1.97159"/>
+      <trkpt lat="53.84835" lon="-1.97134"/>
+      <trkpt lat="53.84856" lon="-1.97126"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|50A</name>
+    <trkseg>
+      <trkpt lat="53.84816" lon="-1.98141"/>
+      <trkpt lat="53.84872" lon="-1.97923"/>
+      <trkpt lat="53.84915" lon="-1.97746"/>
+      <trkpt lat="53.84926" lon="-1.97715"/>
+      <trkpt lat="53.84930" lon="-1.97698"/>
+      <trkpt lat="53.84950" lon="-1.97618"/>
+      <trkpt lat="53.84961" lon="-1.97583"/>
+      <trkpt lat="53.85015" lon="-1.97365"/>
+      <trkpt lat="53.85073" lon="-1.97070"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|51</name>
+    <trkseg>
+      <trkpt lat="53.84359" lon="-1.97773"/>
+      <trkpt lat="53.84390" lon="-1.97803"/>
+      <trkpt lat="53.84437" lon="-1.97851"/>
+      <trkpt lat="53.84527" lon="-1.97963"/>
+      <trkpt lat="53.84557" lon="-1.97989"/>
+      <trkpt lat="53.84585" lon="-1.98025"/>
+      <trkpt lat="53.84611" lon="-1.98040"/>
+      <trkpt lat="53.84762" lon="-1.98112"/>
+      <trkpt lat="53.84816" lon="-1.98141"/>
+      <trkpt lat="53.85003" lon="-1.98232"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|56#1</name>
+    <trkseg>
+      <trkpt lat="53.86199" lon="-1.96290"/>
+      <trkpt lat="53.86184" lon="-1.96322"/>
+      <trkpt lat="53.86168" lon="-1.96375"/>
+      <trkpt lat="53.86163" lon="-1.96399"/>
+      <trkpt lat="53.86140" lon="-1.96551"/>
+      <trkpt lat="53.86139" lon="-1.96644"/>
+      <trkpt lat="53.86144" lon="-1.96773"/>
+      <trkpt lat="53.86141" lon="-1.96830"/>
+      <trkpt lat="53.86141" lon="-1.96878"/>
+      <trkpt lat="53.86140" lon="-1.96919"/>
+      <trkpt lat="53.86141" lon="-1.96936"/>
+      <trkpt lat="53.86149" lon="-1.97035"/>
+      <trkpt lat="53.86156" lon="-1.97108"/>
+      <trkpt lat="53.86159" lon="-1.97166"/>
+      <trkpt lat="53.86168" lon="-1.97211"/>
+      <trkpt lat="53.86189" lon="-1.97247"/>
+      <trkpt lat="53.86213" lon="-1.97289"/>
+      <trkpt lat="53.86216" lon="-1.97300"/>
+      <trkpt lat="53.86213" lon="-1.97327"/>
+      <trkpt lat="53.86211" lon="-1.97367"/>
+      <trkpt lat="53.86211" lon="-1.97402"/>
+      <trkpt lat="53.86213" lon="-1.97457"/>
+      <trkpt lat="53.86212" lon="-1.97501"/>
+      <trkpt lat="53.86206" lon="-1.97590"/>
+      <trkpt lat="53.86214" lon="-1.97619"/>
+      <trkpt lat="53.86241" lon="-1.97742"/>
+      <trkpt lat="53.86256" lon="-1.97824"/>
+      <trkpt lat="53.86296" lon="-1.98042"/>
+      <trkpt lat="53.86308" lon="-1.98065"/>
+      <trkpt lat="53.86496" lon="-1.98118"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|56#2</name>
+    <trkseg>
+      <trkpt lat="53.86269" lon="-1.95952"/>
+      <trkpt lat="53.86248" lon="-1.95951"/>
+      <trkpt lat="53.86227" lon="-1.95954"/>
+      <trkpt lat="53.86209" lon="-1.95972"/>
+      <trkpt lat="53.86191" lon="-1.95973"/>
+      <trkpt lat="53.86184" lon="-1.95978"/>
+      <trkpt lat="53.86181" lon="-1.95984"/>
+      <trkpt lat="53.86177" lon="-1.95998"/>
+      <trkpt lat="53.86178" lon="-1.96087"/>
+      <trkpt lat="53.86182" lon="-1.96119"/>
+      <trkpt lat="53.86201" lon="-1.96200"/>
+      <trkpt lat="53.86198" lon="-1.96271"/>
+      <trkpt lat="53.86199" lon="-1.96290"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|56#3</name>
+    <trkseg>
+      <trkpt lat="53.86391" lon="-1.96391"/>
+      <trkpt lat="53.86377" lon="-1.96385"/>
+      <trkpt lat="53.86354" lon="-1.96363"/>
+      <trkpt lat="53.86318" lon="-1.96343"/>
+      <trkpt lat="53.86290" lon="-1.96320"/>
+      <trkpt lat="53.86266" lon="-1.96306"/>
+      <trkpt lat="53.86257" lon="-1.96297"/>
+      <trkpt lat="53.86255" lon="-1.96288"/>
+      <trkpt lat="53.86247" lon="-1.96241"/>
+      <trkpt lat="53.86245" lon="-1.96236"/>
+      <trkpt lat="53.86242" lon="-1.96233"/>
+      <trkpt lat="53.86228" lon="-1.96235"/>
+      <trkpt lat="53.86221" lon="-1.96238"/>
+      <trkpt lat="53.86218" lon="-1.96243"/>
+      <trkpt lat="53.86204" lon="-1.96279"/>
+      <trkpt lat="53.86199" lon="-1.96290"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|57</name>
+    <trkseg>
+      <trkpt lat="53.85645" lon="-1.97211"/>
+      <trkpt lat="53.85666" lon="-1.97226"/>
+      <trkpt lat="53.85695" lon="-1.97255"/>
+      <trkpt lat="53.85734" lon="-1.97287"/>
+      <trkpt lat="53.85755" lon="-1.97283"/>
+      <trkpt lat="53.85765" lon="-1.97278"/>
+      <trkpt lat="53.85772" lon="-1.97281"/>
+      <trkpt lat="53.85794" lon="-1.97305"/>
+      <trkpt lat="53.85804" lon="-1.97307"/>
+      <trkpt lat="53.85816" lon="-1.97305"/>
+      <trkpt lat="53.85852" lon="-1.97280"/>
+      <trkpt lat="53.85876" lon="-1.97272"/>
+      <trkpt lat="53.85889" lon="-1.97272"/>
+      <trkpt lat="53.85901" lon="-1.97275"/>
+      <trkpt lat="53.85912" lon="-1.97286"/>
+      <trkpt lat="53.85927" lon="-1.97289"/>
+      <trkpt lat="53.85945" lon="-1.97291"/>
+      <trkpt lat="53.85957" lon="-1.97284"/>
+      <trkpt lat="53.85973" lon="-1.97283"/>
+      <trkpt lat="53.85984" lon="-1.97284"/>
+      <trkpt lat="53.86032" lon="-1.97332"/>
+      <trkpt lat="53.86053" lon="-1.97340"/>
+      <trkpt lat="53.86069" lon="-1.97343"/>
+      <trkpt lat="53.86081" lon="-1.97342"/>
+      <trkpt lat="53.86142" lon="-1.97324"/>
+      <trkpt lat="53.86160" lon="-1.97308"/>
+      <trkpt lat="53.86161" lon="-1.97305"/>
+      <trkpt lat="53.86159" lon="-1.97246"/>
+      <trkpt lat="53.86168" lon="-1.97211"/>
+      <trkpt lat="53.86196" lon="-1.97194"/>
+      <trkpt lat="53.86212" lon="-1.97191"/>
+      <trkpt lat="53.86270" lon="-1.97189"/>
+      <trkpt lat="53.86283" lon="-1.97186"/>
+      <trkpt lat="53.86295" lon="-1.97176"/>
+      <trkpt lat="53.86302" lon="-1.97167"/>
+      <trkpt lat="53.86312" lon="-1.97145"/>
+      <trkpt lat="53.86313" lon="-1.97134"/>
+      <trkpt lat="53.86318" lon="-1.97126"/>
+      <trkpt lat="53.86325" lon="-1.97123"/>
+      <trkpt lat="53.86329" lon="-1.97134"/>
+      <trkpt lat="53.86333" lon="-1.97164"/>
+      <trkpt lat="53.86337" lon="-1.97178"/>
+      <trkpt lat="53.86346" lon="-1.97184"/>
+      <trkpt lat="53.86352" lon="-1.97182"/>
+      <trkpt lat="53.86360" lon="-1.97178"/>
+      <trkpt lat="53.86363" lon="-1.97175"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|59</name>
+    <trkseg>
+      <trkpt lat="53.85645" lon="-1.97211"/>
+      <trkpt lat="53.85644" lon="-1.97226"/>
+      <trkpt lat="53.85638" lon="-1.97269"/>
+      <trkpt lat="53.85625" lon="-1.97362"/>
+      <trkpt lat="53.85619" lon="-1.97408"/>
+      <trkpt lat="53.85573" lon="-1.97558"/>
+      <trkpt lat="53.85555" lon="-1.97622"/>
+      <trkpt lat="53.85556" lon="-1.97662"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|65</name>
+    <trkseg>
+      <trkpt lat="53.84392" lon="-1.96249"/>
+      <trkpt lat="53.84404" lon="-1.96248"/>
+      <trkpt lat="53.84406" lon="-1.96260"/>
+      <trkpt lat="53.84411" lon="-1.96287"/>
+      <trkpt lat="53.84437" lon="-1.96371"/>
+      <trkpt lat="53.84451" lon="-1.96405"/>
+      <trkpt lat="53.84474" lon="-1.96450"/>
+      <trkpt lat="53.84483" lon="-1.96474"/>
+      <trkpt lat="53.84500" lon="-1.96524"/>
+      <trkpt lat="53.84533" lon="-1.96607"/>
+      <trkpt lat="53.84565" lon="-1.96691"/>
+      <trkpt lat="53.84590" lon="-1.96757"/>
+      <trkpt lat="53.84604" lon="-1.96795"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|70</name>
+    <trkseg>
+      <trkpt lat="53.84574" lon="-1.95071"/>
+      <trkpt lat="53.84597" lon="-1.95134"/>
+      <trkpt lat="53.84604" lon="-1.95149"/>
+      <trkpt lat="53.84612" lon="-1.95158"/>
+      <trkpt lat="53.84648" lon="-1.95199"/>
+      <trkpt lat="53.84677" lon="-1.95223"/>
+      <trkpt lat="53.84706" lon="-1.95253"/>
+      <trkpt lat="53.84744" lon="-1.95303"/>
+      <trkpt lat="53.84749" lon="-1.95326"/>
+      <trkpt lat="53.84760" lon="-1.95348"/>
+      <trkpt lat="53.84770" lon="-1.95324"/>
+      <trkpt lat="53.84784" lon="-1.95297"/>
+      <trkpt lat="53.84799" lon="-1.95247"/>
+      <trkpt lat="53.84833" lon="-1.95158"/>
+      <trkpt lat="53.84844" lon="-1.95124"/>
+      <trkpt lat="53.84847" lon="-1.95095"/>
+      <trkpt lat="53.84862" lon="-1.95070"/>
+      <trkpt lat="53.84890" lon="-1.94967"/>
+      <trkpt lat="53.84893" lon="-1.94945"/>
+      <trkpt lat="53.84890" lon="-1.94924"/>
+      <trkpt lat="53.84883" lon="-1.94911"/>
+      <trkpt lat="53.84874" lon="-1.94901"/>
+      <trkpt lat="53.84841" lon="-1.94883"/>
+      <trkpt lat="53.84831" lon="-1.94882"/>
+      <trkpt lat="53.84810" lon="-1.94873"/>
+      <trkpt lat="53.84805" lon="-1.94868"/>
+      <trkpt lat="53.84800" lon="-1.94862"/>
+      <trkpt lat="53.84748" lon="-1.94776"/>
+      <trkpt lat="53.84738" lon="-1.94762"/>
+      <trkpt lat="53.84716" lon="-1.94747"/>
+      <trkpt lat="53.84700" lon="-1.94747"/>
+      <trkpt lat="53.84685" lon="-1.94755"/>
+      <trkpt lat="53.84669" lon="-1.94767"/>
+      <trkpt lat="53.84663" lon="-1.94767"/>
+      <trkpt lat="53.84620" lon="-1.94759"/>
+      <trkpt lat="53.84614" lon="-1.94756"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|71</name>
+    <trkseg>
+      <trkpt lat="53.85462" lon="-1.94212"/>
+      <trkpt lat="53.85498" lon="-1.93977"/>
+      <trkpt lat="53.85539" lon="-1.93730"/>
+      <trkpt lat="53.85542" lon="-1.93698"/>
+      <trkpt lat="53.85546" lon="-1.93692"/>
+      <trkpt lat="53.85552" lon="-1.93657"/>
+      <trkpt lat="53.85601" lon="-1.93349"/>
+      <trkpt lat="53.85614" lon="-1.93254"/>
+      <trkpt lat="53.85623" lon="-1.93205"/>
+      <trkpt lat="53.85628" lon="-1.93169"/>
+      <trkpt lat="53.85636" lon="-1.93136"/>
+      <trkpt lat="53.85637" lon="-1.93123"/>
+      <trkpt lat="53.85635" lon="-1.93114"/>
+      <trkpt lat="53.85632" lon="-1.93105"/>
+      <trkpt lat="53.85623" lon="-1.93081"/>
+      <trkpt lat="53.85605" lon="-1.93040"/>
+      <trkpt lat="53.85594" lon="-1.93009"/>
+      <trkpt lat="53.85578" lon="-1.92976"/>
+      <trkpt lat="53.85576" lon="-1.92969"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|82</name>
+    <trkseg>
+      <trkpt lat="53.87101" lon="-1.89437"/>
+      <trkpt lat="53.87114" lon="-1.89428"/>
+      <trkpt lat="53.87122" lon="-1.89417"/>
+      <trkpt lat="53.87130" lon="-1.89405"/>
+      <trkpt lat="53.87139" lon="-1.89386"/>
+      <trkpt lat="53.87146" lon="-1.89367"/>
+      <trkpt lat="53.87153" lon="-1.89348"/>
+      <trkpt lat="53.87157" lon="-1.89331"/>
+      <trkpt lat="53.87161" lon="-1.89314"/>
+      <trkpt lat="53.87165" lon="-1.89298"/>
+      <trkpt lat="53.87167" lon="-1.89284"/>
+      <trkpt lat="53.87170" lon="-1.89262"/>
+      <trkpt lat="53.87171" lon="-1.89254"/>
+      <trkpt lat="53.87170" lon="-1.89243"/>
+      <trkpt lat="53.87164" lon="-1.89208"/>
+      <trkpt lat="53.87160" lon="-1.89192"/>
+      <trkpt lat="53.87155" lon="-1.89167"/>
+      <trkpt lat="53.87152" lon="-1.89147"/>
+      <trkpt lat="53.87146" lon="-1.89118"/>
+      <trkpt lat="53.87167" lon="-1.89105"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|85#1</name>
+    <trkseg>
+      <trkpt lat="53.87655" lon="-1.84925"/>
+      <trkpt lat="53.87663" lon="-1.84923"/>
+      <trkpt lat="53.87709" lon="-1.84902"/>
+      <trkpt lat="53.87754" lon="-1.84876"/>
+      <trkpt lat="53.87766" lon="-1.84867"/>
+      <trkpt lat="53.87780" lon="-1.84861"/>
+      <trkpt lat="53.87800" lon="-1.84856"/>
+      <trkpt lat="53.87809" lon="-1.84854"/>
+      <trkpt lat="53.87823" lon="-1.84856"/>
+      <trkpt lat="53.87834" lon="-1.84859"/>
+      <trkpt lat="53.87836" lon="-1.84859"/>
+      <trkpt lat="53.87841" lon="-1.84868"/>
+      <trkpt lat="53.87864" lon="-1.84895"/>
+      <trkpt lat="53.87882" lon="-1.84924"/>
+      <trkpt lat="53.87890" lon="-1.84938"/>
+      <trkpt lat="53.87893" lon="-1.84947"/>
+      <trkpt lat="53.87901" lon="-1.84954"/>
+      <trkpt lat="53.88021" lon="-1.84963"/>
+      <trkpt lat="53.88024" lon="-1.84960"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|85#2</name>
+    <trkseg>
+      <trkpt lat="53.88031" lon="-1.84961"/>
+      <trkpt lat="53.88110" lon="-1.84969"/>
+      <trkpt lat="53.88138" lon="-1.84969"/>
+      <trkpt lat="53.88233" lon="-1.84982"/>
+      <trkpt lat="53.88284" lon="-1.84984"/>
+      <trkpt lat="53.88291" lon="-1.84990"/>
+      <trkpt lat="53.88365" lon="-1.85180"/>
+      <trkpt lat="53.88421" lon="-1.85310"/>
+      <trkpt lat="53.88440" lon="-1.85359"/>
+      <trkpt lat="53.88465" lon="-1.85415"/>
+      <trkpt lat="53.88486" lon="-1.85474"/>
+      <trkpt lat="53.88510" lon="-1.85530"/>
+      <trkpt lat="53.88531" lon="-1.85588"/>
+      <trkpt lat="53.88574" lon="-1.85688"/>
+      <trkpt lat="53.88597" lon="-1.85749"/>
+      <trkpt lat="53.88650" lon="-1.85870"/>
+      <trkpt lat="53.88673" lon="-1.85919"/>
+      <trkpt lat="53.88742" lon="-1.86093"/>
+      <trkpt lat="53.88768" lon="-1.86152"/>
+      <trkpt lat="53.88777" lon="-1.86169"/>
+      <trkpt lat="53.88789" lon="-1.86184"/>
+      <trkpt lat="53.88866" lon="-1.86270"/>
+      <trkpt lat="53.88905" lon="-1.86320"/>
+      <trkpt lat="53.88924" lon="-1.86374"/>
+      <trkpt lat="53.88939" lon="-1.86443"/>
+      <trkpt lat="53.88963" lon="-1.86523"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|93#1</name>
+    <trkseg>
+      <trkpt lat="53.88100" lon="-1.86249"/>
+      <trkpt lat="53.88080" lon="-1.86265"/>
+      <trkpt lat="53.88062" lon="-1.86279"/>
+      <trkpt lat="53.88052" lon="-1.86286"/>
+      <trkpt lat="53.88044" lon="-1.86286"/>
+      <trkpt lat="53.88032" lon="-1.86280"/>
+      <trkpt lat="53.88024" lon="-1.86267"/>
+      <trkpt lat="53.88013" lon="-1.86260"/>
+      <trkpt lat="53.87996" lon="-1.86256"/>
+      <trkpt lat="53.87962" lon="-1.86260"/>
+      <trkpt lat="53.87953" lon="-1.86258"/>
+      <trkpt lat="53.87944" lon="-1.86254"/>
+      <trkpt lat="53.87939" lon="-1.86238"/>
+      <trkpt lat="53.87929" lon="-1.86195"/>
+      <trkpt lat="53.87923" lon="-1.86176"/>
+      <trkpt lat="53.87915" lon="-1.86158"/>
+      <trkpt lat="53.87899" lon="-1.86161"/>
+      <trkpt lat="53.87894" lon="-1.86166"/>
+      <trkpt lat="53.87857" lon="-1.86180"/>
+      <trkpt lat="53.87826" lon="-1.86200"/>
+      <trkpt lat="53.87778" lon="-1.86225"/>
+      <trkpt lat="53.87676" lon="-1.86284"/>
+      <trkpt lat="53.87670" lon="-1.86284"/>
+      <trkpt lat="53.87665" lon="-1.86278"/>
+      <trkpt lat="53.87653" lon="-1.86277"/>
+      <trkpt lat="53.87636" lon="-1.86280"/>
+      <trkpt lat="53.87597" lon="-1.86293"/>
+      <trkpt lat="53.87547" lon="-1.86293"/>
+      <trkpt lat="53.87523" lon="-1.86304"/>
+      <trkpt lat="53.87483" lon="-1.86331"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|93#2</name>
+    <trkseg>
+      <trkpt lat="53.88100" lon="-1.86249"/>
+      <trkpt lat="53.88112" lon="-1.86239"/>
+      <trkpt lat="53.88161" lon="-1.86187"/>
+      <trkpt lat="53.88168" lon="-1.86186"/>
+      <trkpt lat="53.88187" lon="-1.86193"/>
+      <trkpt lat="53.88211" lon="-1.86193"/>
+      <trkpt lat="53.88221" lon="-1.86192"/>
+      <trkpt lat="53.88229" lon="-1.86182"/>
+      <trkpt lat="53.88242" lon="-1.86121"/>
+      <trkpt lat="53.88244" lon="-1.86112"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Queensbury|12</name>
+    <trkseg>
+      <trkpt lat="53.77381" lon="-1.85721"/>
+      <trkpt lat="53.77396" lon="-1.85712"/>
+      <trkpt lat="53.77410" lon="-1.85716"/>
+      <trkpt lat="53.77441" lon="-1.85727"/>
+      <trkpt lat="53.77467" lon="-1.85737"/>
+      <trkpt lat="53.77478" lon="-1.85749"/>
+      <trkpt lat="53.77494" lon="-1.85771"/>
+      <trkpt lat="53.77510" lon="-1.85803"/>
+      <trkpt lat="53.77529" lon="-1.85813"/>
+      <trkpt lat="53.77540" lon="-1.85821"/>
+      <trkpt lat="53.77561" lon="-1.85815"/>
+      <trkpt lat="53.77575" lon="-1.85813"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Queensbury|13</name>
+    <trkseg>
+      <trkpt lat="53.77247" lon="-1.85457"/>
+      <trkpt lat="53.77260" lon="-1.85439"/>
+      <trkpt lat="53.77262" lon="-1.85428"/>
+      <trkpt lat="53.77266" lon="-1.85380"/>
+      <trkpt lat="53.77278" lon="-1.85334"/>
+      <trkpt lat="53.77286" lon="-1.85288"/>
+      <trkpt lat="53.77329" lon="-1.85195"/>
+      <trkpt lat="53.77340" lon="-1.85167"/>
+      <trkpt lat="53.77343" lon="-1.85150"/>
+      <trkpt lat="53.77336" lon="-1.85120"/>
+      <trkpt lat="53.77326" lon="-1.85099"/>
+      <trkpt lat="53.77314" lon="-1.85087"/>
+      <trkpt lat="53.77296" lon="-1.85083"/>
+      <trkpt lat="53.77229" lon="-1.85067"/>
+      <trkpt lat="53.77188" lon="-1.85068"/>
+      <trkpt lat="53.77172" lon="-1.85050"/>
+      <trkpt lat="53.77159" lon="-1.85046"/>
+      <trkpt lat="53.77128" lon="-1.85079"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Queensbury|33</name>
+    <trkseg>
+      <trkpt lat="53.76193" lon="-1.86648"/>
+      <trkpt lat="53.76193" lon="-1.86622"/>
+      <trkpt lat="53.76194" lon="-1.86606"/>
+      <trkpt lat="53.76194" lon="-1.86541"/>
+      <trkpt lat="53.76198" lon="-1.86499"/>
+      <trkpt lat="53.76202" lon="-1.86479"/>
+      <trkpt lat="53.76212" lon="-1.86457"/>
+      <trkpt lat="53.76222" lon="-1.86437"/>
+      <trkpt lat="53.76250" lon="-1.86371"/>
+      <trkpt lat="53.76262" lon="-1.86327"/>
+      <trkpt lat="53.76264" lon="-1.86302"/>
+      <trkpt lat="53.76258" lon="-1.86273"/>
+      <trkpt lat="53.76245" lon="-1.86229"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Queensbury|35</name>
+    <trkseg>
+      <trkpt lat="53.76089" lon="-1.86083"/>
+      <trkpt lat="53.76091" lon="-1.86130"/>
+      <trkpt lat="53.76095" lon="-1.86168"/>
+      <trkpt lat="53.76101" lon="-1.86193"/>
+      <trkpt lat="53.76110" lon="-1.86215"/>
+      <trkpt lat="53.76131" lon="-1.86248"/>
+      <trkpt lat="53.76154" lon="-1.86285"/>
+      <trkpt lat="53.76166" lon="-1.86322"/>
+      <trkpt lat="53.76165" lon="-1.86366"/>
+      <trkpt lat="53.76168" lon="-1.86406"/>
+      <trkpt lat="53.76166" lon="-1.86422"/>
+      <trkpt lat="53.76157" lon="-1.86444"/>
+      <trkpt lat="53.76150" lon="-1.86464"/>
+      <trkpt lat="53.76143" lon="-1.86483"/>
+      <trkpt lat="53.76142" lon="-1.86502"/>
+      <trkpt lat="53.76146" lon="-1.86521"/>
+      <trkpt lat="53.76149" lon="-1.86530"/>
+      <trkpt lat="53.76170" lon="-1.86529"/>
+      <trkpt lat="53.76171" lon="-1.86549"/>
+      <trkpt lat="53.76175" lon="-1.86570"/>
+      <trkpt lat="53.76193" lon="-1.86622"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|55</name>
+    <trkseg>
+      <trkpt lat="53.89467" lon="-1.90224"/>
+      <trkpt lat="53.89516" lon="-1.90280"/>
+      <trkpt lat="53.89560" lon="-1.90320"/>
+      <trkpt lat="53.89627" lon="-1.90374"/>
+      <trkpt lat="53.89642" lon="-1.90391"/>
+      <trkpt lat="53.89650" lon="-1.90407"/>
+      <trkpt lat="53.89655" lon="-1.90437"/>
+      <trkpt lat="53.89663" lon="-1.90489"/>
+      <trkpt lat="53.89671" lon="-1.90532"/>
+      <trkpt lat="53.89681" lon="-1.90559"/>
+      <trkpt lat="53.89698" lon="-1.90565"/>
+      <trkpt lat="53.89760" lon="-1.90574"/>
+      <trkpt lat="53.89781" lon="-1.90574"/>
+      <trkpt lat="53.89863" lon="-1.90572"/>
+      <trkpt lat="53.89945" lon="-1.90560"/>
+      <trkpt lat="53.89985" lon="-1.90555"/>
+      <trkpt lat="53.90019" lon="-1.90550"/>
+      <trkpt lat="53.90043" lon="-1.90546"/>
+      <trkpt lat="53.90081" lon="-1.90537"/>
+      <trkpt lat="53.90090" lon="-1.90522"/>
+      <trkpt lat="53.90115" lon="-1.90520"/>
+      <trkpt lat="53.90145" lon="-1.90507"/>
+      <trkpt lat="53.90180" lon="-1.90481"/>
+      <trkpt lat="53.90198" lon="-1.90459"/>
+      <trkpt lat="53.90216" lon="-1.90433"/>
+      <trkpt lat="53.90230" lon="-1.90395"/>
+      <trkpt lat="53.90241" lon="-1.90363"/>
+      <trkpt lat="53.90249" lon="-1.90334"/>
+      <trkpt lat="53.90255" lon="-1.90303"/>
+      <trkpt lat="53.90275" lon="-1.90226"/>
+      <trkpt lat="53.90288" lon="-1.90205"/>
+      <trkpt lat="53.90291" lon="-1.90203"/>
+      <trkpt lat="53.90330" lon="-1.90246"/>
+      <trkpt lat="53.90375" lon="-1.90315"/>
+      <trkpt lat="53.90386" lon="-1.90330"/>
+      <trkpt lat="53.90432" lon="-1.90374"/>
+      <trkpt lat="53.90440" lon="-1.90390"/>
+      <trkpt lat="53.90457" lon="-1.90410"/>
+      <trkpt lat="53.90504" lon="-1.90447"/>
+      <trkpt lat="53.90528" lon="-1.90487"/>
+      <trkpt lat="53.90540" lon="-1.90513"/>
+      <trkpt lat="53.90544" lon="-1.90537"/>
+      <trkpt lat="53.90541" lon="-1.90561"/>
+      <trkpt lat="53.90528" lon="-1.90594"/>
+      <trkpt lat="53.90524" lon="-1.90611"/>
+      <trkpt lat="53.90510" lon="-1.90710"/>
+      <trkpt lat="53.90504" lon="-1.90739"/>
+      <trkpt lat="53.90493" lon="-1.90775"/>
+      <trkpt lat="53.90459" lon="-1.90861"/>
+      <trkpt lat="53.90417" lon="-1.90936"/>
+      <trkpt lat="53.90383" lon="-1.90968"/>
+      <trkpt lat="53.90366" lon="-1.90980"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|56</name>
+    <trkseg>
+      <trkpt lat="53.90375" lon="-1.90315"/>
+      <trkpt lat="53.90407" lon="-1.90328"/>
+      <trkpt lat="53.90473" lon="-1.90347"/>
+      <trkpt lat="53.90488" lon="-1.90344"/>
+      <trkpt lat="53.90500" lon="-1.90338"/>
+      <trkpt lat="53.90530" lon="-1.90317"/>
+      <trkpt lat="53.90574" lon="-1.90276"/>
+      <trkpt lat="53.90584" lon="-1.90261"/>
+      <trkpt lat="53.90592" lon="-1.90232"/>
+      <trkpt lat="53.90592" lon="-1.90213"/>
+      <trkpt lat="53.90596" lon="-1.90194"/>
+      <trkpt lat="53.90599" lon="-1.90186"/>
+      <trkpt lat="53.90624" lon="-1.90158"/>
+      <trkpt lat="53.90628" lon="-1.90149"/>
+      <trkpt lat="53.90627" lon="-1.90125"/>
+      <trkpt lat="53.90627" lon="-1.90111"/>
+      <trkpt lat="53.90629" lon="-1.90099"/>
+      <trkpt lat="53.90635" lon="-1.90085"/>
+      <trkpt lat="53.90644" lon="-1.90081"/>
+      <trkpt lat="53.90652" lon="-1.90082"/>
+      <trkpt lat="53.90661" lon="-1.90090"/>
+      <trkpt lat="53.90670" lon="-1.90097"/>
+      <trkpt lat="53.90676" lon="-1.90107"/>
+      <trkpt lat="53.90691" lon="-1.90151"/>
+      <trkpt lat="53.90698" lon="-1.90159"/>
+      <trkpt lat="53.90703" lon="-1.90159"/>
+      <trkpt lat="53.90718" lon="-1.90137"/>
+      <trkpt lat="53.90753" lon="-1.90095"/>
+      <trkpt lat="53.90762" lon="-1.90079"/>
+      <trkpt lat="53.90777" lon="-1.90039"/>
+      <trkpt lat="53.90793" lon="-1.89985"/>
+      <trkpt lat="53.90814" lon="-1.89962"/>
+      <trkpt lat="53.90862" lon="-1.89923"/>
+      <trkpt lat="53.90874" lon="-1.89929"/>
+      <trkpt lat="53.90880" lon="-1.89945"/>
+      <trkpt lat="53.90888" lon="-1.89951"/>
+      <trkpt lat="53.90900" lon="-1.89954"/>
+      <trkpt lat="53.90909" lon="-1.89960"/>
+      <trkpt lat="53.90913" lon="-1.89972"/>
+      <trkpt lat="53.90914" lon="-1.89990"/>
+      <trkpt lat="53.90918" lon="-1.90025"/>
+      <trkpt lat="53.90927" lon="-1.90041"/>
+      <trkpt lat="53.90942" lon="-1.90048"/>
+      <trkpt lat="53.90959" lon="-1.90049"/>
+      <trkpt lat="53.90978" lon="-1.90047"/>
+      <trkpt lat="53.91002" lon="-1.90046"/>
+      <trkpt lat="53.91012" lon="-1.90045"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|57</name>
+    <trkseg>
+      <trkpt lat="53.90969" lon="-1.89040"/>
+      <trkpt lat="53.90992" lon="-1.89055"/>
+      <trkpt lat="53.91025" lon="-1.89088"/>
+      <trkpt lat="53.91033" lon="-1.89094"/>
+      <trkpt lat="53.91057" lon="-1.89103"/>
+      <trkpt lat="53.91070" lon="-1.89118"/>
+      <trkpt lat="53.91074" lon="-1.89126"/>
+      <trkpt lat="53.91076" lon="-1.89127"/>
+      <trkpt lat="53.91081" lon="-1.89181"/>
+      <trkpt lat="53.91102" lon="-1.89245"/>
+      <trkpt lat="53.91109" lon="-1.89277"/>
+      <trkpt lat="53.91109" lon="-1.89322"/>
+      <trkpt lat="53.91107" lon="-1.89332"/>
+      <trkpt lat="53.91102" lon="-1.89339"/>
+      <trkpt lat="53.91091" lon="-1.89350"/>
+      <trkpt lat="53.91086" lon="-1.89359"/>
+      <trkpt lat="53.91077" lon="-1.89412"/>
+      <trkpt lat="53.91074" lon="-1.89437"/>
+      <trkpt lat="53.91073" lon="-1.89463"/>
+      <trkpt lat="53.91078" lon="-1.89511"/>
+      <trkpt lat="53.91077" lon="-1.89534"/>
+      <trkpt lat="53.91073" lon="-1.89560"/>
+      <trkpt lat="53.91071" lon="-1.89598"/>
+      <trkpt lat="53.91066" lon="-1.89613"/>
+      <trkpt lat="53.91049" lon="-1.89642"/>
+      <trkpt lat="53.91044" lon="-1.89662"/>
+      <trkpt lat="53.91030" lon="-1.89770"/>
+      <trkpt lat="53.91016" lon="-1.89825"/>
+      <trkpt lat="53.91008" lon="-1.89881"/>
+      <trkpt lat="53.91008" lon="-1.89883"/>
+      <trkpt lat="53.91006" lon="-1.89905"/>
+      <trkpt lat="53.91006" lon="-1.89949"/>
+      <trkpt lat="53.91012" lon="-1.90045"/>
+      <trkpt lat="53.91013" lon="-1.90072"/>
+      <trkpt lat="53.91003" lon="-1.90219"/>
+      <trkpt lat="53.90999" lon="-1.90262"/>
+      <trkpt lat="53.90999" lon="-1.90297"/>
+      <trkpt lat="53.91021" lon="-1.90405"/>
+      <trkpt lat="53.91027" lon="-1.90425"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|58</name>
+    <trkseg>
+      <trkpt lat="53.91290" lon="-1.90104"/>
+      <trkpt lat="53.91276" lon="-1.90053"/>
+      <trkpt lat="53.91263" lon="-1.90004"/>
+      <trkpt lat="53.91255" lon="-1.89976"/>
+      <trkpt lat="53.91246" lon="-1.89962"/>
+      <trkpt lat="53.91212" lon="-1.89922"/>
+      <trkpt lat="53.91191" lon="-1.89897"/>
+      <trkpt lat="53.91169" lon="-1.89894"/>
+      <trkpt lat="53.91126" lon="-1.89890"/>
+      <trkpt lat="53.91098" lon="-1.89889"/>
+      <trkpt lat="53.91038" lon="-1.89889"/>
+      <trkpt lat="53.91008" lon="-1.89883"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|59</name>
+    <trkseg>
+      <trkpt lat="53.91290" lon="-1.90104"/>
+      <trkpt lat="53.91289" lon="-1.90016"/>
+      <trkpt lat="53.91293" lon="-1.89966"/>
+      <trkpt lat="53.91314" lon="-1.89856"/>
+      <trkpt lat="53.91328" lon="-1.89806"/>
+      <trkpt lat="53.91339" lon="-1.89760"/>
+      <trkpt lat="53.91368" lon="-1.89686"/>
+      <trkpt lat="53.91374" lon="-1.89666"/>
+      <trkpt lat="53.91378" lon="-1.89603"/>
+      <trkpt lat="53.91389" lon="-1.89524"/>
+      <trkpt lat="53.91392" lon="-1.89457"/>
+      <trkpt lat="53.91391" lon="-1.89421"/>
+      <trkpt lat="53.91403" lon="-1.89361"/>
+      <trkpt lat="53.91403" lon="-1.89343"/>
+      <trkpt lat="53.91394" lon="-1.89266"/>
+      <trkpt lat="53.91389" lon="-1.89217"/>
+      <trkpt lat="53.91381" lon="-1.89179"/>
+      <trkpt lat="53.91377" lon="-1.89156"/>
+      <trkpt lat="53.91361" lon="-1.89084"/>
+      <trkpt lat="53.91355" lon="-1.89054"/>
+      <trkpt lat="53.91351" lon="-1.88970"/>
+      <trkpt lat="53.91348" lon="-1.88953"/>
+      <trkpt lat="53.91306" lon="-1.88826"/>
+      <trkpt lat="53.91286" lon="-1.88754"/>
+      <trkpt lat="53.91242" lon="-1.88639"/>
+      <trkpt lat="53.91218" lon="-1.88538"/>
+      <trkpt lat="53.91208" lon="-1.88485"/>
+      <trkpt lat="53.91202" lon="-1.88474"/>
+      <trkpt lat="53.91173" lon="-1.88453"/>
+      <trkpt lat="53.91114" lon="-1.88398"/>
+      <trkpt lat="53.91091" lon="-1.88382"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|60#1</name>
+    <trkseg>
+      <trkpt lat="53.90291" lon="-1.90203"/>
+      <trkpt lat="53.90314" lon="-1.90144"/>
+      <trkpt lat="53.90324" lon="-1.90125"/>
+      <trkpt lat="53.90330" lon="-1.90095"/>
+      <trkpt lat="53.90329" lon="-1.90055"/>
+      <trkpt lat="53.90332" lon="-1.90034"/>
+      <trkpt lat="53.90351" lon="-1.89982"/>
+      <trkpt lat="53.90342" lon="-1.89946"/>
+      <trkpt lat="53.90324" lon="-1.89891"/>
+      <trkpt lat="53.90326" lon="-1.89875"/>
+      <trkpt lat="53.90341" lon="-1.89846"/>
+      <trkpt lat="53.90357" lon="-1.89823"/>
+      <trkpt lat="53.90374" lon="-1.89803"/>
+      <trkpt lat="53.90382" lon="-1.89787"/>
+      <trkpt lat="53.90395" lon="-1.89652"/>
+      <trkpt lat="53.90402" lon="-1.89641"/>
+      <trkpt lat="53.90414" lon="-1.89613"/>
+      <trkpt lat="53.90434" lon="-1.89591"/>
+      <trkpt lat="53.90435" lon="-1.89575"/>
+      <trkpt lat="53.90450" lon="-1.89556"/>
+      <trkpt lat="53.90470" lon="-1.89533"/>
+      <trkpt lat="53.90500" lon="-1.89504"/>
+      <trkpt lat="53.90513" lon="-1.89486"/>
+      <trkpt lat="53.90526" lon="-1.89464"/>
+      <trkpt lat="53.90532" lon="-1.89448"/>
+      <trkpt lat="53.90534" lon="-1.89437"/>
+      <trkpt lat="53.90532" lon="-1.89420"/>
+      <trkpt lat="53.90532" lon="-1.89399"/>
+      <trkpt lat="53.90535" lon="-1.89383"/>
+      <trkpt lat="53.90561" lon="-1.89340"/>
+      <trkpt lat="53.90581" lon="-1.89298"/>
+      <trkpt lat="53.90592" lon="-1.89280"/>
+      <trkpt lat="53.90620" lon="-1.89243"/>
+      <trkpt lat="53.90640" lon="-1.89228"/>
+      <trkpt lat="53.90672" lon="-1.89200"/>
+      <trkpt lat="53.90691" lon="-1.89193"/>
+      <trkpt lat="53.90734" lon="-1.89166"/>
+      <trkpt lat="53.90743" lon="-1.89154"/>
+      <trkpt lat="53.90755" lon="-1.89114"/>
+      <trkpt lat="53.90762" lon="-1.89105"/>
+      <trkpt lat="53.90783" lon="-1.89090"/>
+      <trkpt lat="53.90819" lon="-1.89060"/>
+      <trkpt lat="53.90839" lon="-1.89047"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|60#2</name>
+    <trkseg>
+      <trkpt lat="53.90839" lon="-1.89047"/>
+      <trkpt lat="53.90860" lon="-1.89042"/>
+      <trkpt lat="53.90904" lon="-1.89038"/>
+      <trkpt lat="53.90935" lon="-1.89040"/>
+      <trkpt lat="53.90949" lon="-1.89032"/>
+      <trkpt lat="53.90953" lon="-1.89032"/>
+      <trkpt lat="53.90969" lon="-1.89040"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|60#3</name>
+    <trkseg>
+      <trkpt lat="53.90839" lon="-1.89047"/>
+      <trkpt lat="53.90863" lon="-1.88995"/>
+      <trkpt lat="53.90883" lon="-1.88971"/>
+      <trkpt lat="53.90903" lon="-1.88941"/>
+      <trkpt lat="53.90916" lon="-1.88910"/>
+      <trkpt lat="53.90925" lon="-1.88873"/>
+      <trkpt lat="53.90938" lon="-1.88845"/>
+      <trkpt lat="53.90957" lon="-1.88781"/>
+      <trkpt lat="53.90964" lon="-1.88751"/>
+      <trkpt lat="53.90972" lon="-1.88705"/>
+      <trkpt lat="53.90984" lon="-1.88677"/>
+      <trkpt lat="53.90991" lon="-1.88664"/>
+      <trkpt lat="53.90995" lon="-1.88640"/>
+      <trkpt lat="53.91005" lon="-1.88610"/>
+      <trkpt lat="53.91011" lon="-1.88569"/>
+      <trkpt lat="53.91013" lon="-1.88531"/>
+      <trkpt lat="53.91029" lon="-1.88500"/>
+      <trkpt lat="53.91042" lon="-1.88464"/>
+      <trkpt lat="53.91072" lon="-1.88408"/>
+      <trkpt lat="53.91080" lon="-1.88399"/>
+      <trkpt lat="53.91091" lon="-1.88382"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|64</name>
+    <trkseg>
+      <trkpt lat="53.89229" lon="-1.89651"/>
+      <trkpt lat="53.89238" lon="-1.89641"/>
+      <trkpt lat="53.89247" lon="-1.89622"/>
+      <trkpt lat="53.89258" lon="-1.89578"/>
+      <trkpt lat="53.89269" lon="-1.89493"/>
+      <trkpt lat="53.89385" lon="-1.89497"/>
+      <trkpt lat="53.89454" lon="-1.89540"/>
+      <trkpt lat="53.89472" lon="-1.89530"/>
+      <trkpt lat="53.89529" lon="-1.89510"/>
+      <trkpt lat="53.89545" lon="-1.89501"/>
+      <trkpt lat="53.89569" lon="-1.89479"/>
+      <trkpt lat="53.89621" lon="-1.89451"/>
+      <trkpt lat="53.89670" lon="-1.89411"/>
+      <trkpt lat="53.89715" lon="-1.89360"/>
+      <trkpt lat="53.89758" lon="-1.89324"/>
+      <trkpt lat="53.89805" lon="-1.89293"/>
+      <trkpt lat="53.89854" lon="-1.89272"/>
+      <trkpt lat="53.89898" lon="-1.89241"/>
+      <trkpt lat="53.89916" lon="-1.89219"/>
+      <trkpt lat="53.89930" lon="-1.89197"/>
+      <trkpt lat="53.89939" lon="-1.89179"/>
+      <trkpt lat="53.89943" lon="-1.89153"/>
+      <trkpt lat="53.89975" lon="-1.89102"/>
+      <trkpt lat="53.89985" lon="-1.89078"/>
+      <trkpt lat="53.90013" lon="-1.89026"/>
+      <trkpt lat="53.90021" lon="-1.89006"/>
+      <trkpt lat="53.90040" lon="-1.88933"/>
+      <trkpt lat="53.90046" lon="-1.88925"/>
+      <trkpt lat="53.90079" lon="-1.88902"/>
+      <trkpt lat="53.90101" lon="-1.88854"/>
+      <trkpt lat="53.90113" lon="-1.88820"/>
+      <trkpt lat="53.90132" lon="-1.88758"/>
+      <trkpt lat="53.90146" lon="-1.88722"/>
+      <trkpt lat="53.90165" lon="-1.88691"/>
+      <trkpt lat="53.90216" lon="-1.88588"/>
+      <trkpt lat="53.90240" lon="-1.88545"/>
+      <trkpt lat="53.90244" lon="-1.88530"/>
+      <trkpt lat="53.90237" lon="-1.88484"/>
+      <trkpt lat="53.90222" lon="-1.88463"/>
+      <trkpt lat="53.90218" lon="-1.88450"/>
+      <trkpt lat="53.90218" lon="-1.88423"/>
+      <trkpt lat="53.90223" lon="-1.88340"/>
+      <trkpt lat="53.90223" lon="-1.88316"/>
+      <trkpt lat="53.90219" lon="-1.88266"/>
+      <trkpt lat="53.90218" lon="-1.88221"/>
+      <trkpt lat="53.90230" lon="-1.88156"/>
+      <trkpt lat="53.90242" lon="-1.88147"/>
+      <trkpt lat="53.90249" lon="-1.88157"/>
+      <trkpt lat="53.90267" lon="-1.88209"/>
+      <trkpt lat="53.90280" lon="-1.88230"/>
+      <trkpt lat="53.90290" lon="-1.88240"/>
+      <trkpt lat="53.90301" lon="-1.88240"/>
+      <trkpt lat="53.90314" lon="-1.88236"/>
+      <trkpt lat="53.90328" lon="-1.88236"/>
+      <trkpt lat="53.90343" lon="-1.88240"/>
+      <trkpt lat="53.90367" lon="-1.88263"/>
+      <trkpt lat="53.90383" lon="-1.88280"/>
+      <trkpt lat="53.90393" lon="-1.88288"/>
+      <trkpt lat="53.90422" lon="-1.88283"/>
+      <trkpt lat="53.90449" lon="-1.88273"/>
+      <trkpt lat="53.90512" lon="-1.88237"/>
+      <trkpt lat="53.90523" lon="-1.88232"/>
+      <trkpt lat="53.90535" lon="-1.88231"/>
+      <trkpt lat="53.90614" lon="-1.88261"/>
+      <trkpt lat="53.90637" lon="-1.88273"/>
+      <trkpt lat="53.90652" lon="-1.88285"/>
+      <trkpt lat="53.90679" lon="-1.88313"/>
+      <trkpt lat="53.90693" lon="-1.88323"/>
+      <trkpt lat="53.90709" lon="-1.88341"/>
+      <trkpt lat="53.90726" lon="-1.88351"/>
+      <trkpt lat="53.90755" lon="-1.88357"/>
+      <trkpt lat="53.90772" lon="-1.88356"/>
+      <trkpt lat="53.90818" lon="-1.88342"/>
+      <trkpt lat="53.90903" lon="-1.88342"/>
+      <trkpt lat="53.90971" lon="-1.88352"/>
+      <trkpt lat="53.90988" lon="-1.88360"/>
+      <trkpt lat="53.91062" lon="-1.88365"/>
+      <trkpt lat="53.91091" lon="-1.88382"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|68</name>
+    <trkseg>
+      <trkpt lat="53.88861" lon="-1.91233"/>
+      <trkpt lat="53.88856" lon="-1.91240"/>
+      <trkpt lat="53.88857" lon="-1.91256"/>
+      <trkpt lat="53.88865" lon="-1.91288"/>
+      <trkpt lat="53.88870" lon="-1.91317"/>
+      <trkpt lat="53.88871" lon="-1.91384"/>
+      <trkpt lat="53.88876" lon="-1.91403"/>
+      <trkpt lat="53.88899" lon="-1.91401"/>
+      <trkpt lat="53.88925" lon="-1.91390"/>
+      <trkpt lat="53.88933" lon="-1.91390"/>
+      <trkpt lat="53.88993" lon="-1.91484"/>
+      <trkpt lat="53.89007" lon="-1.91508"/>
+      <trkpt lat="53.89009" lon="-1.91520"/>
+      <trkpt lat="53.89004" lon="-1.91591"/>
+      <trkpt lat="53.89004" lon="-1.91616"/>
+      <trkpt lat="53.89016" lon="-1.91694"/>
+      <trkpt lat="53.89029" lon="-1.91753"/>
+      <trkpt lat="53.89042" lon="-1.91789"/>
+      <trkpt lat="53.89072" lon="-1.91809"/>
+      <trkpt lat="53.89078" lon="-1.91817"/>
+      <trkpt lat="53.89110" lon="-1.91878"/>
+      <trkpt lat="53.89154" lon="-1.91993"/>
+      <trkpt lat="53.89184" lon="-1.92060"/>
+      <trkpt lat="53.89195" lon="-1.92089"/>
+      <trkpt lat="53.89198" lon="-1.92110"/>
+      <trkpt lat="53.89196" lon="-1.92126"/>
+      <trkpt lat="53.89195" lon="-1.92146"/>
+      <trkpt lat="53.89200" lon="-1.92163"/>
+      <trkpt lat="53.89211" lon="-1.92169"/>
+      <trkpt lat="53.89229" lon="-1.92173"/>
+      <trkpt lat="53.89275" lon="-1.92179"/>
+      <trkpt lat="53.89298" lon="-1.92179"/>
+      <trkpt lat="53.89319" lon="-1.92177"/>
+      <trkpt lat="53.89340" lon="-1.92171"/>
+      <trkpt lat="53.89366" lon="-1.92164"/>
+      <trkpt lat="53.89382" lon="-1.92156"/>
+      <trkpt lat="53.89393" lon="-1.92153"/>
+      <trkpt lat="53.89402" lon="-1.92156"/>
+      <trkpt lat="53.89434" lon="-1.92186"/>
+      <trkpt lat="53.89483" lon="-1.92239"/>
+      <trkpt lat="53.89539" lon="-1.92307"/>
+      <trkpt lat="53.89552" lon="-1.92323"/>
+      <trkpt lat="53.89596" lon="-1.92364"/>
+      <trkpt lat="53.89629" lon="-1.92405"/>
+      <trkpt lat="53.89751" lon="-1.92502"/>
+      <trkpt lat="53.89786" lon="-1.92530"/>
+      <trkpt lat="53.89805" lon="-1.92545"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|74</name>
+    <trkseg>
+      <trkpt lat="53.95188" lon="-1.93410"/>
+      <trkpt lat="53.95166" lon="-1.93455"/>
+      <trkpt lat="53.95150" lon="-1.93505"/>
+      <trkpt lat="53.95147" lon="-1.93535"/>
+      <trkpt lat="53.95148" lon="-1.93590"/>
+      <trkpt lat="53.95145" lon="-1.93622"/>
+      <trkpt lat="53.95138" lon="-1.93668"/>
+      <trkpt lat="53.95135" lon="-1.93712"/>
+      <trkpt lat="53.95137" lon="-1.93753"/>
+      <trkpt lat="53.95138" lon="-1.93819"/>
+      <trkpt lat="53.95140" lon="-1.93870"/>
+      <trkpt lat="53.95137" lon="-1.93908"/>
+      <trkpt lat="53.95142" lon="-1.93958"/>
+      <trkpt lat="53.95140" lon="-1.93983"/>
+      <trkpt lat="53.95135" lon="-1.94009"/>
+      <trkpt lat="53.95129" lon="-1.94040"/>
+      <trkpt lat="53.95116" lon="-1.94072"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Steeton with Eastburn|1</name>
+    <trkseg>
+      <trkpt lat="53.89898" lon="-1.95975"/>
+      <trkpt lat="53.89929" lon="-1.96121"/>
+      <trkpt lat="53.89939" lon="-1.96172"/>
+      <trkpt lat="53.89937" lon="-1.96217"/>
+      <trkpt lat="53.89931" lon="-1.96347"/>
+      <trkpt lat="53.89932" lon="-1.96363"/>
+      <trkpt lat="53.89947" lon="-1.96406"/>
+      <trkpt lat="53.89959" lon="-1.96448"/>
+      <trkpt lat="53.89960" lon="-1.96502"/>
+      <trkpt lat="53.89965" lon="-1.96591"/>
+      <trkpt lat="53.89960" lon="-1.96708"/>
+      <trkpt lat="53.89946" lon="-1.96752"/>
+      <trkpt lat="53.89932" lon="-1.96812"/>
+      <trkpt lat="53.89904" lon="-1.97037"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Steeton with Eastburn|14</name>
+    <trkseg>
+      <trkpt lat="53.89627" lon="-1.96987"/>
+      <trkpt lat="53.89602" lon="-1.96999"/>
+      <trkpt lat="53.89544" lon="-1.97049"/>
+      <trkpt lat="53.89523" lon="-1.97064"/>
+      <trkpt lat="53.89408" lon="-1.97344"/>
+      <trkpt lat="53.89405" lon="-1.97356"/>
+      <trkpt lat="53.89385" lon="-1.97445"/>
+      <trkpt lat="53.89375" lon="-1.97459"/>
+      <trkpt lat="53.89357" lon="-1.97464"/>
+      <trkpt lat="53.89335" lon="-1.97457"/>
+      <trkpt lat="53.89318" lon="-1.97440"/>
+      <trkpt lat="53.89296" lon="-1.97407"/>
+      <trkpt lat="53.89285" lon="-1.97384"/>
+      <trkpt lat="53.89281" lon="-1.97372"/>
+      <trkpt lat="53.89291" lon="-1.97328"/>
+      <trkpt lat="53.89291" lon="-1.97315"/>
+      <trkpt lat="53.89255" lon="-1.97241"/>
+      <trkpt lat="53.89251" lon="-1.97222"/>
+      <trkpt lat="53.89230" lon="-1.97114"/>
+      <trkpt lat="53.89219" lon="-1.97041"/>
+      <trkpt lat="53.89222" lon="-1.96948"/>
+      <trkpt lat="53.89220" lon="-1.96924"/>
+      <trkpt lat="53.89208" lon="-1.96877"/>
+      <trkpt lat="53.89184" lon="-1.96816"/>
+      <trkpt lat="53.89162" lon="-1.96770"/>
+      <trkpt lat="53.89131" lon="-1.96699"/>
+      <trkpt lat="53.89092" lon="-1.96620"/>
+      <trkpt lat="53.89066" lon="-1.96579"/>
+      <trkpt lat="53.89052" lon="-1.96565"/>
+      <trkpt lat="53.89039" lon="-1.96559"/>
+      <trkpt lat="53.89030" lon="-1.96559"/>
+      <trkpt lat="53.89008" lon="-1.96576"/>
+      <trkpt lat="53.88989" lon="-1.96570"/>
+      <trkpt lat="53.88965" lon="-1.96554"/>
+      <trkpt lat="53.88950" lon="-1.96545"/>
+      <trkpt lat="53.88916" lon="-1.96512"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Tong|10</name>
+    <trkseg>
+      <trkpt lat="53.77928" lon="-1.66830"/>
+      <trkpt lat="53.77920" lon="-1.66845"/>
+      <trkpt lat="53.77914" lon="-1.66853"/>
+      <trkpt lat="53.77906" lon="-1.66858"/>
+      <trkpt lat="53.77881" lon="-1.66861"/>
+      <trkpt lat="53.77809" lon="-1.66823"/>
+      <trkpt lat="53.77757" lon="-1.66812"/>
+      <trkpt lat="53.77690" lon="-1.66788"/>
+      <trkpt lat="53.77628" lon="-1.66755"/>
+      <trkpt lat="53.77611" lon="-1.66754"/>
+      <trkpt lat="53.77593" lon="-1.66764"/>
+      <trkpt lat="53.77564" lon="-1.66762"/>
+      <trkpt lat="53.77550" lon="-1.66751"/>
+      <trkpt lat="53.77489" lon="-1.66691"/>
+      <trkpt lat="53.77427" lon="-1.66634"/>
+      <trkpt lat="53.77424" lon="-1.66628"/>
+      <trkpt lat="53.77417" lon="-1.66596"/>
+      <trkpt lat="53.77404" lon="-1.66560"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Tong|13</name>
+    <trkseg>
+      <trkpt lat="53.77267" lon="-1.66164"/>
+      <trkpt lat="53.77247" lon="-1.66144"/>
+      <trkpt lat="53.77241" lon="-1.66124"/>
+      <trkpt lat="53.77238" lon="-1.66092"/>
+      <trkpt lat="53.77234" lon="-1.66074"/>
+      <trkpt lat="53.77179" lon="-1.65942"/>
+      <trkpt lat="53.77158" lon="-1.65885"/>
+      <trkpt lat="53.77133" lon="-1.65814"/>
+      <trkpt lat="53.77111" lon="-1.65765"/>
+      <trkpt lat="53.77090" lon="-1.65696"/>
+      <trkpt lat="53.77047" lon="-1.65578"/>
+      <trkpt lat="53.77045" lon="-1.65564"/>
+      <trkpt lat="53.77047" lon="-1.65553"/>
+      <trkpt lat="53.77043" lon="-1.65535"/>
+      <trkpt lat="53.77006" lon="-1.65458"/>
+      <trkpt lat="53.76985" lon="-1.65434"/>
+      <trkpt lat="53.76963" lon="-1.65404"/>
+      <trkpt lat="53.76913" lon="-1.65327"/>
+      <trkpt lat="53.76875" lon="-1.65285"/>
+      <trkpt lat="53.76846" lon="-1.65243"/>
+      <trkpt lat="53.76840" lon="-1.65229"/>
+      <trkpt lat="53.76829" lon="-1.65170"/>
+      <trkpt lat="53.76819" lon="-1.65108"/>
+      <trkpt lat="53.76808" lon="-1.65078"/>
+      <trkpt lat="53.76799" lon="-1.65048"/>
+      <trkpt lat="53.76790" lon="-1.65029"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Tong|18</name>
+    <trkseg>
+      <trkpt lat="53.76195" lon="-1.69490"/>
+      <trkpt lat="53.76180" lon="-1.69499"/>
+      <trkpt lat="53.76166" lon="-1.69501"/>
+      <trkpt lat="53.76141" lon="-1.69492"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Shipley|54</name>
+    <trkseg>
+      <trkpt lat="53.83090" lon="-1.76396"/>
+      <trkpt lat="53.83088" lon="-1.76396"/>
+      <trkpt lat="53.83075" lon="-1.76408"/>
+      <trkpt lat="53.83065" lon="-1.76417"/>
+      <trkpt lat="53.83038" lon="-1.76446"/>
+      <trkpt lat="53.83031" lon="-1.76454"/>
+      <trkpt lat="53.83016" lon="-1.76474"/>
+      <trkpt lat="53.83007" lon="-1.76484"/>
+      <trkpt lat="53.83000" lon="-1.76489"/>
+      <trkpt lat="53.82993" lon="-1.76493"/>
+      <trkpt lat="53.82985" lon="-1.76499"/>
+      <trkpt lat="53.82978" lon="-1.76502"/>
+      <trkpt lat="53.82971" lon="-1.76506"/>
+      <trkpt lat="53.82962" lon="-1.76508"/>
+      <trkpt lat="53.82953" lon="-1.76509"/>
+      <trkpt lat="53.82947" lon="-1.76511"/>
+      <trkpt lat="53.82937" lon="-1.76514"/>
+      <trkpt lat="53.82928" lon="-1.76517"/>
+      <trkpt lat="53.82919" lon="-1.76520"/>
+      <trkpt lat="53.82912" lon="-1.76520"/>
+      <trkpt lat="53.82909" lon="-1.76519"/>
+      <trkpt lat="53.82905" lon="-1.76518"/>
+      <trkpt lat="53.82900" lon="-1.76519"/>
+      <trkpt lat="53.82897" lon="-1.76520"/>
+      <trkpt lat="53.82892" lon="-1.76519"/>
+      <trkpt lat="53.82888" lon="-1.76516"/>
+      <trkpt lat="53.82886" lon="-1.76512"/>
+      <trkpt lat="53.82883" lon="-1.76508"/>
+      <trkpt lat="53.82879" lon="-1.76499"/>
+      <trkpt lat="53.82876" lon="-1.76495"/>
+      <trkpt lat="53.82874" lon="-1.76492"/>
+      <trkpt lat="53.82872" lon="-1.76487"/>
+      <trkpt lat="53.82867" lon="-1.76478"/>
+      <trkpt lat="53.82863" lon="-1.76470"/>
+      <trkpt lat="53.82858" lon="-1.76462"/>
+      <trkpt lat="53.82853" lon="-1.76454"/>
+      <trkpt lat="53.82848" lon="-1.76445"/>
+      <trkpt lat="53.82842" lon="-1.76433"/>
+      <trkpt lat="53.82836" lon="-1.76422"/>
+      <trkpt lat="53.82832" lon="-1.76413"/>
+      <trkpt lat="53.82825" lon="-1.76400"/>
+      <trkpt lat="53.82820" lon="-1.76388"/>
+      <trkpt lat="53.82811" lon="-1.76368"/>
+      <trkpt lat="53.82806" lon="-1.76356"/>
+      <trkpt lat="53.82792" lon="-1.76313"/>
+      <trkpt lat="53.82783" lon="-1.76290"/>
+      <trkpt lat="53.82820" lon="-1.76260"/>
+      <trkpt lat="53.82882" lon="-1.76213"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Shipley|54</name>
+    <trkseg>
+      <trkpt lat="53.83146" lon="-1.76299"/>
+      <trkpt lat="53.83148" lon="-1.76296"/>
+      <trkpt lat="53.83152" lon="-1.76291"/>
+      <trkpt lat="53.83156" lon="-1.76289"/>
+      <trkpt lat="53.83163" lon="-1.76277"/>
+      <trkpt lat="53.83168" lon="-1.76264"/>
+      <trkpt lat="53.83174" lon="-1.76247"/>
+      <trkpt lat="53.83178" lon="-1.76234"/>
+      <trkpt lat="53.83183" lon="-1.76217"/>
+      <trkpt lat="53.83186" lon="-1.76207"/>
+      <trkpt lat="53.83191" lon="-1.76193"/>
+      <trkpt lat="53.83198" lon="-1.76173"/>
+      <trkpt lat="53.83205" lon="-1.76149"/>
+      <trkpt lat="53.83210" lon="-1.76127"/>
+      <trkpt lat="53.83212" lon="-1.76113"/>
+      <trkpt lat="53.83215" lon="-1.76091"/>
+      <trkpt lat="53.83217" lon="-1.76082"/>
+      <trkpt lat="53.83219" lon="-1.76051"/>
+      <trkpt lat="53.83226" lon="-1.76022"/>
+      <trkpt lat="53.83232" lon="-1.75994"/>
+      <trkpt lat="53.83231" lon="-1.75969"/>
+      <trkpt lat="53.83235" lon="-1.75940"/>
+      <trkpt lat="53.83238" lon="-1.75904"/>
+      <trkpt lat="53.83243" lon="-1.75875"/>
+      <trkpt lat="53.83248" lon="-1.75862"/>
+      <trkpt lat="53.83249" lon="-1.75857"/>
+      <trkpt lat="53.83259" lon="-1.75841"/>
+      <trkpt lat="53.83266" lon="-1.75829"/>
+      <trkpt lat="53.83275" lon="-1.75817"/>
+      <trkpt lat="53.83283" lon="-1.75806"/>
+      <trkpt lat="53.83294" lon="-1.75788"/>
+      <trkpt lat="53.83311" lon="-1.75759"/>
+      <trkpt lat="53.83323" lon="-1.75741"/>
+      <trkpt lat="53.83351" lon="-1.75693"/>
+      <trkpt lat="53.83358" lon="-1.75679"/>
+      <trkpt lat="53.83369" lon="-1.75663"/>
+      <trkpt lat="53.83374" lon="-1.75654"/>
+      <trkpt lat="53.83379" lon="-1.75645"/>
+      <trkpt lat="53.83382" lon="-1.75640"/>
+      <trkpt lat="53.83385" lon="-1.75637"/>
+      <trkpt lat="53.83392" lon="-1.75635"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Shipley|9</name>
+    <trkseg>
+      <trkpt lat="53.83146" lon="-1.76299"/>
+      <trkpt lat="53.83141" lon="-1.76312"/>
+      <trkpt lat="53.83133" lon="-1.76326"/>
+      <trkpt lat="53.83120" lon="-1.76352"/>
+      <trkpt lat="53.83113" lon="-1.76363"/>
+      <trkpt lat="53.83107" lon="-1.76370"/>
+      <trkpt lat="53.83094" lon="-1.76390"/>
+      <trkpt lat="53.83090" lon="-1.76396"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|10</name>
+    <trkseg>
+      <trkpt lat="53.93876" lon="-1.93175"/>
+      <trkpt lat="53.93918" lon="-1.93098"/>
+      <trkpt lat="53.93929" lon="-1.93052"/>
+      <trkpt lat="53.93947" lon="-1.92995"/>
+      <trkpt lat="53.93962" lon="-1.92932"/>
+      <trkpt lat="53.93976" lon="-1.92894"/>
+      <trkpt lat="53.93991" lon="-1.92835"/>
+      <trkpt lat="53.94001" lon="-1.92807"/>
+      <trkpt lat="53.94008" lon="-1.92791"/>
+      <trkpt lat="53.94045" lon="-1.92729"/>
+      <trkpt lat="53.94101" lon="-1.92597"/>
+      <trkpt lat="53.94118" lon="-1.92565"/>
+      <trkpt lat="53.94142" lon="-1.92533"/>
+      <trkpt lat="53.94163" lon="-1.92509"/>
+      <trkpt lat="53.94182" lon="-1.92482"/>
+      <trkpt lat="53.94227" lon="-1.92425"/>
+      <trkpt lat="53.94248" lon="-1.92394"/>
+      <trkpt lat="53.94268" lon="-1.92371"/>
+      <trkpt lat="53.94258" lon="-1.92305"/>
+      <trkpt lat="53.94250" lon="-1.92274"/>
+      <trkpt lat="53.94242" lon="-1.92222"/>
+      <trkpt lat="53.94235" lon="-1.92165"/>
+      <trkpt lat="53.94234" lon="-1.92117"/>
+      <trkpt lat="53.94234" lon="-1.92066"/>
+      <trkpt lat="53.94237" lon="-1.92040"/>
+      <trkpt lat="53.94240" lon="-1.92003"/>
+      <trkpt lat="53.94244" lon="-1.91976"/>
+      <trkpt lat="53.94250" lon="-1.91922"/>
+      <trkpt lat="53.94259" lon="-1.91873"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Silsden|17</name>
+    <trkseg>
+      <trkpt lat="53.92754" lon="-1.90960"/>
+      <trkpt lat="53.92778" lon="-1.91083"/>
+      <trkpt lat="53.92794" lon="-1.91172"/>
+      <trkpt lat="53.92812" lon="-1.91251"/>
+      <trkpt lat="53.92816" lon="-1.91308"/>
+      <trkpt lat="53.92824" lon="-1.91347"/>
+      <trkpt lat="53.92832" lon="-1.91371"/>
+      <trkpt lat="53.92865" lon="-1.91381"/>
+      <trkpt lat="53.92913" lon="-1.91384"/>
+      <trkpt lat="53.92934" lon="-1.91385"/>
+      <trkpt lat="53.92968" lon="-1.91384"/>
+      <trkpt lat="53.93024" lon="-1.91377"/>
+      <trkpt lat="53.93059" lon="-1.91376"/>
+      <trkpt lat="53.93074" lon="-1.91378"/>
+      <trkpt lat="53.93088" lon="-1.91387"/>
+      <trkpt lat="53.93105" lon="-1.91404"/>
+      <trkpt lat="53.93135" lon="-1.91463"/>
+      <trkpt lat="53.93143" lon="-1.91475"/>
+      <trkpt lat="53.93158" lon="-1.91495"/>
+      <trkpt lat="53.93176" lon="-1.91510"/>
+      <trkpt lat="53.93184" lon="-1.91520"/>
+      <trkpt lat="53.93201" lon="-1.91555"/>
+      <trkpt lat="53.93215" lon="-1.91573"/>
+      <trkpt lat="53.93227" lon="-1.91585"/>
+      <trkpt lat="53.93237" lon="-1.91591"/>
+      <trkpt lat="53.93250" lon="-1.91591"/>
+      <trkpt lat="53.93269" lon="-1.91599"/>
+      <trkpt lat="53.93280" lon="-1.91608"/>
+      <trkpt lat="53.93290" lon="-1.91620"/>
+      <trkpt lat="53.93325" lon="-1.91676"/>
+      <trkpt lat="53.93352" lon="-1.91728"/>
+      <trkpt lat="53.93401" lon="-1.91833"/>
+      <trkpt lat="53.93441" lon="-1.91906"/>
+      <trkpt lat="53.93506" lon="-1.92032"/>
+      <trkpt lat="53.93520" lon="-1.92075"/>
+      <trkpt lat="53.93528" lon="-1.92108"/>
+      <trkpt lat="53.93533" lon="-1.92166"/>
+      <trkpt lat="53.93547" lon="-1.92279"/>
+      <trkpt lat="53.93553" lon="-1.92302"/>
+      <trkpt lat="53.93559" lon="-1.92329"/>
+      <trkpt lat="53.93561" lon="-1.92335"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Tong|8</name>
+    <trkseg>
+      <trkpt lat="53.78638" lon="-1.68230"/>
+      <trkpt lat="53.78638" lon="-1.68251"/>
+      <trkpt lat="53.78635" lon="-1.68258"/>
+      <trkpt lat="53.78615" lon="-1.68259"/>
+      <trkpt lat="53.78568" lon="-1.68229"/>
+      <trkpt lat="53.78489" lon="-1.68188"/>
+      <trkpt lat="53.78480" lon="-1.68219"/>
+      <trkpt lat="53.78475" lon="-1.68246"/>
+      <trkpt lat="53.78470" lon="-1.68260"/>
+      <trkpt lat="53.78465" lon="-1.68268"/>
+      <trkpt lat="53.78450" lon="-1.68280"/>
+      <trkpt lat="53.78431" lon="-1.68302"/>
+      <trkpt lat="53.78425" lon="-1.68324"/>
+      <trkpt lat="53.78418" lon="-1.68378"/>
+      <trkpt lat="53.78414" lon="-1.68395"/>
+      <trkpt lat="53.78391" lon="-1.68447"/>
+      <trkpt lat="53.78375" lon="-1.68497"/>
+      <trkpt lat="53.78366" lon="-1.68549"/>
+      <trkpt lat="53.78351" lon="-1.68678"/>
+      <trkpt lat="53.78348" lon="-1.68794"/>
+      <trkpt lat="53.78350" lon="-1.68940"/>
+      <trkpt lat="53.78352" lon="-1.69016"/>
+      <trkpt lat="53.78355" lon="-1.69102"/>
+      <trkpt lat="53.78373" lon="-1.69191"/>
+      <trkpt lat="53.78400" lon="-1.69346"/>
+      <trkpt lat="53.78407" lon="-1.69402"/>
+      <trkpt lat="53.78410" lon="-1.69437"/>
+      <trkpt lat="53.78411" lon="-1.69445"/>
+      <trkpt lat="53.78408" lon="-1.69481"/>
+      <trkpt lat="53.78405" lon="-1.69511"/>
+      <trkpt lat="53.78401" lon="-1.69533"/>
+      <trkpt lat="53.78398" lon="-1.69552"/>
+      <trkpt lat="53.78395" lon="-1.69562"/>
+      <trkpt lat="53.78394" lon="-1.69567"/>
+      <trkpt lat="53.78389" lon="-1.69593"/>
+      <trkpt lat="53.78383" lon="-1.69614"/>
+      <trkpt lat="53.78377" lon="-1.69624"/>
+      <trkpt lat="53.78364" lon="-1.69635"/>
+      <trkpt lat="53.78329" lon="-1.69689"/>
+      <trkpt lat="53.78316" lon="-1.69703"/>
+      <trkpt lat="53.78288" lon="-1.69730"/>
+      <trkpt lat="53.78277" lon="-1.69746"/>
+      <trkpt lat="53.78255" lon="-1.69782"/>
+      <trkpt lat="53.78249" lon="-1.69788"/>
+      <trkpt lat="53.78232" lon="-1.69822"/>
+      <trkpt lat="53.78226" lon="-1.69855"/>
+      <trkpt lat="53.78217" lon="-1.69950"/>
+      <trkpt lat="53.78213" lon="-1.70011"/>
+      <trkpt lat="53.78209" lon="-1.70094"/>
+      <trkpt lat="53.78210" lon="-1.70207"/>
+      <trkpt lat="53.78212" lon="-1.70236"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Tong|9</name>
+    <trkseg>
+      <trkpt lat="53.78206" lon="-1.67778"/>
+      <trkpt lat="53.78140" lon="-1.67821"/>
+      <trkpt lat="53.78127" lon="-1.67818"/>
+      <trkpt lat="53.78093" lon="-1.67823"/>
+      <trkpt lat="53.78069" lon="-1.67841"/>
+      <trkpt lat="53.78023" lon="-1.67869"/>
+      <trkpt lat="53.77999" lon="-1.67878"/>
+      <trkpt lat="53.77979" lon="-1.67880"/>
+      <trkpt lat="53.77944" lon="-1.67872"/>
+      <trkpt lat="53.77706" lon="-1.68179"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Tong|9</name>
+    <trkseg>
+      <trkpt lat="53.78206" lon="-1.67778"/>
+      <trkpt lat="53.78140" lon="-1.67821"/>
+      <trkpt lat="53.78127" lon="-1.67818"/>
+      <trkpt lat="53.78093" lon="-1.67823"/>
+      <trkpt lat="53.78069" lon="-1.67841"/>
+      <trkpt lat="53.78023" lon="-1.67869"/>
+      <trkpt lat="53.77999" lon="-1.67878"/>
+      <trkpt lat="53.77979" lon="-1.67880"/>
+      <trkpt lat="53.77944" lon="-1.67872"/>
+      <trkpt lat="53.77706" lon="-1.68179"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Southern|640</name>
+    <trkseg>
+      <trkpt lat="53.75264" lon="-1.74783"/>
+      <trkpt lat="53.75257" lon="-1.74793"/>
+      <trkpt lat="53.75231" lon="-1.74822"/>
+      <trkpt lat="53.75209" lon="-1.74848"/>
+      <trkpt lat="53.75196" lon="-1.74865"/>
+      <trkpt lat="53.75186" lon="-1.74878"/>
+      <trkpt lat="53.75180" lon="-1.74887"/>
+      <trkpt lat="53.75168" lon="-1.74904"/>
+      <trkpt lat="53.75149" lon="-1.74933"/>
+      <trkpt lat="53.75139" lon="-1.74949"/>
+      <trkpt lat="53.75118" lon="-1.74986"/>
+      <trkpt lat="53.75110" lon="-1.75000"/>
+      <trkpt lat="53.75099" lon="-1.75021"/>
+      <trkpt lat="53.75088" lon="-1.75044"/>
+      <trkpt lat="53.75084" lon="-1.75051"/>
+      <trkpt lat="53.75064" lon="-1.75094"/>
+      <trkpt lat="53.75050" lon="-1.75124"/>
+      <trkpt lat="53.75044" lon="-1.75139"/>
+      <trkpt lat="53.75033" lon="-1.75152"/>
+      <trkpt lat="53.75027" lon="-1.75158"/>
+      <trkpt lat="53.75021" lon="-1.75159"/>
+      <trkpt lat="53.75014" lon="-1.75159"/>
+      <trkpt lat="53.74987" lon="-1.75177"/>
+      <trkpt lat="53.74963" lon="-1.75193"/>
+      <trkpt lat="53.74951" lon="-1.75207"/>
+      <trkpt lat="53.74929" lon="-1.75211"/>
+      <trkpt lat="53.74918" lon="-1.75211"/>
+      <trkpt lat="53.74906" lon="-1.75211"/>
+      <trkpt lat="53.74894" lon="-1.75208"/>
+      <trkpt lat="53.74877" lon="-1.75203"/>
+      <trkpt lat="53.74863" lon="-1.75199"/>
+      <trkpt lat="53.74852" lon="-1.75197"/>
+      <trkpt lat="53.74837" lon="-1.75190"/>
+      <trkpt lat="53.74829" lon="-1.75186"/>
+      <trkpt lat="53.74805" lon="-1.75171"/>
+      <trkpt lat="53.74777" lon="-1.75147"/>
+      <trkpt lat="53.74760" lon="-1.75129"/>
+      <trkpt lat="53.74738" lon="-1.75093"/>
+      <trkpt lat="53.74721" lon="-1.75061"/>
+      <trkpt lat="53.74708" lon="-1.75040"/>
+      <trkpt lat="53.74700" lon="-1.75021"/>
+      <trkpt lat="53.74691" lon="-1.74997"/>
+      <trkpt lat="53.74686" lon="-1.74976"/>
+      <trkpt lat="53.74680" lon="-1.74957"/>
+      <trkpt lat="53.74673" lon="-1.74932"/>
+      <trkpt lat="53.74669" lon="-1.74917"/>
+      <trkpt lat="53.74663" lon="-1.74890"/>
+      <trkpt lat="53.74659" lon="-1.74869"/>
+      <trkpt lat="53.74655" lon="-1.74850"/>
+      <trkpt lat="53.74651" lon="-1.74832"/>
+      <trkpt lat="53.74646" lon="-1.74808"/>
+      <trkpt lat="53.74640" lon="-1.74779"/>
+      <trkpt lat="53.74638" lon="-1.74763"/>
+      <trkpt lat="53.74631" lon="-1.74727"/>
+      <trkpt lat="53.74628" lon="-1.74707"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Southern|65#1</name>
+    <trkseg>
+      <trkpt lat="53.75101" lon="-1.74564"/>
+      <trkpt lat="53.75094" lon="-1.74571"/>
+      <trkpt lat="53.75091" lon="-1.74570"/>
+      <trkpt lat="53.75074" lon="-1.74572"/>
+      <trkpt lat="53.75046" lon="-1.74580"/>
+      <trkpt lat="53.75022" lon="-1.74587"/>
+      <trkpt lat="53.75021" lon="-1.74587"/>
+      <trkpt lat="53.75018" lon="-1.74588"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Southern|65#2</name>
+    <trkseg>
+      <trkpt lat="53.75126" lon="-1.74573"/>
+      <trkpt lat="53.75122" lon="-1.74569"/>
+      <trkpt lat="53.75102" lon="-1.74564"/>
+      <trkpt lat="53.75101" lon="-1.74564"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Southern|66</name>
+    <trkseg>
+      <trkpt lat="53.74965" lon="-1.74363"/>
+      <trkpt lat="53.74972" lon="-1.74375"/>
+      <trkpt lat="53.74977" lon="-1.74385"/>
+      <trkpt lat="53.74980" lon="-1.74391"/>
+      <trkpt lat="53.75005" lon="-1.74439"/>
+      <trkpt lat="53.75012" lon="-1.74450"/>
+      <trkpt lat="53.75044" lon="-1.74504"/>
+      <trkpt lat="53.75059" lon="-1.74528"/>
+      <trkpt lat="53.75097" lon="-1.74562"/>
+      <trkpt lat="53.75101" lon="-1.74564"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Southern|170</name>
+    <trkseg>
+      <trkpt lat="53.75426" lon="-1.74329"/>
+      <trkpt lat="53.75420" lon="-1.74341"/>
+      <trkpt lat="53.75301" lon="-1.74417"/>
+      <trkpt lat="53.75273" lon="-1.74435"/>
+      <trkpt lat="53.75241" lon="-1.74468"/>
+      <trkpt lat="53.75208" lon="-1.74491"/>
+      <trkpt lat="53.75203" lon="-1.74499"/>
+      <trkpt lat="53.75196" lon="-1.74505"/>
+      <trkpt lat="53.75187" lon="-1.74511"/>
+      <trkpt lat="53.75159" lon="-1.74528"/>
+      <trkpt lat="53.75147" lon="-1.74536"/>
+      <trkpt lat="53.75138" lon="-1.74543"/>
+      <trkpt lat="53.75132" lon="-1.74555"/>
+      <trkpt lat="53.75126" lon="-1.74573"/>
+      <trkpt lat="53.75127" lon="-1.74613"/>
+      <trkpt lat="53.75121" lon="-1.74619"/>
+      <trkpt lat="53.75117" lon="-1.74624"/>
+      <trkpt lat="53.75107" lon="-1.74685"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Southern|346</name>
+    <trkseg>
+      <trkpt lat="53.77845" lon="-1.75595"/>
+      <trkpt lat="53.77853" lon="-1.75500"/>
+      <trkpt lat="53.77861" lon="-1.75489"/>
+      <trkpt lat="53.77862" lon="-1.75473"/>
+      <trkpt lat="53.77865" lon="-1.75469"/>
+      <trkpt lat="53.77868" lon="-1.75436"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Bradford Western|479</name>
+    <trkseg>
+      <trkpt lat="53.78138" lon="-1.84275"/>
+      <trkpt lat="53.78140" lon="-1.84276"/>
+      <trkpt lat="53.78141" lon="-1.84275"/>
+      <trkpt lat="53.78143" lon="-1.84273"/>
+      <trkpt lat="53.78144" lon="-1.84272"/>
+      <trkpt lat="53.78145" lon="-1.84271"/>
+      <trkpt lat="53.78147" lon="-1.84269"/>
+      <trkpt lat="53.78148" lon="-1.84269"/>
+      <trkpt lat="53.78149" lon="-1.84269"/>
+      <trkpt lat="53.78150" lon="-1.84270"/>
+      <trkpt lat="53.78151" lon="-1.84271"/>
+      <trkpt lat="53.78153" lon="-1.84273"/>
+      <trkpt lat="53.78154" lon="-1.84275"/>
+      <trkpt lat="53.78156" lon="-1.84278"/>
+      <trkpt lat="53.78157" lon="-1.84280"/>
+      <trkpt lat="53.78160" lon="-1.84284"/>
+      <trkpt lat="53.78161" lon="-1.84287"/>
+      <trkpt lat="53.78163" lon="-1.84290"/>
+      <trkpt lat="53.78165" lon="-1.84293"/>
+      <trkpt lat="53.78167" lon="-1.84297"/>
+      <trkpt lat="53.78171" lon="-1.84291"/>
+      <trkpt lat="53.78174" lon="-1.84294"/>
+      <trkpt lat="53.78185" lon="-1.84311"/>
+      <trkpt lat="53.78192" lon="-1.84323"/>
+      <trkpt lat="53.78200" lon="-1.84333"/>
+      <trkpt lat="53.78207" lon="-1.84344"/>
+      <trkpt lat="53.78213" lon="-1.84354"/>
+      <trkpt lat="53.78218" lon="-1.84361"/>
+      <trkpt lat="53.78224" lon="-1.84370"/>
+      <trkpt lat="53.78230" lon="-1.84381"/>
+      <trkpt lat="53.78236" lon="-1.84390"/>
+      <trkpt lat="53.78240" lon="-1.84398"/>
+      <trkpt lat="53.78246" lon="-1.84409"/>
+      <trkpt lat="53.78253" lon="-1.84422"/>
+      <trkpt lat="53.78257" lon="-1.84432"/>
+      <trkpt lat="53.78263" lon="-1.84446"/>
+      <trkpt lat="53.78269" lon="-1.84460"/>
+      <trkpt lat="53.78276" lon="-1.84479"/>
+      <trkpt lat="53.78282" lon="-1.84496"/>
+      <trkpt lat="53.78287" lon="-1.84508"/>
+      <trkpt lat="53.78290" lon="-1.84520"/>
+      <trkpt lat="53.78295" lon="-1.84537"/>
+      <trkpt lat="53.78301" lon="-1.84554"/>
+      <trkpt lat="53.78302" lon="-1.84561"/>
+      <trkpt lat="53.78304" lon="-1.84570"/>
+      <trkpt lat="53.78308" lon="-1.84583"/>
+      <trkpt lat="53.78308" lon="-1.84584"/>
+      <trkpt lat="53.78309" lon="-1.84595"/>
+      <trkpt lat="53.78313" lon="-1.84611"/>
+      <trkpt lat="53.78314" lon="-1.84621"/>
+      <trkpt lat="53.78319" lon="-1.84644"/>
+      <trkpt lat="53.78324" lon="-1.84673"/>
+      <trkpt lat="53.78331" lon="-1.84710"/>
+      <trkpt lat="53.78335" lon="-1.84733"/>
+      <trkpt lat="53.78338" lon="-1.84755"/>
+      <trkpt lat="53.78342" lon="-1.84775"/>
+      <trkpt lat="53.78346" lon="-1.84792"/>
+      <trkpt lat="53.78350" lon="-1.84811"/>
+      <trkpt lat="53.78354" lon="-1.84829"/>
+      <trkpt lat="53.78360" lon="-1.84848"/>
+      <trkpt lat="53.78369" lon="-1.84872"/>
+      <trkpt lat="53.78378" lon="-1.84895"/>
+      <trkpt lat="53.78392" lon="-1.84929"/>
+      <trkpt lat="53.78403" lon="-1.84958"/>
+      <trkpt lat="53.78430" lon="-1.85006"/>
+      <trkpt lat="53.78451" lon="-1.85037"/>
+      <trkpt lat="53.78473" lon="-1.85069"/>
+      <trkpt lat="53.78500" lon="-1.85112"/>
+      <trkpt lat="53.78519" lon="-1.85140"/>
+      <trkpt lat="53.78527" lon="-1.85153"/>
+      <trkpt lat="53.78541" lon="-1.85174"/>
+      <trkpt lat="53.78561" lon="-1.85198"/>
+      <trkpt lat="53.78559" lon="-1.85204"/>
+      <trkpt lat="53.78560" lon="-1.85207"/>
+    </trkseg>
+  </trk>
+  <bounds minlat="53.74628" minlon="-2.01286" maxlat="53.95188" maxlon="-1.65029"/>
+</gpx>

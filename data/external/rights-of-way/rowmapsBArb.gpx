@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0" creator="rowmaps - http://www.rowmaps.com" xmlns="http://www.topografix.com/GPX/1/0">
+  <name>This GPX file has data about the public rights of way in Bradford. It only has those public rights of way that are Restricted Byways.</name>
+  <desc>The data in this GPX file has been obtained under licence from the council of Bradford. The Council's Definitive Map is the authoritative source of their rights of way. The details of the public rights of way network contained in the Council's data are for information only, and are an interpretation of the Definitive Map, not the Definitive Map itself, and should not be relied on for determining the position or alignment of any public right of way. For legal purposes, the Council's data does not replace their Definitive Map. And changes may have been made to the Definitive Map that are not included in their data. The authority's data contains Ordnance Survey data © Crown copyright and database right 2025. Attempting to view this data with more detail than 1:10000 may produce an inaccurate rendering of the route of a public right of way. This file is released with the Open Government Licence. The preceding attribution statements must be contained in any sub-licences of the Information that you grant, together with a requirement that any further sub-licences do the same. The date of this data is 20th July 2025.</desc>
+  <time>2026-12-07T13:57:59+00:00</time>
+  <extensions>
+    <color>#cc00ff00</color>
+  </extensions>
+  <trk>
+    <name>BA|Keighley|202</name>
+    <trkseg>
+      <trkpt lat="53.80340" lon="-1.94607"/>
+      <trkpt lat="53.80342" lon="-1.94596"/>
+      <trkpt lat="53.80343" lon="-1.94583"/>
+      <trkpt lat="53.80342" lon="-1.94560"/>
+      <trkpt lat="53.80341" lon="-1.94529"/>
+      <trkpt lat="53.80337" lon="-1.94515"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|277#1</name>
+    <trkseg>
+      <trkpt lat="53.79631" lon="-1.95009"/>
+      <trkpt lat="53.79649" lon="-1.94977"/>
+      <trkpt lat="53.79664" lon="-1.94949"/>
+      <trkpt lat="53.79678" lon="-1.94923"/>
+      <trkpt lat="53.79693" lon="-1.94897"/>
+      <trkpt lat="53.79712" lon="-1.94864"/>
+      <trkpt lat="53.79727" lon="-1.94837"/>
+      <trkpt lat="53.79748" lon="-1.94804"/>
+      <trkpt lat="53.79767" lon="-1.94775"/>
+      <trkpt lat="53.79776" lon="-1.94769"/>
+      <trkpt lat="53.79782" lon="-1.94766"/>
+      <trkpt lat="53.79802" lon="-1.94751"/>
+      <trkpt lat="53.79819" lon="-1.94738"/>
+      <trkpt lat="53.79831" lon="-1.94730"/>
+      <trkpt lat="53.79842" lon="-1.94724"/>
+      <trkpt lat="53.79859" lon="-1.94718"/>
+      <trkpt lat="53.79866" lon="-1.94715"/>
+      <trkpt lat="53.79874" lon="-1.94705"/>
+      <trkpt lat="53.79889" lon="-1.94690"/>
+      <trkpt lat="53.79914" lon="-1.94667"/>
+      <trkpt lat="53.79937" lon="-1.94643"/>
+      <trkpt lat="53.79952" lon="-1.94630"/>
+      <trkpt lat="53.79960" lon="-1.94626"/>
+      <trkpt lat="53.79972" lon="-1.94619"/>
+      <trkpt lat="53.79993" lon="-1.94608"/>
+      <trkpt lat="53.80013" lon="-1.94594"/>
+      <trkpt lat="53.80029" lon="-1.94584"/>
+      <trkpt lat="53.80045" lon="-1.94572"/>
+      <trkpt lat="53.80051" lon="-1.94569"/>
+      <trkpt lat="53.80060" lon="-1.94560"/>
+      <trkpt lat="53.80077" lon="-1.94546"/>
+      <trkpt lat="53.80107" lon="-1.94523"/>
+      <trkpt lat="53.80116" lon="-1.94518"/>
+      <trkpt lat="53.80122" lon="-1.94522"/>
+      <trkpt lat="53.80133" lon="-1.94533"/>
+      <trkpt lat="53.80139" lon="-1.94538"/>
+      <trkpt lat="53.80148" lon="-1.94539"/>
+      <trkpt lat="53.80156" lon="-1.94540"/>
+      <trkpt lat="53.80162" lon="-1.94539"/>
+      <trkpt lat="53.80165" lon="-1.94539"/>
+      <trkpt lat="53.80168" lon="-1.94538"/>
+      <trkpt lat="53.80203" lon="-1.94529"/>
+      <trkpt lat="53.80238" lon="-1.94520"/>
+      <trkpt lat="53.80270" lon="-1.94511"/>
+      <trkpt lat="53.80291" lon="-1.94507"/>
+      <trkpt lat="53.80302" lon="-1.94503"/>
+      <trkpt lat="53.80314" lon="-1.94499"/>
+      <trkpt lat="53.80321" lon="-1.94499"/>
+      <trkpt lat="53.80327" lon="-1.94505"/>
+      <trkpt lat="53.80333" lon="-1.94509"/>
+      <trkpt lat="53.80337" lon="-1.94515"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|277#2</name>
+    <trkseg>
+      <trkpt lat="53.80328" lon="-1.94609"/>
+      <trkpt lat="53.80331" lon="-1.94609"/>
+      <trkpt lat="53.80335" lon="-1.94607"/>
+      <trkpt lat="53.80340" lon="-1.94607"/>
+      <trkpt lat="53.80360" lon="-1.94608"/>
+      <trkpt lat="53.80375" lon="-1.94610"/>
+      <trkpt lat="53.80389" lon="-1.94614"/>
+      <trkpt lat="53.80400" lon="-1.94619"/>
+      <trkpt lat="53.80411" lon="-1.94625"/>
+      <trkpt lat="53.80425" lon="-1.94631"/>
+      <trkpt lat="53.80436" lon="-1.94634"/>
+      <trkpt lat="53.80445" lon="-1.94633"/>
+      <trkpt lat="53.80450" lon="-1.94629"/>
+      <trkpt lat="53.80458" lon="-1.94619"/>
+      <trkpt lat="53.80463" lon="-1.94613"/>
+      <trkpt lat="53.80469" lon="-1.94611"/>
+      <trkpt lat="53.80482" lon="-1.94610"/>
+      <trkpt lat="53.80500" lon="-1.94607"/>
+      <trkpt lat="53.80514" lon="-1.94599"/>
+      <trkpt lat="53.80525" lon="-1.94595"/>
+      <trkpt lat="53.80533" lon="-1.94596"/>
+      <trkpt lat="53.80536" lon="-1.94597"/>
+      <trkpt lat="53.80542" lon="-1.94598"/>
+      <trkpt lat="53.80547" lon="-1.94602"/>
+      <trkpt lat="53.80554" lon="-1.94615"/>
+      <trkpt lat="53.80563" lon="-1.94653"/>
+      <trkpt lat="53.80567" lon="-1.94667"/>
+      <trkpt lat="53.80574" lon="-1.94668"/>
+      <trkpt lat="53.80577" lon="-1.94673"/>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>BA|Keighley|277</name>
+    <trkseg>
+      <trkpt lat="53.80282" lon="-1.94509"/>
+      <trkpt lat="53.80284" lon="-1.94519"/>
+      <trkpt lat="53.80287" lon="-1.94534"/>
+      <trkpt lat="53.80288" lon="-1.94543"/>
+      <trkpt lat="53.80294" lon="-1.94553"/>
+      <trkpt lat="53.80300" lon="-1.94563"/>
+      <trkpt lat="53.80305" lon="-1.94574"/>
+      <trkpt lat="53.80310" lon="-1.94588"/>
+      <trkpt lat="53.80314" lon="-1.94600"/>
+      <trkpt lat="53.80317" lon="-1.94615"/>
+      <trkpt lat="53.80325" lon="-1.94614"/>
+      <trkpt lat="53.80328" lon="-1.94609"/>
+    </trkseg>
+  </trk>
+  <bounds minlat="53.79631" minlon="-1.95009" maxlat="53.80577" maxlon="-1.94499"/>
+</gpx>

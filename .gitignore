@@ -1,5 +1,8 @@
 # Data
-data/
+data/*
+!data/external/
+data/external/*
+!data/external/rights-of-way/
 *.csv
 *.jpg
 *.pq
