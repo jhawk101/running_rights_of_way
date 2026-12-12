@@ -2,6 +2,7 @@ from datetime import datetime, time, timedelta, timezone
 from functools import cached_property
 
 import httpx
+from loguru import logger
 from pydantic import BaseModel, ConfigDict, Field, TypeAdapter
 from pydantic.alias_generators import to_camel
 
@@ -40,12 +41,12 @@ class Exercise(PolarModel):
     identifier: Reference
     sport: Reference
     start_time: datetime
-    timezone_offset_minutes: int
+    timezone_offset_minutes: int | None = None
     latitude: float | None = None
     routes: Routes | None = None
 
-    def local_start(self) -> datetime:
-        return self.start_time.replace(tzinfo=timezone(timedelta(minutes=self.timezone_offset_minutes)))
+    def local_start(self, offset_minutes: int) -> datetime:
+        return self.start_time.replace(tzinfo=timezone(timedelta(minutes=offset_minutes)))
 
     def track(self) -> list[TrackPoint]:
         if self.routes is None or self.routes.route is None:
@@ -55,7 +56,13 @@ class Exercise(PolarModel):
 
 class TrainingSession(PolarModel):
     name: str = ""
+    timezone_offset_minutes: int | None = None
     exercises: list[Exercise] = Field(default_factory=list)
+
+    def offset_minutes(self, exercise: Exercise) -> int | None:
+        if exercise.timezone_offset_minutes is not None:
+            return exercise.timezone_offset_minutes
+        return self.timezone_offset_minutes
 
 
 class TrainingSessionList(PolarModel):
@@ -116,7 +123,7 @@ class PolarApiClient:
         while start < end:
             window_end = min(start + MAX_LIST_WINDOW, end)
             sessions = self._sessions({"from": _local(start), "to": _local(window_end)})
-            summaries.extend(self._summary(s, e) for s in sessions for e in s.exercises)
+            summaries.extend(self._summaries(sessions))
             start = window_end
         return summaries
 
@@ -133,9 +140,20 @@ class PolarApiClient:
             self.client.get("/training-sessions/list", params)
         ).training_sessions
 
-    def _summary(self, session: TrainingSession, exercise: Exercise) -> ActivitySummary:
+    def _summaries(self, sessions: list[TrainingSession]) -> list[ActivitySummary]:
+        summaries: list[ActivitySummary] = []
+        for session in sessions:
+            for exercise in session.exercises:
+                offset_minutes = session.offset_minutes(exercise)
+                if offset_minutes is None:
+                    logger.warning(f"Skipping Polar exercise {exercise.identifier.id}: no timezone offset")
+                    continue
+                summaries.append(self._summary(session, exercise, offset_minutes))
+        return summaries
+
+    def _summary(self, session: TrainingSession, exercise: Exercise, offset_minutes: int) -> ActivitySummary:
         sport_name = self.sports.sport_name(exercise.sport.id)
-        start = exercise.local_start()
+        start = exercise.local_start(offset_minutes)
         return ActivitySummary(
             id=exercise.identifier.id,
             name=session.name or f"{sport_name} {start:%Y-%m-%d}",

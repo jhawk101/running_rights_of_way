@@ -25,13 +25,20 @@ class StaticSportCatalogue:
         return {"1": "RUNNING", "2": "CYCLING"}[sport_id]
 
 
-def exercise(exercise_id: str, sport_id: str = "1", with_gps: bool = True, routes: dict | None = None) -> dict:
+def exercise(
+    exercise_id: str,
+    sport_id: str = "1",
+    with_gps: bool = True,
+    routes: dict | None = None,
+    offset_minutes: int | None = 60,
+) -> dict:
     body = {
         "identifier": {"id": exercise_id},
         "sport": {"id": sport_id},
         "startTime": "2026-06-01T07:30:00.000",
-        "timezoneOffsetMinutes": 60,
     }
+    if offset_minutes is not None:
+        body["timezoneOffsetMinutes"] = offset_minutes
     if with_gps:
         body |= {"latitude": 53.8, "longitude": -1.9}
     if routes:
@@ -70,6 +77,30 @@ def test_list_keeps_a_named_session_name():
     [run] = api_client(handler).list_activity_summaries(datetime.now(UTC) - timedelta(days=1))
 
     assert run.name == "Parkrun"
+
+
+def test_list_uses_the_session_offset_when_the_exercise_has_none():
+    """An exercise without its own offset takes the session's, so its local start is still correct."""
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        session = {"name": "", "timezoneOffsetMinutes": 120, "exercises": [exercise("a", offset_minutes=None)]}
+        return httpx.Response(200, json={"trainingSessions": [session]})
+
+    [run] = api_client(handler).list_activity_summaries(datetime.now(UTC) - timedelta(days=1))
+
+    assert run.start_date == datetime(2026, 6, 1, 7, 30, tzinfo=timezone(timedelta(minutes=120)))
+
+
+def test_list_skips_exercises_with_no_offset_anywhere():
+    """An exercise whose local time cannot be placed is dropped rather than failing the whole sync."""
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        session = {"name": "", "exercises": [exercise("a", offset_minutes=None), exercise("b")]}
+        return httpx.Response(200, json={"trainingSessions": [session]})
+
+    summaries = api_client(handler).list_activity_summaries(datetime.now(UTC) - timedelta(days=1))
+
+    assert [s.id for s in summaries] == ["b"]
 
 
 def test_list_walks_90_day_windows_in_local_timestamps():

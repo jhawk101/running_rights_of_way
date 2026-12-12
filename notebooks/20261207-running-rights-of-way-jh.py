@@ -59,7 +59,7 @@ def _(AppSettings, build_app):
 def _(mo):
     centre_lat = mo.ui.number(start=49.0, stop=61.0, step=0.0001, value=53.8347, label="Centre latitude")
     centre_lon = mo.ui.number(start=-8.0, stop=2.0, step=0.0001, value=-1.8093, label="Centre longitude")
-    radius_km = mo.ui.slider(start=0.5, stop=25.0, step=0.5, value=1.0, label="Radius (km)", show_value=True)
+    radius_km = mo.ui.slider(start=0.5, stop=25.0, step=0.5, value=1.5, label="Radius (km)", show_value=True)
     mo.vstack([centre_lat, centre_lon, radius_km])
     return centre_lat, centre_lon, radius_km
 
@@ -118,9 +118,18 @@ def _(CoverageStatus, coverage, folium, math, search_area):
                 f"({path.right_of_way.legal_status.value.lower()})<br>"
                 f"{path.covered_fraction:.0%} covered by {len(path.activity_ids)} activities"
             )
+            path_end = path.right_of_way.lines[0][0]
+            popup_html = (
+                f"{tooltip}<br><a href='https://www.google.com/maps/search/?api=1&query={path_end.lat},{path_end.lon}' "
+                f"target='_blank' rel='noopener'>Open path end in Google Maps</a>"
+            )
             for line in path.right_of_way.lines:
                 folium.PolyLine(
-                    [[point.lat, point.lon] for point in line], color=colour, weight=3, tooltip=tooltip
+                    [[point.lat, point.lon] for point in line],
+                    color=colour,
+                    weight=3,
+                    tooltip=tooltip,
+                    popup=folium.Popup(popup_html, max_width=300),
                 ).add_to(layer)
         layer.add_to(rights_of_way_map)
     folium.LayerControl(collapsed=False).add_to(rights_of_way_map)
