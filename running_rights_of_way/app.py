@@ -9,7 +9,7 @@ from running_rights_of_way.coverage import SegmentProximityCoverageCalculator
 from running_rights_of_way.inaccessible_loader import TomlInaccessibleRightOfWayLoader
 from running_rights_of_way.polar_api import PolarApiClient, PolarHttpClient, PolarSportCatalogue
 from running_rights_of_way.polar_auth import PolarAuthenticator
-from running_rights_of_way.ports import ActivitySyncer, CompletionScorer
+from running_rights_of_way.ports import ActivitySyncer, CompletionScorer, TrigVisitProvider
 from running_rights_of_way.rights_of_way_loader import (
     GeoJsonRightOfWayLoader,
     GpxRightOfWayLoader,
@@ -19,8 +19,11 @@ from running_rights_of_way.services import (
     AuthorisationService,
     CompletionByRadiusService,
     RightOfWayCoverageService,
+    TrigVisitService,
+    VisitTimelineService,
 )
 from running_rights_of_way.settings import AppSettings
+from running_rights_of_way.visit_detector import ProximityVisitDetector
 
 HTTP_TIMEOUT_SECONDS = 30.0
 
@@ -33,12 +36,16 @@ class AppState:
         coverage: RightOfWayCoverageService,
         completion: CompletionScorer,
         completion_by_radius: CompletionByRadiusService,
+        trig_visits: TrigVisitProvider,
+        visit_timeline: VisitTimelineService,
     ):
         self.authorisation = authorisation
         self.activity_syncer = activity_syncer
         self.coverage = coverage
         self.completion = completion
         self.completion_by_radius = completion_by_radius
+        self.trig_visits = trig_visits
+        self.visit_timeline = visit_timeline
 
 
 def build_app(settings: AppSettings) -> AppState:
@@ -69,10 +76,17 @@ def build_app(settings: AppSettings) -> AppState:
         ),
         inaccessible_loader=TomlInaccessibleRightOfWayLoader(settings.inaccessible_rights_of_way_path),
     )
+    trig_visits = TrigVisitService(
+        activity_loader=activity_cache,
+        detector=ProximityVisitDetector(settings.trig_visit_radius_m),
+        sport_types=settings.running_sport_names,
+    )
     return AppState(
         authorisation=AuthorisationService(authenticator, token_store),
         activity_syncer=activity_syncer,
         coverage=coverage,
         completion=completion,
         completion_by_radius=CompletionByRadiusService(coverage, area_filter, completion),
+        trig_visits=trig_visits,
+        visit_timeline=VisitTimelineService(),
     )

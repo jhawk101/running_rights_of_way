@@ -1,7 +1,7 @@
-from datetime import datetime
+from datetime import date, datetime
 from enum import StrEnum
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 
 class TrackPoint(BaseModel):
@@ -81,3 +81,42 @@ class InaccessibleRightOfWay(BaseModel):
     name: str
     way_type: WayType
     reason: str
+
+
+class TrigPoint(BaseModel):
+    name: str
+    location: TrackPoint
+
+
+class DateRange(BaseModel):
+    start: date
+    end: date
+
+    @model_validator(mode="after")
+    def _end_not_before_start(self) -> "DateRange":
+        if self.end < self.start:
+            raise ValueError(f"Date range ends ({self.end}) before it starts ({self.start})")
+        return self
+
+    def contains(self, day: date) -> bool:
+        return self.start <= day <= self.end
+
+
+class Aggregation(StrEnum):
+    WEEK = "Week"
+    MONTH = "Month"
+    QUARTER = "Quarter"
+    YEAR = "Year"
+
+
+class PeriodVisits(BaseModel):
+    period_start: date
+    period_end: date
+    visits: int = Field(ge=0)
+
+
+class CumulativeVisits(BaseModel):
+    day: date
+    year: int
+    day_of_year: int = Field(ge=1, le=366)
+    visits_to_date: int = Field(ge=0)

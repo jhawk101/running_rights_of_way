@@ -29,6 +29,18 @@ class AppSettings(BaseSettings):
             "OFFROADDUATHLON_RUNNING",
         }
     )
+    running_sport_names: frozenset[str] = frozenset(
+        {
+            "RUNNING",
+            "ROAD_RUNNING",
+            "TRAIL_RUNNING",
+            "CROSS_COUNTRY_RUNNING",
+            "ULTRARUNNING_RUNNING",
+            "OFFROADTRIATHLON_RUNNING",
+            "OFFROADDUATHLON_RUNNING",
+        }
+    )
+    trig_visit_radius_m: float = Field(default=25.0, gt=0)
     activity_cache_dir: Path = RAW_DATA_DIR / "polar" / "activities"
     activity_history_start: datetime = datetime(2010, 1, 1, tzinfo=UTC)
     rights_of_way_dir: Path = EXTERNAL_DATA_DIR / "rights-of-way"

@@ -5,12 +5,14 @@ from running_rights_of_way.domain import (
     Activity,
     ActivitySummary,
     AreaCompletion,
+    DateRange,
     InaccessibleRightOfWay,
     OAuthToken,
     PathCoverage,
     RightOfWay,
     SearchArea,
     TrackPoint,
+    TrigPoint,
 )
 
 
@@ -82,3 +84,11 @@ class Authenticator(Protocol):
 
 class ActivitySyncer(Protocol):
     def sync(self) -> list[ActivitySummary]: ...
+
+
+class VisitDetector(Protocol):
+    def visited(self, activity: Activity, trig_point: TrigPoint) -> bool: ...
+
+
+class TrigVisitProvider(Protocol):
+    def visits(self, trig_point: TrigPoint, date_range: DateRange) -> list[Activity]: ...

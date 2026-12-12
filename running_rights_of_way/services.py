@@ -1,10 +1,19 @@
+from collections import Counter
+from datetime import date, timedelta
+
 from running_rights_of_way.domain import (
+    Activity,
+    Aggregation,
     CoverageStatus,
+    CumulativeVisits,
+    DateRange,
     PathCoverage,
+    PeriodVisits,
     RadiusCompletion,
     RightOfWay,
     SearchArea,
     TrackPoint,
+    TrigPoint,
     WayType,
 )
 from running_rights_of_way.errors import UnknownRightOfWay
@@ -18,6 +27,7 @@ from running_rights_of_way.ports import (
     InaccessibleRightOfWayLoader,
     RightOfWayLoader,
     TokenStore,
+    VisitDetector,
 )
 
 
@@ -87,3 +97,79 @@ class AuthorisationService:
 
     def complete(self, code: str) -> None:
         self.token_store.save(self.authenticator.exchange_code(code))
+
+
+class TrigVisitService:
+    def __init__(self, activity_loader: ActivityLoader, detector: VisitDetector, sport_types: frozenset[str]):
+        self.activity_loader = activity_loader
+        self.detector = detector
+        self.sport_types = sport_types
+
+    def visits(self, trig_point: TrigPoint, date_range: DateRange) -> list[Activity]:
+        candidates = [
+            a
+            for a in self.activity_loader.get_activities()
+            if a.summary.sport_type in self.sport_types and date_range.contains(a.summary.start_date.date())
+        ]
+        visiting = [a for a in candidates if self.detector.visited(a, trig_point)]
+        return sorted(visiting, key=lambda a: a.summary.start_date)
+
+
+class VisitTimelineService:
+    def by_period(self, visits: list[Activity], date_range: DateRange, aggregation: Aggregation) -> list[PeriodVisits]:
+        counts = Counter(_period_start(day, aggregation) for day in _visit_days(visits) if date_range.contains(day))
+        periods: list[PeriodVisits] = []
+        start = _period_start(date_range.start, aggregation)
+        while start <= date_range.end:
+            end = _next_period_start(start, aggregation)
+            periods.append(PeriodVisits(period_start=start, period_end=end, visits=counts[start]))
+            start = end
+        return periods
+
+    def cumulative_by_year(self, visits: list[Activity], first_year: int, until: date) -> list[CumulativeVisits]:
+        counts = Counter(_visit_days(visits))
+        return [point for year in range(first_year, until.year + 1) for point in _year_to_date(year, until, counts)]
+
+
+def _visit_days(visits: list[Activity]) -> list[date]:
+    return [a.summary.start_date.date() for a in visits]
+
+
+def _year_to_date(year: int, until: date, counts: Counter[date]) -> list[CumulativeVisits]:
+    last_day = min(date(year, 12, 31), until)
+    points: list[CumulativeVisits] = []
+    visits_to_date = 0
+    for offset in range((last_day - date(year, 1, 1)).days + 1):
+        day = date(year, 1, 1) + timedelta(days=offset)
+        visits_to_date += counts[day]
+        points.append(CumulativeVisits(day=day, year=year, day_of_year=offset + 1, visits_to_date=visits_to_date))
+    return points
+
+
+def _period_start(day: date, aggregation: Aggregation) -> date:
+    match aggregation:
+        case Aggregation.WEEK:
+            return day - timedelta(days=day.weekday())
+        case Aggregation.MONTH:
+            return day.replace(day=1)
+        case Aggregation.QUARTER:
+            return date(day.year, (day.month - 1) // 3 * 3 + 1, 1)
+        case Aggregation.YEAR:
+            return date(day.year, 1, 1)
+
+
+def _next_period_start(start: date, aggregation: Aggregation) -> date:
+    match aggregation:
+        case Aggregation.WEEK:
+            return start + timedelta(days=7)
+        case Aggregation.MONTH:
+            return _add_months(start, 1)
+        case Aggregation.QUARTER:
+            return _add_months(start, 3)
+        case Aggregation.YEAR:
+            return date(start.year + 1, 1, 1)
+
+
+def _add_months(first_of_month: date, months: int) -> date:
+    month_index = first_of_month.month - 1 + months
+    return date(first_of_month.year + month_index // 12, month_index % 12 + 1, 1)
